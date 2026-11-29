@@ -85,6 +85,10 @@ export default function JudahFoodDeliveryCaseStudy() {
           </Link>
         </div>
 
+        <div style={{ background: "rgba(76, 175, 80, 0.06)", border: "1px solid rgba(76, 175, 80, 0.25)", borderRadius: "10px", padding: "1rem 1.25rem", marginBottom: "1.75rem", color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6" }}>
+          <strong style={{ color: "#4CAF50" }}>Project Summary:</strong> Built a 4-part real-time food delivery ecosystem (Customer, Restaurant, and Driver Flutter apps + Node.js/Socket.io backend) serving regional food ordering and dispatch. Personally led the Flutter architecture, live GPS tracking, and Razorpay integration—now live on Google Play.
+        </div>
+
         <div className={styles.metaGrid}>
           <div>
             <div className={styles.metaLabel}>ROLE</div>
@@ -260,10 +264,10 @@ export default function JudahFoodDeliveryCaseStudy() {
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
             <Link href="/contact" className={styles.primaryBtn}>
-              Discuss Your App Project &rarr;
+              Discuss a Similar App Project &rarr;
             </Link>
-            <Link href="/services/flutter-development" className={styles.secondaryBtn}>
-              Explore Flutter Services
+            <Link href="/freelance-flutter-developer" className={styles.secondaryBtn}>
+              Hire Freelance Flutter Developer
             </Link>
           </div>
         </section>

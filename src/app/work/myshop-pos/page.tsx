@@ -174,6 +174,15 @@ export default function MyShopCaseStudy() {
           An enterprise-grade offline-first Point of Sale (POS) and inventory management ecosystem engineered for supermarkets and retail grocery stores. Architected with Flutter, Drift SQLite, ESC/POS Bluetooth thermal printing, a Node.js/Prisma sync backend, a Next.js 14 Super Admin Portal, a production merchant website with interactive web simulator, and an omnichannel Instagram &amp; WhatsApp acquisition pipeline.
         </p>
 
+        <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "10px", padding: "1rem 1.25rem", marginBottom: "1.75rem", color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6" }}>
+          <strong style={{ color: "#a3e635" }}>Project Summary:</strong> Built an offline-first retail POS app, cloud sync backend, and web simulator serving grocery stores and supermarkets. Personally delivered the full Flutter client, Drift SQLite engine, ESC/POS thermal printing, Node.js sync API, and Next.js portal—live on Google Play and{" "}
+          <a href="https://myshop.sathishdev.in" target="_blank" rel="noopener noreferrer" style={{ color: "#38bdf8", textDecoration: "underline" }}>myshop.sathishdev.in</a>.{" "}
+          Related services:{" "}
+          <Link href="/erp-software-developer-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>Custom ERP &amp; POS Development</Link>{" "}
+          &bull;{" "}
+          <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Freelance Flutter Developer</Link>.
+        </div>
+
         {/* Action Buttons: Web, Demo, Play Store, Instagram, WhatsApp */}
         <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", marginBottom: "2.5rem" }}>
           <a

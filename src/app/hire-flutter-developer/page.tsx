@@ -6,7 +6,7 @@ import AnimeReveal from "../../components/AnimeReveal";
 export const metadata: Metadata = {
   title: "Hire Flutter Developer India | Sathish G — Mobile & Full Stack",
   description:
-    "Hire Sathish G, an expert Flutter developer in India with 2+ years experience building production iOS and Android apps, scalable Node.js backends, and full-stack solutions.",
+    "Hire Sathish G, an expert Flutter developer in India with nearly 3 years experience building production iOS and Android apps, scalable Node.js backends, and full-stack solutions.",
   alternates: {
     canonical: "https://www.sathishdev.in/hire-flutter-developer",
   },
@@ -136,7 +136,7 @@ export default function HireFlutterDeveloper() {
           <h2 className={styles.sectionTitle}>Why Hire Me For Your Flutter Project?</h2>
           <div className={styles.contentBlock}>
             <p>
-              With over 2+ years of professional software engineering experience, I specialize in architecting high-performance mobile apps using Flutter and Dart. From complex state management (GetX, Provider) to offline-first SQLite synchronization and real-time Socket.io channels, I deliver robust solutions tailored for startups and growing enterprises.
+              With nearly 3 years of professional software engineering experience, I specialize in architecting high-performance mobile apps using Flutter and Dart. From complex state management (GetX, Provider) to offline-first SQLite synchronization and real-time Socket.io channels, I deliver robust solutions tailored for startups and growing enterprises.
             </p>
           </div>
 

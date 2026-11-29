@@ -85,6 +85,10 @@ export default function PremiumPartsCaseStudy() {
           </div>
         </div>
 
+        <div style={{ background: "rgba(168, 85, 247, 0.06)", border: "1px solid rgba(168, 85, 247, 0.25)", borderRadius: "10px", padding: "1rem 1.25rem", marginBottom: "1.75rem", color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6" }}>
+          <strong style={{ color: "#a855f7" }}>Project Summary:</strong> Built a multi-role automotive parts ERP mobile app and Express/Prisma backend serving distributors, field sales reps, and mechanics in South India. Personally architected the Flutter client, geo-fenced attendance, QR verification, and bulk Excel ingestion—delivering 90% faster payroll processing and 100% verified attendance.
+        </div>
+
         {/* 1. The Challenge */}
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>The Challenge</h2>
@@ -231,10 +235,10 @@ export default function PremiumPartsCaseStudy() {
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
             <Link href="/contact" className={styles.primaryBtn}>
-              Discuss Your ERP Project &rarr;
+              Discuss a Similar ERP Project &rarr;
             </Link>
-            <Link href="/services/flutter-development" className={styles.secondaryBtn}>
-              Explore Flutter Services
+            <Link href="/erp-software-developer-coimbatore" className={styles.secondaryBtn}>
+              Explore Custom ERP Services
             </Link>
           </div>
         </section>

@@ -93,6 +93,70 @@ export default function FlutterPerformanceBlog() {
           </p>
         </article>
 
+        {/* Contextual Lead Callout Box */}
+        <div style={{
+          background: "linear-gradient(135deg, rgba(163, 230, 53, 0.08) 0%, rgba(163, 230, 53, 0.02) 100%)",
+          border: "1px solid rgba(163, 230, 53, 0.3)",
+          borderRadius: "14px",
+          padding: "1.5rem",
+          margin: "2.5rem 0 1.5rem",
+          display: "flex",
+          flexDirection: "column",
+          gap: "0.75rem"
+        }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
+            <span style={{ fontSize: "1.25rem" }}>⚡</span>
+            <strong style={{ color: "#a3e635", fontSize: "1.1rem" }}>Need a Flutter App Audit or Full-Stack Development?</strong>
+          </div>
+          <p style={{ color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.5", margin: 0 }}>
+            If your mobile app is suffering from UI jank, slow load times, or you are looking to build a high-performance Flutter product from scratch, I can help. See how I achieved 60 FPS offline-first rendering in the{" "}
+            <Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              MyShop POS Case Study
+            </Link>{" "}
+            or explore{" "}
+            <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Freelance Flutter Development
+            </Link>.
+          </p>
+          <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginTop: "0.5rem" }}>
+            <Link
+              href="/contact"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.5rem",
+                backgroundColor: "#a3e635",
+                color: "#000",
+                fontWeight: "700",
+                padding: "0.65rem 1.25rem",
+                borderRadius: "8px",
+                textDecoration: "none"
+              }}
+            >
+              <span>Discuss Your Project &rarr;</span>
+            </Link>
+            <a
+              href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20read%20your%20Flutter%20performance%20guide%20and%20would%20like%20to%20discuss%20a%20project"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.5rem",
+                backgroundColor: "rgba(255, 255, 255, 0.08)",
+                border: "1px solid rgba(255, 255, 255, 0.2)",
+                color: "#fff",
+                fontWeight: "600",
+                padding: "0.65rem 1.25rem",
+                borderRadius: "8px",
+                textDecoration: "none"
+              }}
+            >
+              <span>Instant WhatsApp Chat</span>
+            </a>
+          </div>
+        </div>
+
         <div className={styles.tags}>
           <span className={styles.tagPill}>#flutter</span>
           <span className={styles.tagPill}>#performance</span>

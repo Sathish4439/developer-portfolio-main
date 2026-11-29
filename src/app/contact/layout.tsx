@@ -1,8 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hire Sathish G — Flutter, Web & ERP Developer | WhatsApp · Email · Coimbatore",
-  description: "Hire Sathish G directly for Flutter apps, React/Next.js web platforms, and custom ERP systems. Direct communication via WhatsApp (+91 78680 31207) or email. Fast response.",
+  title: "Hire Flutter & Full-Stack Developer | Contact Sathish G",
+  description:
+    "Discuss your Flutter app, MVP, or custom ERP project directly with Sathish G. Fast response via form, email, or WhatsApp.",
   alternates: {
     canonical: "https://www.sathishdev.in/contact",
   },

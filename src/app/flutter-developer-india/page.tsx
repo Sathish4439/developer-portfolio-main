@@ -6,7 +6,7 @@ import AnimeReveal from "../../components/AnimeReveal";
 export const metadata: Metadata = {
   title: "Flutter Developer India | Cross-Platform Mobile Apps — Sathish G",
   description:
-    "Top Flutter developer in India offering remote and full-time mobile app development. 2+ years experience building fast, beautiful iOS and Android apps with Dart, Node.js, and AWS.",
+    "Top Flutter developer in India offering remote and full-time mobile app development. Nearly 3 years experience building fast, beautiful iOS and Android apps with Dart, Node.js, and AWS.",
   alternates: {
     canonical: "https://www.sathishdev.in/flutter-developer-india",
   },

@@ -8,17 +8,17 @@ import MobileStickyBar from "src/components/MobileStickyBar";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sathishdev.in"),
-  title: "Sathish G — Flutter & Node.js Developer | Coimbatore, India",
+  title: "Sathish G — Flutter & Full-Stack Developer | Coimbatore, India",
   description:
-    "Hire Sathish G — Flutter, Node.js and React full-stack developer in Coimbatore, India. Mobile apps, REST APIs, and scalable web solutions for startups.",
+    "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
   authors: [{ name: "Sathish G" }],
   alternates: {
     canonical: "https://www.sathishdev.in/",
   },
   openGraph: {
-    title: "Sathish G — Flutter & Node.js Developer | Coimbatore, India",
+    title: "Sathish G — Flutter & Full-Stack Developer | Coimbatore, India",
     description:
-      "Hire Sathish G — Flutter, Node.js and React full-stack developer in Coimbatore, India. Mobile apps, REST APIs, and scalable web solutions for startups.",
+      "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
     url: "https://www.sathishdev.in",
     siteName: "Sathish G",
     type: "website",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sathish G — Flutter & Node.js Developer | Coimbatore, India",
+    title: "Sathish G — Flutter & Full-Stack Developer | Coimbatore, India",
     description:
-      "Hire Sathish G — Flutter, Node.js and React full-stack developer in Coimbatore, India. Mobile apps, REST APIs, and scalable web solutions for startups.",
+      "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
     images: ["https://www.sathishdev.in/og-banner.png"],
   },
   icons: {

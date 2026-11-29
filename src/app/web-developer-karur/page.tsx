@@ -4,16 +4,16 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Web Developer in Karur — Next.js & Business Portals | Sathish G",
+  title: "Web Developer in Karur | Portals & Next.js | Sathish G",
   description:
-    "Next.js websites, order portals, and billing dashboards for Karur manufacturers, exporters, and retailers. Direct work with the developer. View portfolio.",
+    "Next.js business websites, buyer portals, and billing dashboards for Karur manufacturers and exporters. Work directly with the developer.",
   alternates: {
     canonical: "https://www.sathishdev.in/web-developer-karur",
   },
   openGraph: {
-    title: "Web Developer in Karur — Next.js & Business Portals | Sathish G",
+    title: "Web Developer in Karur | Portals & Next.js | Sathish G",
     description:
-      "Modern web development and portal engineering for Karur businesses. Custom Next.js websites, textile export catalogs, and billing dashboards.",
+      "Next.js business websites, buyer portals, and billing dashboards for Karur manufacturers and exporters. Work directly with the developer.",
     url: "https://www.sathishdev.in/web-developer-karur",
     type: "website",
     images: [
@@ -327,7 +327,10 @@ export default function WebDeveloperKarur() {
           <div className={styles.consultationCard}>
             <h2 className={styles.consultationTitle}>Looking for a Web Developer in Karur?</h2>
             <p className={styles.consultationDesc}>
-              Let&apos;s build a website or web portal that elevates your business image and generates genuine sales inquiries. Available for direct calls or on-site visits in Karur.
+              Whether you need a corporate site, buyer portal, or custom billing dashboard, let&apos;s build a solution that generates genuine sales inquiries. Available for direct calls or on-site visits across Karur, Coimbatore, Tiruppur, and Erode. Need a mobile app or offline POS instead? Explore{" "}
+              <Link href="/app-developer-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Mobile App &amp; ERP Development in Karur
+              </Link>.
             </p>
             <div className={styles.ctaGrid} style={{ justifyContent: "center", marginBottom: 0 }}>
               <a

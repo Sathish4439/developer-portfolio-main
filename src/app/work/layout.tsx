@@ -1,8 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Software Portfolio | Sathish G — Mobile Apps, Web Platforms, ERP & SaaS · 15+ Projects",
-  description: "Explore Sathish G's software portfolio: 15+ production projects across Flutter iOS & Android apps, React/Next.js web platforms, custom ERP systems, and high-concurrency microservices.",
+  title: "Software Portfolio & Case Studies | Sathish G",
+  description:
+    "Production case studies by Sathish G: MyShop grocery POS, Judah food delivery, Premium Parts ERP, VoiceVertick AI, and FlatSMS. See live apps & metrics.",
   alternates: {
     canonical: "https://www.sathishdev.in/work",
   },

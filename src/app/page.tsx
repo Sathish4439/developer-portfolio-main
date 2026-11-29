@@ -20,7 +20,7 @@ const skills = [
 ];
 
 const stats = [
-  { value: "2+", label: "Years Experience" },
+  { value: "~3", label: "Years Experience" },
   { value: "15+", label: "Apps & Systems Built" },
   { value: "100%", label: "Code Ownership" },
   { value: "100%", label: "On-Time Delivery" },
@@ -134,6 +134,9 @@ export default function Home() {
 
         {/* Hero CTA & Availability */}
         <div className={styles.heroCta}>
+          <Link href="/contact" className={styles.heroContactBtn}>
+            🚀 Discuss Your Project &rarr;
+          </Link>
           <a
             href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
             target="_blank"
@@ -142,9 +145,6 @@ export default function Home() {
           >
             💬 Chat on WhatsApp
           </a>
-          <Link href="/contact" className={styles.heroContactBtn}>
-            📅 Book a Discovery Call
-          </Link>
           <a
             href="/Sathish_G_Resume.pdf"
             target="_blank"
@@ -177,7 +177,7 @@ export default function Home() {
                 Full-Stack Mobile Engineer &amp; Product Architect collaborating with startups and growing businesses worldwide — Specializing in cross-platform Android &amp; iOS mobile apps, high-concurrency Node.js REST microservices, and modern React/Next.js platforms.
               </p>
               <p className={styles.introDesc}>
-                With 2+ years of production engineering experience across fast-growing tech startups (Dhigrowth, Elanoxtech, Befhue), I design, build, and deploy end-to-end digital software. From architecting offline-first SQLite databases with background location synchronization to deploying Docker containers on AWS EC2 behind Nginx reverse proxies with SSL termination, I focus on clean code, responsive API architecture, pixel-perfect interfaces, and robust state management. Whether you are an international founder building a scalable MVP, a hiring team needing seamless timezone overlap (US/EU/APAC), seeking <Link href="/flutter-app-development-coimbatore" className={styles.inlineLink}>Flutter app development in Coimbatore</Link>, an experienced <Link href="/app-developer-karur" className={styles.inlineLink}>mobile app developer in Karur</Link>, a <Link href="/flutter-developer-coimbatore" className={styles.inlineLink}>freelance Flutter developer in Coimbatore</Link>, or a partner for <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance MVP development</Link>, I deliver production-ready software engineered for enterprise reliability and measurable business impact.
+                With nearly 3 years of production engineering experience across fast-growing tech startups (Dhigrowth, Elanoxtech, Befhue), I design, build, and deploy end-to-end digital software. From architecting offline-first SQLite databases with background location synchronization to deploying Docker containers on AWS EC2 behind Nginx reverse proxies, I focus on clean code, responsive API architecture, and reliable performance. Whether you need a dedicated partner for <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance Flutter app development</Link>, an MVP ready for global users, or custom business software serving <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>, I deliver production software built for scale and measurable business impact.
               </p>
               <Link href="/about" className={styles.introCta}>
                 Learn More &rarr;
@@ -431,8 +431,8 @@ export default function Home() {
           <div className={styles.ctaCard}>
             <div className={styles.ctaGlow1} />
             <div className={styles.ctaGlow2} />
-            <h2 className={styles.ctaTitle}>LET&apos;S WORK TOGETHER</h2>
-            <p className={styles.ctaText}>Open for full-time engineering roles, remote hybrid opportunities, and freelance consulting projects.</p>
+            <h2 className={styles.ctaTitle}>DISCUSS YOUR PROJECT</h2>
+            <p className={styles.ctaText}>I build Flutter mobile apps, full-stack MVPs, and custom business software (inventory, billing, and order workflows) — working directly with you from discussion through delivery.</p>
 
             <div className={styles.contactDetailsRow}>
               <a href="mailto:sathishg.dev@gmail.com" className={styles.contactPill}>
@@ -447,15 +447,15 @@ export default function Home() {
             </div>
 
             <div style={{ marginTop: "2rem", display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
+              <Link href="/contact" className={styles.ctaBtn}>Discuss Your Project &rarr;</Link>
               <a
                 href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.heroWaBtn}
               >
-                💬 Instant WhatsApp
+                💬 Chat on WhatsApp
               </a>
-              <Link href="/contact" className={styles.ctaBtn}>Book A Discovery Call / Email</Link>
               <a href="/Sathish_G_Resume.pdf" target="_blank" rel="noopener noreferrer" className={styles.resumeCtaBtn}>Download Resume</a>
             </div>
           </div>

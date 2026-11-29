@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState, FormEvent } from "react";
 import styles from "./page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
+import { trackConversion } from "../../utils/analytics";
 
 const socialLinks = [
   { name: "GitHub", handle: "@Sathish4439", url: "https://github.com/Sathish4439" },
@@ -20,7 +21,7 @@ export default function Contact() {
   const [formState, setFormState] = useState({
     name: "",
     email: "",
-    role: "Recruiter",
+    role: "Founder",
     projectType: "Flutter",
     subject: "",
     message: "",
@@ -47,10 +48,14 @@ export default function Contact() {
 
       if (response.ok && data.success) {
         setStatus("success");
+        trackConversion("generate_lead", {
+          role: formState.role,
+          projectType: formState.projectType,
+        });
         setFormState({
           name: "",
           email: "",
-          role: "Recruiter",
+          role: "Founder",
           projectType: "Flutter",
           subject: "",
           message: "",
@@ -98,12 +103,56 @@ export default function Contact() {
           {/* Direct & Social Details */}
           <AnimeReveal direction="fade" duration={800}>
             <div className={styles.infoCol}>
+              {/* Quick Instant WhatsApp Box */}
+              <div style={{
+                background: "linear-gradient(135deg, rgba(37, 211, 102, 0.15) 0%, rgba(37, 211, 102, 0.05) 100%)",
+                border: "1px solid rgba(37, 211, 102, 0.4)",
+                borderRadius: "14px",
+                padding: "1.25rem",
+                display: "flex",
+                flexDirection: "column",
+                gap: "0.75rem"
+              }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
+                  <span style={{ fontSize: "1.25rem" }}>💬</span>
+                  <strong style={{ color: "#25D366", fontSize: "1.05rem" }}>Need a Fast Estimate or Scope Review?</strong>
+                </div>
+                <p style={{ color: "#d4d4d8", fontSize: "0.92rem", lineHeight: "1.5", margin: 0 }}>
+                  Skip the email queue and connect directly on WhatsApp. Ideal for discussing timelines, app architecture, or instant project estimates.
+                </p>
+                <a
+                  href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackConversion("whatsapp_click", { location: "contact_banner" })}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    gap: "0.5rem",
+                    backgroundColor: "#25D366",
+                    color: "#000",
+                    fontWeight: "700",
+                    padding: "0.75rem 1.25rem",
+                    borderRadius: "8px",
+                    textDecoration: "none",
+                    marginTop: "0.25rem"
+                  }}
+                >
+                  <span>Chat on WhatsApp (+91 78680 31207) &rarr;</span>
+                </a>
+              </div>
+
               <div className={styles.infoBlock}>
                 <h3 className={styles.blockTitle}>Direct Contact</h3>
                 <div className={styles.detailsList}>
                   <div className={styles.detailItem}>
                     <span className={styles.detailLabel}>Email</span>
-                    <a href="mailto:sathishg.dev@gmail.com" className={styles.detailVal}>
+                    <a
+                      href="mailto:sathishg.dev@gmail.com"
+                      onClick={() => trackConversion("email_click", { location: "contact_details" })}
+                      className={styles.detailVal}
+                    >
                       sathishg.dev@gmail.com
                     </a>
                   </div>
@@ -113,6 +162,7 @@ export default function Contact() {
                       href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={() => trackConversion("whatsapp_click", { location: "contact_details" })}
                       className={styles.detailVal}
                       style={{ color: "#25D366" }}
                     >
@@ -170,6 +220,9 @@ export default function Contact() {
             <div className={styles.formCol}>
               <div className={styles.formCard}>
                 <h3 className={styles.formTitle}>Send A Message</h3>
+                <p style={{ color: "#a1a1aa", fontSize: "0.88rem", marginTop: "-0.5rem", marginBottom: "1.25rem", lineHeight: "1.4" }}>
+                  Direct communication with senior engineer Sathish G. Expect a response within 2–4 hours with technical feasibility and timeline estimates.
+                </p>
                 <form onSubmit={handleSubmit} className={styles.form}>
                   <div className={styles.inputGroup}>
                     <label htmlFor="name" className={styles.label}>Your Name</label>
@@ -226,8 +279,9 @@ export default function Contact() {
                       className={styles.input}
                       style={{ background: "#000", color: "#fff" }}
                     >
-                      <option value="Flutter">Flutter Mobile App</option>
-                      <option value="FullStack">Full Stack Web App (React / Next.js)</option>
+                      <option value="Flutter">Flutter Mobile App (iOS &amp; Android)</option>
+                      <option value="ERP_POS">Custom ERP / Billing / POS Software</option>
+                      <option value="FullStack">Full Stack Web App / Business Portal</option>
                       <option value="Backend">Node.js Backend / REST API</option>
                       <option value="MVP">MVP Rapid Prototype</option>
                       <option value="Other">Consulting / Other</option>
@@ -255,12 +309,18 @@ export default function Contact() {
                       name="message"
                       required
                       rows={4}
-                      placeholder="Tell me about your project or role requirements..."
+                      placeholder="Tell me what you want to build or improve, how you handle it today, and your target timeline..."
                       value={formState.message}
                       onChange={handleChange}
                       className={styles.textarea}
                     />
                   </div>
+
+                  {status === "success" && (
+                    <div style={{ color: "#a3e635", background: "rgba(163, 230, 53, 0.1)", border: "1px solid #a3e635", padding: "1rem", borderRadius: "8px", marginBottom: "1rem", fontSize: "0.95rem", lineHeight: "1.5" }}>
+                      ✓ <strong>Message sent successfully!</strong> I typically respond within 2–4 hours. For immediate project scoping, you can also reach me directly on WhatsApp (+91 78680 31207).
+                    </div>
+                  )}
 
                   {status === "error" && (
                     <div style={{ color: "#ef4444", fontSize: "0.9rem", marginBottom: "1rem", lineHeight: "1.4" }}>

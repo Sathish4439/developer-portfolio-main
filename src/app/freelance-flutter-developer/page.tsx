@@ -4,16 +4,16 @@ import styles from "../hire-flutter-developer/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Freelance Flutter Developer in India | Sathish G",
+  title: "Freelance Flutter Developer India & Remote | Sathish G",
   description:
-    "Hire a freelance Flutter developer for Android & iOS apps with Node.js, Firebase, or PostgreSQL backends. Production case studies on Google Play.",
+    "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast MVP delivery, live Play Store apps, and direct code ownership.",
   alternates: {
     canonical: "https://www.sathishdev.in/freelance-flutter-developer",
   },
   openGraph: {
-    title: "Freelance Flutter Developer in India | Sathish G",
+    title: "Freelance Flutter Developer India & Remote | Sathish G",
     description:
-      "Hire a freelance Flutter developer for Android & iOS apps with Node.js, Firebase, or PostgreSQL backends. Production case studies on Google Play.",
+      "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast MVP delivery, live Play Store apps, and direct code ownership.",
     url: "https://www.sathishdev.in/freelance-flutter-developer",
   },
 };
@@ -147,8 +147,16 @@ export default function FreelanceFlutterDeveloper() {
 
         <div className={styles.ctaGrid}>
           <Link href="/contact" className={styles.primaryBtn}>
-            Hire Freelancer &rarr;
+            Discuss Your Flutter Project &rarr;
           </Link>
+          <a
+            href="https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.secondaryBtn}
+          >
+            View Google Play Apps
+          </a>
           <a
             href="/Sathish_G_Resume.pdf"
             target="_blank"
@@ -157,6 +165,71 @@ export default function FreelanceFlutterDeveloper() {
           >
             Download Resume
           </a>
+        </div>
+
+        {/* Verifiable Proof Banner */}
+        <div style={{
+          background: "rgba(255, 255, 255, 0.03)",
+          border: "1px solid rgba(255, 255, 255, 0.12)",
+          borderRadius: "12px",
+          padding: "1.25rem",
+          marginTop: "1.5rem",
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "center",
+          justifyContent: "space-between",
+          gap: "1rem"
+        }}>
+          <div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.25rem" }}>
+              <span style={{ color: "#a3e635", fontSize: "1.1rem" }}>✓</span>
+              <strong style={{ color: "#fff", fontSize: "1rem" }}>Verified Google Play Store Developer</strong>
+            </div>
+            <p style={{ color: "#a1a1aa", fontSize: "0.88rem", margin: 0 }}>
+              Live production Flutter apps published with offline SQLite billing, real-time tracking, and sub-second performance.
+            </p>
+          </div>
+          <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
+            <a
+              href="https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.5rem",
+                background: "rgba(255, 255, 255, 0.08)",
+                border: "1px solid rgba(255, 255, 255, 0.2)",
+                padding: "0.5rem 1rem",
+                borderRadius: "6px",
+                color: "#fff",
+                fontSize: "0.85rem",
+                fontWeight: "600",
+                textDecoration: "none"
+              }}
+            >
+              <span>Google Play Profile &rarr;</span>
+            </a>
+            <a
+              href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20Flutter%20app%20project"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.5rem",
+                background: "#25D366",
+                padding: "0.5rem 1rem",
+                borderRadius: "6px",
+                color: "#000",
+                fontSize: "0.85rem",
+                fontWeight: "700",
+                textDecoration: "none"
+              }}
+            >
+              <span>WhatsApp Estimate &rarr;</span>
+            </a>
+          </div>
         </div>
 
         {/* 1. Why Hire a Freelance Flutter Developer? */}
@@ -348,7 +421,16 @@ export default function FreelanceFlutterDeveloper() {
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Ready to Build Your Mobile App?</h2>
           <p className={styles.subtitle}>
-            Let&apos;s discuss your app concept, technical scope, and project timeline.
+          <p className={styles.subtitle}>
+            Let&apos;s discuss your app concept, technical scope, and project timeline. You can also read my{" "}
+            <Link href="/blogs/flutter-performance-optimization" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Flutter Performance Optimization Guide
+            </Link>{" "}
+            or explore the{" "}
+            <Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              MyShop POS Case Study
+            </Link>.
+          </p>
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
             <Link href="/contact" className={styles.primaryBtn}>

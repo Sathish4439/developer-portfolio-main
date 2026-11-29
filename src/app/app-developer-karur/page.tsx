@@ -5,14 +5,14 @@ import AnimeReveal from "../../components/AnimeReveal";
 import Testimonials from "../../components/Testimonials";
 
 export const metadata: Metadata = {
-  title: "Mobile App Developer in Karur — Flutter & Node.js | Sathish G",
+  title: "App & ERP Developer in Karur | Sathish G",
   description:
-    "Flutter and Node.js developer building Android & iOS apps, billing POS, and ERP software for Karur businesses. Direct developer contact. See case studies.",
+    "Hire Sathish G for Flutter mobile apps, retail POS, and custom ERP software in Karur. Direct developer consultation and verified local case studies.",
   alternates: {
     canonical: "https://www.sathishdev.in/app-developer-karur",
   },
   openGraph: {
-    title: "Mobile App Developer in Karur — Flutter & Node.js | Sathish G",
+    title: "App & ERP Developer in Karur | Sathish G",
     description:
       "High-performance mobile apps, textile ERP systems, and retail POS software for Karur businesses. Direct engineer partnership and local consultations.",
     url: "https://www.sathishdev.in/app-developer-karur",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mobile App Developer in Karur — Flutter & Node.js | Sathish G",
+    title: "App & ERP Developer in Karur | Sathish G",
     description:
       "Custom business software, textile ERPs, and Flutter mobile apps engineered for Karur enterprises and startups.",
     images: ["https://www.sathishdev.in/sathish.png"],
@@ -55,6 +55,10 @@ const faqs = [
   {
     q: "What is the typical timeline and cost for building an app?",
     a: "Project timelines depend on feature scope. A focused business tool, retail POS, or custom MVP app typically takes 2 to 4 weeks. Full multi-role platforms (customer app, vendor app, and web admin dashboard) generally take 8 to 12 weeks. Working directly with me as an independent senior engineer eliminates agency management layers, ensuring faster iterations and direct technical accountability.",
+  },
+  {
+    q: "Do I own the source code and get post-launch support?",
+    a: "Yes. You receive full ownership of the source code, database schema, and cloud credentials upon milestone completion—with no recurring per-user license fees. I also provide post-launch bug fixes, Play Store/App Store updates, and ongoing feature support as your business grows.",
   },
 ];
 
@@ -196,7 +200,7 @@ export default function AppDeveloperKarur() {
         <div className={styles.trustBox}>
           <div className={styles.trustItem}>
             <span className={styles.trustIcon}>📍</span>
-            <span><strong>Karur &amp; Western Tamil Nadu:</strong> Available for on-site requirements discovery &amp; live software demo directly at your office or manufacturing facility within 2 hours.</span>
+            <span><strong>Karur &amp; Western Tamil Nadu:</strong> Available for on-site requirements discovery &amp; live software demo directly at your office or facility across Karur, Coimbatore, Tiruppur, and Erode.</span>
           </div>
           <div className={styles.trustItem}>
             <span className={styles.trustIcon}>🗣️</span>
@@ -209,9 +213,9 @@ export default function AppDeveloperKarur() {
         </div>
 
         <div className={styles.ctaGrid}>
-          <a href="tel:+917868031207" className={styles.callHeroBtn}>
-            <span>📞</span> Call: +91 78680 31207
-          </a>
+          <Link href="/contact" className={styles.callHeroBtn} style={{ backgroundColor: "#a3e635", color: "#000", fontWeight: "700" }}>
+            <span>🚀</span> Discuss Your Project &rarr;
+          </Link>
           <a
             href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20am%20looking%20for%20software/app%20development%20for%20my%20business%20in%20Karur."
             target="_blank"
@@ -220,9 +224,9 @@ export default function AppDeveloperKarur() {
           >
             <span>💬</span> Chat on WhatsApp
           </a>
-          <Link href="#services" className={styles.secondaryBtn}>
-            Explore Solutions &darr;
-          </Link>
+          <a href="tel:+917868031207" className={styles.secondaryBtn}>
+            <span>📞</span> Call: +91 78680 31207
+          </a>
         </div>
 
         {/* 1. Custom Software & App Development for Karur Businesses */}
@@ -515,9 +519,11 @@ export default function AppDeveloperKarur() {
               Collaborating on a software project requires clarity and prompt communication. I provide flexible working arrangements for businesses in Karur:
             </p>
             <ul style={{ listStyle: "disc", paddingLeft: "1.5rem", marginTop: "1rem", lineHeight: "1.8", color: "#a1a1aa" }}>
-              <li><strong style={{ color: "#fff" }}>In-Person Kickoff in Karur:</strong> Available for face-to-face requirement discussions, workflow demonstrations, and milestone reviews directly at your office or manufacturing facility.</li>
-              <li><strong style={{ color: "#fff" }}>Continuous Progress Updates:</strong> Weekly build test APKs delivered straight to your phone, paired with transparent WhatsApp and Google Meet check-ins.</li>
-              <li><strong style={{ color: "#fff" }}>Post-Launch Support &amp; Maintenance:</strong> Ongoing monitoring, Play Store and App Store updates, server health checks, and feature expansions as your business grows.</li>
+              <li><strong style={{ color: "#fff" }}>1. Discovery Call / On-Site Visit:</strong> Discuss what you want to improve, how you handle it today, and your target timeline.</li>
+              <li><strong style={{ color: "#fff" }}>2. Scope &amp; Written Estimate:</strong> Receive a clear breakdown of features included, timeline, and milestone-based pricing.</li>
+              <li><strong style={{ color: "#fff" }}>3. Milestone Builds:</strong> Weekly test APKs or staging web links so you can review real progress directly on your phone.</li>
+              <li><strong style={{ color: "#fff" }}>4. Launch &amp; Code Handover:</strong> Deployment to Google Play, App Store, or cloud servers with full source code ownership.</li>
+              <li><strong style={{ color: "#fff" }}>5. Ongoing Support:</strong> Post-launch maintenance, updates, and new workflow additions as your business scales.</li>
             </ul>
           </div>
         </section>

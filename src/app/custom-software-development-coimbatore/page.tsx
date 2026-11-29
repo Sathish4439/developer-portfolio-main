@@ -7,14 +7,14 @@ import Testimonials from "../../components/Testimonials";
 export const metadata: Metadata = {
   title: "Custom Software Developer in Coimbatore | Sathish G",
   description:
-    "Custom software developer in Coimbatore. End-to-end mobile apps, web portals, Node.js APIs, and business systems for startups and enterprises.",
+    "Custom software development in Coimbatore. Production mobile apps, React web portals, and ERP systems for businesses. Discuss your project directly.",
   alternates: {
     canonical: "https://www.sathishdev.in/custom-software-development-coimbatore",
   },
   openGraph: {
     title: "Custom Software Developer in Coimbatore | Sathish G",
     description:
-      "Full-stack custom software development in Coimbatore. Mobile apps, web platforms, cloud microservices, and ERP business software with direct engineer collaboration.",
+      "Custom software development in Coimbatore. Production mobile apps, React web portals, and ERP systems for businesses. Discuss your project directly.",
     url: "https://www.sathishdev.in/custom-software-development-coimbatore",
     type: "website",
     images: [

@@ -4,16 +4,16 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Custom ERP & Billing Software Developer, Coimbatore | Sathish G",
+  title: "Custom ERP & Billing Software in Coimbatore | Sathish G",
   description:
-    "Custom ERP, billing, and inventory software for businesses in Coimbatore and Tamil Nadu. Offline-first mobile apps with web dashboards. See projects.",
+    "Custom ERP, inventory, and offline POS software for Coimbatore businesses. Zero recurring user licenses. View MyShop POS & Premium Parts case studies.",
   alternates: {
     canonical: "https://www.sathishdev.in/erp-software-developer-coimbatore",
   },
   openGraph: {
-    title: "Custom ERP & Billing Software Developer, Coimbatore | Sathish G",
+    title: "Custom ERP & Billing Software in Coimbatore | Sathish G",
     description:
-      "Custom ERP systems, billing POS, and inventory software built for Coimbatore manufacturers, distributors, and retailers.",
+      "Custom ERP, inventory, and offline POS software for Coimbatore businesses. Zero recurring user licenses. View MyShop POS & Premium Parts case studies.",
     url: "https://www.sathishdev.in/erp-software-developer-coimbatore",
     type: "website",
     images: [
@@ -374,7 +374,18 @@ export default function ErpSoftwareDeveloperCoimbatore() {
           <div className={styles.consultationCard}>
             <h2 className={styles.consultationTitle}>Digitize Your Business Operations in Coimbatore</h2>
             <p className={styles.consultationDesc}>
-              Schedule a technical discovery session with Sathish G. We will audit your existing workflow bottlenecks and map out a phased custom software architecture.
+              Schedule a technical discovery session with Sathish G (available on-site across Coimbatore, Karur, Tiruppur, and Erode). Review live proof like{" "}
+              <Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                MyShop POS
+              </Link>{" "}
+              and{" "}
+              <Link href="/work/premium-parts" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Premium Parts ERP
+              </Link>
+              , or explore{" "}
+              <Link href="/custom-software-development-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Custom Software Development in Coimbatore
+              </Link>.
             </p>
             <div className={styles.ctaGrid} style={{ justifyContent: "center", marginBottom: 0 }}>
               <a

@@ -75,7 +75,7 @@ export default function Home() {
         <div className={`${styles.heroTitleRow} ${styles.heroDesktop}`}>
           <div className={styles.portSide}>
             <div>
-              <span className={styles.heroWord}>PORT</span>
+              <span className={`${styles.heroWord} ${styles.heroPortAnim}`}>PORT</span>
             </div>
           </div>
 
@@ -95,13 +95,13 @@ export default function Home() {
 
           <div className={styles.folioSide}>
             <div>
-              <span className={styles.heroWord}>FOLIO</span>
+              <span className={`${styles.heroWord} ${styles.heroFolioAnim}`}>FOLIO</span>
             </div>
           </div>
         </div>
 
         {/* Centered Role & Availability Meta Row (Desktop) */}
-        <div className={`${styles.heroMetaRow} ${styles.heroDesktop}`}>
+        <div className={`${styles.heroMetaRow} ${styles.heroDesktop} ${styles.heroRiseAnim}`}>
           <div className={styles.heroBadgeWrap}>
             <div className={styles.heroBadgeBg} />
             <div className={styles.heroBadgeText}>Full Stack &amp; Mobile Engineer</div>
@@ -140,7 +140,7 @@ export default function Home() {
           </div>
         </div>
 
-        <p className={styles.heroOffer}>
+        <p className={`${styles.heroOffer} ${styles.heroRiseAnim}`}>
           I build cross-platform Flutter apps, Node.js MVPs, and custom business software for startups and growing businesses.
         </p>
 

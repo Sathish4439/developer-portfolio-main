@@ -8,7 +8,7 @@ import MobileStickyBar from "src/components/MobileStickyBar";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sathishdev.in"),
-  title: "Sathish G — Flutter & Full-Stack Developer | Coimbatore, India",
+  title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
   description:
     "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
   authors: [{ name: "Sathish G" }],
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: "https://www.sathishdev.in/",
   },
   openGraph: {
-    title: "Sathish G — Flutter & Full-Stack Developer | Coimbatore, India",
+    title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
     description:
       "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
     url: "https://www.sathishdev.in",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sathish G — Flutter & Full-Stack Developer | Coimbatore, India",
+    title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
     description:
       "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
     images: ["https://www.sathishdev.in/og-banner.png"],
@@ -59,6 +59,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
         <script
           type="application/ld+json"

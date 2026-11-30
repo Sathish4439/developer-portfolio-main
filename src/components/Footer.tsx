@@ -86,7 +86,7 @@ export default function Footer() {
           {/* Nav columns */}
           {Object.entries(footerNav).map(([title, links]) => (
             <div key={title} className={styles.col}>
-              <h4 className={styles.colTitle}>{title}</h4>
+              <h3 className={styles.colTitle}>{title}</h3>
               <ul className={styles.colLinks}>
                 {links.map(({ label, href }) => (
                   <li key={label}>

@@ -83,8 +83,11 @@ export default function Home() {
             <div style={{ display: "contents" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/sathish.png"
+                src="/sathish.webp"
                 alt="Sathish G — Full Stack Engineer and Mobile App Developer"
+                width={400}
+                height={400}
+                fetchPriority="high"
                 className={styles.heroImg}
               />
             </div>
@@ -116,7 +119,14 @@ export default function Home() {
           {/* Profile image */}
           <div className={styles.heroMobileImg}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/sathish.png" alt="Sathish G — Full Stack Engineer and Mobile App Developer" className={styles.heroImg} />
+            <img
+              src="/sathish.webp"
+              alt="Sathish G — Full Stack Engineer and Mobile App Developer"
+              width={260}
+              height={260}
+              fetchPriority="high"
+              className={styles.heroImg}
+            />
           </div>
           {/* PORTFOLIO text */}
           <div className={styles.heroMobileTitle}>
@@ -254,7 +264,7 @@ export default function Home() {
                 <div>
                   <span className={styles.featuredBadge}>{p.badge}</span>
                   <h3 className={styles.featuredTitle}>
-                    <Link href={p.href} style={{ textDecoration: "none", color: "inherit" }}>
+                    <Link href={p.href} prefetch={false} style={{ textDecoration: "none", color: "inherit" }}>
                       {p.title}
                     </Link>
                   </h3>
@@ -267,7 +277,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div style={{ display: "flex", gap: "1.25rem", flexWrap: "wrap", alignItems: "center", marginTop: "auto", paddingTop: "1rem" }}>
-                  <Link href={p.href} className={styles.featuredCta} style={{ textDecoration: "none" }}>
+                  <Link href={p.href} prefetch={false} className={styles.featuredCta} style={{ textDecoration: "none" }}>
                     <span>Case Study</span>
                     <span>&rarr;</span>
                   </Link>

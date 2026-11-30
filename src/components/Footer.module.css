@@ -63,7 +63,7 @@
   font-size: 18px;
   font-weight: 300;
   line-height: 1.5;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.75);
   max-width: 320px;
 }
 
@@ -77,14 +77,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   font-family: 'Londrina Solid', Helvetica, sans-serif;
   font-size: 16px;
   font-weight: 900;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.78);
   transition: all 0.2s;
   text-decoration: none;
 }
@@ -117,14 +117,17 @@
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.25rem;
 }
 
 .colLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-family: 'Londrina Solid', Helvetica, sans-serif;
   font-size: 18px;
   font-weight: 300;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.75);
   transition: color 0.2s;
   text-decoration: none;
 }

@@ -1,10 +1,18 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
+import { Inter, League_Gothic, Londrina_Solid, Anton } from "next/font/google";
 import "./globals.css";
 import Navbar from "src/components/Navbar";
 import Footer from "src/components/Footer";
 import PageTransition from "src/components/PageTransition";
 import SmoothScrollProvider from "src/components/SmoothScrollProvider";
 import MobileStickyBar from "src/components/MobileStickyBar";
+import DeferredDevicon from "src/components/DeferredDevicon";
+
+const inter = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+const leagueGothic = League_Gothic({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
+const londrinaSolid = Londrina_Solid({ subsets: ["latin"], weight: ["300", "400", "900"], variable: "--font-alt", display: "swap" });
+const anton = Anton({ subsets: ["latin"], weight: ["400"], variable: "--font-anton", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sathishdev.in"),
@@ -51,20 +59,22 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${inter.variable} ${leagueGothic.variable} ${londrinaSolid.variable} ${anton.variable}`}
+      suppressHydrationWarning
+    >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
         <script
           type="application/ld+json"
+          nonce={nonce}
           dangerouslySetInnerHTML={{
             __html: JSON.stringify([
               {
@@ -73,6 +83,8 @@ export default function RootLayout({
                 "@id": "https://www.sathishdev.in/#website",
                 "name": "Sathish G — Flutter & Full Stack Developer Portfolio",
                 "url": "https://www.sathishdev.in",
+                "datePublished": "2024-01-01",
+                "dateModified": "2026-11-30",
                 "potentialAction": {
                   "@type": "SearchAction",
                   "target": {
@@ -208,6 +220,8 @@ export default function RootLayout({
         />
       </head>
       <body suppressHydrationWarning>
+        <a href="#main-content" className="skipLink">Skip to main content</a>
+        <DeferredDevicon />
         <SmoothScrollProvider />
         <Navbar />
         <div style={{ flex: 1 }}>

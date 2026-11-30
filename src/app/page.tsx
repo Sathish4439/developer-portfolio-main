@@ -66,20 +66,20 @@ const featuredProjects = [
 
 export default function Home() {
   return (
-    <main className={`${styles.main} fadeIn`}>
+    <main id="main-content" className={`${styles.main} fadeIn`}>
       {/* ─────────── HERO ─────────── */}
       <section className={styles.heroSection}>
         <h1 className={styles.heroH1}>Sathish G — Full-Stack &amp; Mobile App Engineer — Scalable Digital Products</h1>
 
         {/* ── DESKTOP HERO: PORT | image | FOLIO (hidden on mobile) ── */}
         <div className={`${styles.heroTitleRow} ${styles.heroDesktop}`}>
-          <AnimeReveal direction="fade" duration={800} delay={100} className={styles.portSide}>
+          <div className={styles.portSide}>
             <div>
               <span className={styles.heroWord}>PORT</span>
             </div>
-          </AnimeReveal>
+          </div>
 
-          <AnimeReveal direction="fade" duration={1000} delay={300} className={styles.heroImgWrap}>
+          <div className={styles.heroImgWrap}>
             <div style={{ display: "contents" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -91,27 +91,23 @@ export default function Home() {
                 className={styles.heroImg}
               />
             </div>
-          </AnimeReveal>
+          </div>
 
-          <AnimeReveal direction="fade" duration={800} delay={100} className={styles.folioSide}>
+          <div className={styles.folioSide}>
             <div>
               <span className={styles.heroWord}>FOLIO</span>
               {/* Yellow badge under FOLIO */}
-              <AnimeReveal direction="fade" duration={600} delay={500}>
-                <div className={styles.heroBadgeWrap}>
-                  <div className={styles.heroBadgeBg} />
-                  <div className={styles.heroBadgeText}>Full Stack &amp; Mobile Engineer</div>
-                </div>
-              </AnimeReveal>
+              <div className={styles.heroBadgeWrap}>
+                <div className={styles.heroBadgeBg} />
+                <div className={styles.heroBadgeText}>Full Stack &amp; Mobile Engineer</div>
+              </div>
               {/* Geo Location & Remote Badge */}
-              <AnimeReveal direction="fade" duration={600} delay={650}>
-                <div className={styles.locationBadge}>
-                  <span className={styles.locationPin}>🌐</span>
-                  <span className={styles.locationText}>Available Worldwide • India (IST) • Remote / Contract</span>
-                </div>
-              </AnimeReveal>
+              <div className={styles.locationBadge}>
+                <span className={styles.locationPin}>🌐</span>
+                <span className={styles.locationText}>Available Worldwide • India (IST) • Remote / Contract</span>
+              </div>
             </div>
-          </AnimeReveal>
+          </div>
         </div>
 
         {/* ── MOBILE HERO: stacked image + text (hidden on desktop) ── */}
@@ -184,10 +180,13 @@ export default function Home() {
                 Sathish <span className={styles.accent}>G</span>
               </h2>
               <p className={styles.introTagline}>
-                Full-Stack Mobile Engineer &amp; Product Architect collaborating with startups and growing businesses worldwide — Specializing in cross-platform Android &amp; iOS mobile apps, high-concurrency Node.js REST microservices, and modern React/Next.js platforms.
+                I build fast Flutter mobile apps, clean Node.js backends, and modern React web apps for startups and local businesses.
               </p>
               <p className={styles.introDesc}>
-                With nearly 3 years of production engineering experience across fast-growing tech startups (Dhigrowth, Elanoxtech, Befhue), I design, build, and deploy end-to-end digital software. From architecting offline-first SQLite databases with background location synchronization to deploying Docker containers on AWS EC2 behind Nginx reverse proxies, I focus on clean code, responsive API architecture, and reliable performance. Whether you need a dedicated partner for <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance Flutter app development</Link>, an MVP ready for global users, or custom business software serving <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>, I deliver production software built for scale and measurable business impact.
+                I have nearly 3 years of experience shipping live apps and business tools. I work directly with founders from first call to launch. Whether you need{" "}
+                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance Flutter app development</Link>, a new startup MVP, or custom business software in{" "}
+                <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and{" "}
+                <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>, you get clean code and full ownership.
               </p>
               <Link href="/about" className={styles.introCta}>
                 Learn More &rarr;

@@ -360,7 +360,7 @@
   font-family: 'Londrina Solid', Helvetica, sans-serif;
   font-size: 14px;
   font-weight: 300;
-  color: rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.78);
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }
@@ -528,7 +528,7 @@
   font-size: clamp(16px, 1.5vw, 20px);
   font-weight: 300;
   line-height: 1.5;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.78);
   max-width: 100%;
 }
 
@@ -639,7 +639,7 @@
   font-family: 'Londrina Solid', Helvetica, sans-serif;
   font-size: clamp(16px, 1.5vw, 22px);
   font-weight: 300;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 /* ─── SERVICES ───────────────────────────────────────── */
@@ -740,7 +740,7 @@
   font-family: 'Londrina Solid', Helvetica, sans-serif;
   font-size: 16px;
   font-weight: 300;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.78);
   max-height: 0;
   overflow: hidden;
   opacity: 0;
@@ -800,7 +800,7 @@
   font-family: 'League Gothic', Helvetica, sans-serif;
   font-size: clamp(22px, 3vw, 40px);
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.78);
   letter-spacing: 0.03em;
   transition: all 0.3s;
   cursor: default;
@@ -1016,7 +1016,7 @@
 .duration {
   font-family: 'Inter', sans-serif;
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.78);
   font-weight: 500;
 }
 
@@ -1036,7 +1036,7 @@
 .loc {
   font-family: 'Inter', sans-serif;
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .timelineDesc {

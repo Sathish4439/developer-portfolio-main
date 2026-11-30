@@ -92,6 +92,7 @@ export default function Footer() {
                   <li key={label}>
                     <Link
                       href={href}
+                      prefetch={false}
                       className={styles.colLink}
                       target={href.startsWith("http") ? "_blank" : undefined}
                       rel="noopener noreferrer"
@@ -111,7 +112,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className={styles.bottom}>
           <span className={styles.copy}>© {year} Sathish G. All rights reserved.</span>
-          <span className={styles.copy}>Built with Next.js &amp; ♥</span>
+          <span className={styles.copy}>Built with Next.js &amp; ♥ &bull; <time dateTime="2026-11-30">Updated Nov 2026</time></span>
         </div>
       </div>
     </footer>

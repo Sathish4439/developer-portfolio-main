@@ -96,17 +96,19 @@ export default function Home() {
           <div className={styles.folioSide}>
             <div>
               <span className={styles.heroWord}>FOLIO</span>
-              {/* Yellow badge under FOLIO */}
-              <div className={styles.heroBadgeWrap}>
-                <div className={styles.heroBadgeBg} />
-                <div className={styles.heroBadgeText}>Full Stack &amp; Mobile Engineer</div>
-              </div>
-              {/* Geo Location & Remote Badge */}
-              <div className={styles.locationBadge}>
-                <span className={styles.locationPin}>🌐</span>
-                <span className={styles.locationText}>Available Worldwide • India (IST) • Remote / Contract</span>
-              </div>
             </div>
+          </div>
+        </div>
+
+        {/* Centered Role & Availability Meta Row (Desktop) */}
+        <div className={`${styles.heroMetaRow} ${styles.heroDesktop}`}>
+          <div className={styles.heroBadgeWrap}>
+            <div className={styles.heroBadgeBg} />
+            <div className={styles.heroBadgeText}>Full Stack &amp; Mobile Engineer</div>
+          </div>
+          <div className={styles.locationBadge}>
+            <span className={styles.locationPin}>🌐</span>
+            <span className={styles.locationText}>Available Worldwide • India (IST) • Remote</span>
           </div>
         </div>
 
@@ -138,10 +140,14 @@ export default function Home() {
           </div>
         </div>
 
+        <p className={styles.heroOffer}>
+          I build cross-platform Flutter apps, Node.js MVPs, and custom business software for startups and growing businesses.
+        </p>
+
         {/* Hero CTA & Availability */}
         <div className={styles.heroCta}>
           <Link href="/contact" className={styles.heroContactBtn}>
-            🚀 Discuss Your Project &rarr;
+            Discuss Your Project &rarr;
           </Link>
           <a
             href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
@@ -151,14 +157,9 @@ export default function Home() {
           >
             💬 Chat on WhatsApp
           </a>
-          <a
-            href="/Sathish_G_Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.heroResumeBtn}
-          >
-            Resume &rarr;
-          </a>
+          <Link href="/work" className={styles.heroResumeBtn}>
+            View Case Studies &rarr;
+          </Link>
         </div>
 
         {/* Scroll indicator */}

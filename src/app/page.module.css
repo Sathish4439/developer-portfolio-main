@@ -30,6 +30,7 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  padding-top: 96px;
   padding-bottom: 2.5rem;
 }
 
@@ -109,76 +110,98 @@
   width: 100%;
   height: auto;
   display: block;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 16px;
   filter: drop-shadow(0 0 60px rgba(163, 230, 53, 0.15));
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
 }
 
-/* "Full Stack & Flutter Engineer" yellow badge under FOLIO */
+.heroMetaRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  z-index: 30;
+}
+
+.heroOffer {
+  margin-top: 1.25rem;
+  max-width: 660px;
+  text-align: center;
+  color: #d4d4d8;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.5;
+  z-index: 30;
+}
+
+/* "Full Stack & Mobile Engineer" badge */
 .heroBadgeWrap {
-  position: absolute;
-  bottom: -44px;
-  right: 0;
+  position: relative;
   z-index: 40;
-  width: clamp(180px, 28vw, 360px);
-  height: 44px;
+  padding: 0 1.25rem;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .heroBadgeBg {
   position: absolute;
   inset: 0;
   background: #a3e635;
-  border-radius: 2px;
-  transform: rotate(-1.03deg);
+  border-radius: 4px;
+  transform: rotate(-1deg);
 }
 
 .heroBadgeText {
-  position: absolute;
-  inset: 0;
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: 'Londrina Solid', Helvetica, sans-serif;
-  font-size: clamp(13px, 2vw, 28px);
+  font-size: clamp(14px, 1.6vw, 20px);
   font-weight: 900;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   color: #000;
   white-space: nowrap;
-  transform: rotate(-1deg);
 }
 
 .locationBadge {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  margin-top: 1rem;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 0.45rem 1.1rem;
   border-radius: 9999px;
-  transform: rotate(1deg);
-  align-self: flex-start;
+  white-space: nowrap;
 }
 
 .locationPin {
-  font-size: clamp(14px, 2vw, 20px);
+  font-size: 16px;
 }
 
 .locationText {
   font-family: 'Londrina Solid', Helvetica, sans-serif;
-  font-size: clamp(12px, 1.8vw, 22px);
+  font-size: clamp(13px, 1.4vw, 17px);
   font-weight: 300;
-  color: rgba(255, 255, 255, 0.85);
-  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: 0.04em;
 }
 
 .heroWaBtn {
   font-family: 'Londrina Solid', sans-serif;
   font-size: 18px;
   font-weight: 900;
-  color: #fff;
-  background: #25D366;
+  color: #25D366;
+  background: rgba(37, 211, 102, 0.08);
   border: 2px solid #25D366;
-  padding: 0.6rem 1.5rem;
+  padding: 0.65rem 1.5rem;
   border-radius: 9999px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -191,47 +214,49 @@
 }
 
 .heroWaBtn:hover {
-  background: transparent;
-  color: #25D366;
+  background: #25D366;
+  color: #000;
 }
 
 .heroResumeBtn {
   font-family: 'Londrina Solid', sans-serif;
   font-size: 18px;
   font-weight: 900;
-  color: #000;
-  background: #a3e635;
-  border: 2px solid #a3e635;
-  padding: 0.6rem 1.5rem;
+  color: #e4e4e7;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  padding: 0.65rem 1.5rem;
   border-radius: 9999px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   transition: all 0.22s ease;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .heroResumeBtn:hover {
-  background: transparent;
-  color: #a3e635;
+  border-color: #fff;
+  color: #fff;
 }
 
 .heroContactBtn {
   font-family: 'Londrina Solid', sans-serif;
   font-size: 18px;
   font-weight: 900;
-  color: #fff;
-  background: transparent;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  padding: 0.6rem 1.5rem;
+  color: #000;
+  background: #a3e635;
+  border: 2px solid #a3e635;
+  padding: 0.65rem 1.6rem;
   border-radius: 9999px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   transition: all 0.22s ease;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .heroContactBtn:hover {
-  border-color: #a3e635;
+  background: transparent;
   color: #a3e635;
 }
 

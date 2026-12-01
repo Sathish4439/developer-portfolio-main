@@ -182,6 +182,12 @@ export default function ErpSoftwareDeveloperCoimbatore() {
           Designing and engineering custom ERP systems tailored to Coimbatore&apos;s industrial DNA. Eliminate disconnected spreadsheets, automate factory workflows, track multi-warehouse inventory, and control billing with complete source code ownership.
         </p>
 
+        {/* GEO Answer-First Overview */}
+        <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
+          <strong style={{ color: "#a3e635" }}>Overview: </strong>
+          Sathish G builds custom ERP, inventory management, and offline-first retail POS systems (such as MyShop POS and Premium Parts ERP) for businesses in Coimbatore, Karur, Tiruppur, and Erode—with full source code ownership and zero recurring per-user license fees.
+        </div>
+
         {/* Local Advantage Banner */}
         <div className={styles.trustBox}>
           <div className={styles.trustItem}>

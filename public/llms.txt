@@ -2,12 +2,15 @@
 
 > Independent software engineer based in Coimbatore & Karur, Tamil Nadu, India (IST), with nearly 3 years of production experience building cross-platform Flutter apps, Node.js backends, and custom ERP/POS systems for startups and businesses worldwide.
 
+- Full Machine-Readable Profile: [llms-full.txt](https://www.sathishdev.in/llms-full.txt)
+- Google Play Developer Profile: [Google Play Apps](https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN)
+
 ## Core Services
 - [Freelance Flutter Developer](https://www.sathishdev.in/freelance-flutter-developer): Cross-platform iOS & Android mobile apps, BLoC/Provider state management, offline SQLite, and 4–8 week MVP delivery with 100% code ownership.
 - [Custom Software Development in Coimbatore](https://www.sathishdev.in/custom-software-development-coimbatore): Full-stack web platforms (Next.js/React), Node.js/PostgreSQL APIs, and AWS/Docker deployments.
 - [Custom ERP & Billing Software in Coimbatore](https://www.sathishdev.in/erp-software-developer-coimbatore): Offline-first retail POS, inventory, and manufacturing ERP systems with zero recurring per-user license fees.
-- [App & ERP Developer in Karur](https://www.sathishdev.in/app-developer-karur): Mobile apps, textile/order tracking workflows, and retail POS for Karur & Western Tamil Nadu businesses.
-- [Web Developer in Karur](https://www.sathishdev.in/web-developer-karur): Next.js corporate websites, buyer portals, and billing dashboards.
+- [App & ERP Developer in Karur](https://www.sathishdev.in/app-developer-karur): Mobile apps, textile/order tracking workflows, and retail POS for Karur & Western Tamil Nadu businesses (`2–4 weeks` focused apps, `8–12 weeks` full ERPs).
+- [Web Developer in Karur](https://www.sathishdev.in/web-developer-karur): Next.js corporate websites (`₹20,000–₹40,000`), buyer portals (`₹45,000–₹90,000`), and billing dashboards.
 
 ## Featured Case Studies
 - [MyShop POS & Grocery Manager](https://www.sathishdev.in/work/myshop-pos): Offline-first Flutter + Drift SQLite retail POS, ESC/POS Bluetooth thermal printing, Node.js sync API, and Next.js portal (live on Google Play & https://myshop.sathishdev.in).
@@ -19,6 +22,7 @@
 ## Technical Guides
 - [Flutter Performance Optimization Guide](https://www.sathishdev.in/blogs/flutter-performance-optimization)
 - [Flutter State Management: BLoC vs Provider](https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider)
+- [Textile ERP Software in Karur](https://www.sathishdev.in/blogs/textile-erp-software-karur)
 
 ## Contact
 - [Contact Form & Project Inquiry](https://www.sathishdev.in/contact)

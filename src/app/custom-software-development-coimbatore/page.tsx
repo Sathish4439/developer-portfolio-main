@@ -158,6 +158,12 @@ export default function CustomSoftwareDevelopmentCoimbatore() {
           Delivering tailor-made digital products that scale. From mobile applications and responsive web platforms to high-concurrency cloud backends and industrial ERP workstations for Coimbatore enterprises and global founders.
         </p>
 
+        {/* GEO Answer-First Overview */}
+        <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
+          <strong style={{ color: "#a3e635" }}>Overview: </strong>
+          Sathish G is an independent Full-Stack &amp; Flutter Engineer in Coimbatore with nearly 3 years of production experience. He builds iOS/Android mobile apps, Next.js web portals, Node.js APIs, and custom ERP/POS systems with 100% source code ownership and zero agency markups.
+        </div>
+
         {/* Local Advantage Banner */}
         <div className={styles.trustBox}>
           <div className={styles.trustItem}>

@@ -178,7 +178,7 @@ export default function AppDeveloperKarur() {
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Engineering high-performance custom business software, textile ERPs, retail POS billing systems, and cloud-backed applications for Karur manufacturers, exporters, and retailers. Delivered directly by Sathish G with zero agency markups.
+          Custom mobile apps, textile ERPs, and offline retail POS billing systems for Karur businesses. Work directly with Sathish G from first call to launch with zero agency markups.
         </p>
 
         {/* AI Overview & Local Knowledge Graph Definition */}
@@ -508,6 +508,61 @@ export default function AppDeveloperKarur() {
                 </a>
               </div>
             </div>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "1rem", marginTop: "2rem" }}>
+            <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/projects/myshop/01_dashboard.jpg" alt="MyShop POS executive store dashboard built for Tamil Nadu retail businesses" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Live Sales &amp; Margin Dashboard</figcaption>
+            </figure>
+            <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/projects/myshop/02_pos_billing.jpg" alt="Offline-first barcode POS billing screen for Karur grocery and retail shops" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Offline Barcode POS Billing</figcaption>
+            </figure>
+            <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/projects/myshop/05_thermal_receipt.jpg" alt="ESC/POS Bluetooth thermal receipt printing for local Karur distributors" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Thermal Receipt Printing</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        {/* 4.5 Project Scope & Timeline Table */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Project Scope, Timelines &amp; Engagement Options</h2>
+          <div style={{ overflowX: "auto", marginTop: "1rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.95rem", color: "#d4d4d8" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(163,230,53,0.4)", color: "#a3e635" }}>
+                  <th style={{ padding: "0.85rem" }}>Solution Type</th>
+                  <th style={{ padding: "0.85rem" }}>Best For</th>
+                  <th style={{ padding: "0.85rem" }}>Typical Timeline</th>
+                  <th style={{ padding: "0.85rem" }}>Pricing Approach</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Business Website / Buyer Portal</td>
+                  <td style={{ padding: "0.85rem" }}>Exporters, manufacturers, &amp; service firms</td>
+                  <td style={{ padding: "0.85rem" }}>2 – 3 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>₹20,000 – ₹40,000 (sites) / ₹45,000 – ₹90,000 (portals)</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Focused Mobile App / Retail POS</td>
+                  <td style={{ padding: "0.85rem" }}>Retail billing, field staff, or single-role MVP</td>
+                  <td style={{ padding: "0.85rem" }}>2 – 4 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Fixed-milestone quote (100% code ownership)</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Custom Textile ERP / Multi-App Suite</td>
+                  <td style={{ padding: "0.85rem" }}>Factories, distributors, &amp; multi-branch teams</td>
+                  <td style={{ padding: "0.85rem" }}>8 – 12 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Phased milestones (zero recurring per-user fees)</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </section>
 

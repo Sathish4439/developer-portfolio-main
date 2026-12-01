@@ -101,6 +101,16 @@ export async function getUserOrders(userId: string) {
             For synchronous requests between microservices, use lightweight HTTP client instances with exponential backoff retries. For asynchronous event-driven updates (such as order confirmation emails), publish events via RabbitMQ or Redis Pub/Sub channels.
           </p>
         </article>
+
+        <div style={{ background: "rgba(163, 230, 53, 0.06)", border: "1px solid rgba(163, 230, 53, 0.3)", borderRadius: "12px", padding: "1.25rem", margin: "2rem 0 1.5rem" }}>
+          <strong style={{ color: "#a3e635", fontSize: "1.05rem" }}>Need a Scalable Node.js Backend or Custom Software?</strong>
+          <p style={{ color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6", marginTop: "0.5rem" }}>
+            Explore{" "}
+            <Link href="/custom-software-development-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>Custom Software Development in Coimbatore</Link>,{" "}
+            <Link href="/nodejs-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Node.js Backend Services</Link>, or{" "}
+            <Link href="/contact" style={{ color: "#a3e635", textDecoration: "underline" }}>Discuss Your Project</Link>.
+          </p>
+        </div>
       </div>
     </main>
   );

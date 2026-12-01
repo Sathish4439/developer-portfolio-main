@@ -277,6 +277,12 @@ export default function TextileErpKarurBlog() {
               <Link href="/app-developer-karur" className={styles.ctaCallBtn} style={{ background: 'transparent', border: '1px solid #a3e635', color: '#a3e635' }}>
                 View Karur Development Services &rarr;
               </Link>
+              <Link href="/erp-software-developer-coimbatore" className={styles.ctaCallBtn} style={{ background: 'transparent', border: '1px solid rgba(255,255,255,0.25)', color: '#fff' }}>
+                Custom ERP Software &rarr;
+              </Link>
+              <Link href="/work/premium-parts" className={styles.ctaCallBtn} style={{ background: 'transparent', border: '1px solid rgba(255,255,255,0.25)', color: '#fff' }}>
+                Premium Parts ERP Case Study &rarr;
+              </Link>
             </div>
           </div>
         </article>

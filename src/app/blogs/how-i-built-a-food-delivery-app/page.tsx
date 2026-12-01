@@ -93,6 +93,16 @@ export default function FoodDeliveryAppBlog() {
           </p>
         </article>
 
+        <div style={{ background: "rgba(163, 230, 53, 0.06)", border: "1px solid rgba(163, 230, 53, 0.3)", borderRadius: "12px", padding: "1.25rem", margin: "2rem 0 1.5rem" }}>
+          <strong style={{ color: "#a3e635", fontSize: "1.05rem" }}>Building an On-Demand or Delivery App?</strong>
+          <p style={{ color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6", marginTop: "0.5rem" }}>
+            Explore the full{" "}
+            <Link href="/work/judah-food-delivery" style={{ color: "#a3e635", textDecoration: "underline" }}>Judah Food Delivery Case Study</Link>,{" "}
+            <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Freelance Flutter Development</Link>, or{" "}
+            <Link href="/contact" style={{ color: "#a3e635", textDecoration: "underline" }}>Discuss Your Project</Link>.
+          </p>
+        </div>
+
         <div className={styles.tags}>
           <span className={styles.tagPill}>#flutter</span>
           <span className={styles.tagPill}>#socketio</span>

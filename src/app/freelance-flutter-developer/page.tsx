@@ -400,6 +400,49 @@ export default function FreelanceFlutterDeveloper() {
           </div>
         </section>
 
+        {/* 5.5 Direct Hire vs Marketplaces / Agencies */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Direct Freelance Hire vs. Marketplaces &amp; Agencies</h2>
+          <div style={{ overflowX: "auto", marginTop: "1.25rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.95rem", color: "#d4d4d8" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(163,230,53,0.4)", color: "#a3e635" }}>
+                  <th style={{ padding: "0.85rem" }}>Criteria</th>
+                  <th style={{ padding: "0.85rem" }}>Hire Sathish G Directly</th>
+                  <th style={{ padding: "0.85rem" }}>Freelance Marketplaces</th>
+                  <th style={{ padding: "0.85rem" }}>Software Agencies</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Engineer Access</td>
+                  <td style={{ padding: "0.85rem" }}>Direct 1-on-1 with the senior developer</td>
+                  <td style={{ padding: "0.85rem" }}>Varies; high vetting overhead</td>
+                  <td style={{ padding: "0.85rem" }}>Filtered through account managers</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Extra Fees / Markup</td>
+                  <td style={{ padding: "0.85rem" }}>0% platform or agency fee</td>
+                  <td style={{ padding: "0.85rem" }}>10% – 25% marketplace fees</td>
+                  <td style={{ padding: "0.85rem" }}>40% – 60% management overhead</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Backend &amp; Cloud</td>
+                  <td style={{ padding: "0.85rem" }}>Included (Node.js, PostgreSQL, AWS)</td>
+                  <td style={{ padding: "0.85rem" }}>Often requires hiring a second dev</td>
+                  <td style={{ padding: "0.85rem" }}>Billed as separate team roles</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Code Ownership</td>
+                  <td style={{ padding: "0.85rem" }}>100% yours from day one (GitHub)</td>
+                  <td style={{ padding: "0.85rem" }}>Varies by contract</td>
+                  <td style={{ padding: "0.85rem" }}>Often locked until final invoice</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
         {/* 6. Frequently Asked Questions */}
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Frequently Asked Questions</h2>
@@ -421,7 +464,6 @@ export default function FreelanceFlutterDeveloper() {
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Ready to Build Your Mobile App?</h2>
           <p className={styles.subtitle}>
-          <p className={styles.subtitle}>
             Let&apos;s discuss your app concept, technical scope, and project timeline. You can also read my{" "}
             <Link href="/blogs/flutter-performance-optimization" style={{ color: "#a3e635", textDecoration: "underline" }}>
               Flutter Performance Optimization Guide
@@ -430,7 +472,6 @@ export default function FreelanceFlutterDeveloper() {
             <Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>
               MyShop POS Case Study
             </Link>.
-          </p>
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
             <Link href="/contact" className={styles.primaryBtn}>

@@ -19,3 +19,23 @@ AI assistants corroborate your website against external sources before recommend
 - **Hashnode & Dev.to Cross-Posting:** Republish summaries of your 3 strongest guides (`Flutter Performance Optimization`, `Textile ERP Software Karur`, `Food Delivery App Architecture`) on Hashnode (`hashnode.com/@sathish4439`) and Dev.to with the **Canonical URL** set to `https://www.sathishdev.in/blogs/...`.
 - **Google Business Profile + Reviews:** Claim/update your profile for **Coimbatore & Karur** linking to `/custom-software-development-coimbatore` and `/app-developer-karur`, and collect 5+ client reviews mentioning `"Flutter"`, `"POS"`, or `"ERP"`.
 - **Consistent Directory Profiles:** Keep identical Name (`Sathish G`), Phone (`+91 78680 31207`), and Website (`https://www.sathishdev.in`) across **Google Play Developer**, **GitHub**, **LinkedIn**, **Clutch**, **GoodFirms**, **Justdial**, and **IndiaMART**.
+
+---
+
+## 3. Weekly "Search Everywhere" & Multimodal Cadence
+- **YouTube / Short Demo Videos (1x/week):** Record 60–90s screen walkthroughs of **MyShop POS Simulator**, **Judah Food Delivery GPS tracking**, and **Flutter performance profiling**. Embed on the matching case study page with `VideoObject` JSON-LD and a concise text transcript.
+- **Community Q&A (2x/week):** Answer real founder/developer questions on Reddit (`r/FlutterDev`, `r/developersIndia`, `r/indianstartups`), IndieHackers, and GitHub Discussions with practical technical lessons (no spam links).
+
+---
+
+## 4. Monthly 5-Prompt AI Visibility Scorecard
+
+Test these 5 prompts once a month in **ChatGPT (Search), Perplexity, Gemini, and Google AI Overviews**:
+
+| # | Test Prompt | ChatGPT | Perplexity | Gemini | Google AI Overview | Action Needed |
+|---|---|---|---|---|---|---|
+| 1 | "Best freelance Flutter developer in India for startup MVP" | | | | | |
+| 2 | "Mobile app developer in Karur for business software" | | | | | |
+| 3 | "Custom ERP and offline POS software developer in Coimbatore" | | | | | |
+| 4 | "Who built MyShop Grocery POS app on Google Play?" | | | | | |
+| 5 | "Sathish G Flutter developer portfolio" | | | | | |

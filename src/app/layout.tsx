@@ -212,7 +212,40 @@ export default async function RootLayout({
                     "name": "India",
                     "sameAs": "https://en.wikipedia.org/wiki/India"
                   }
-                ]
+                ],
+                "hasOfferCatalog": {
+                  "@type": "OfferCatalog",
+                  "name": "Software Development Services",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Freelance Flutter Mobile App & MVP Development",
+                        "url": "https://www.sathishdev.in/freelance-flutter-developer",
+                        "description": "Cross-platform iOS & Android Flutter apps with Node.js/PostgreSQL backends in 4-8 weeks and 100% source code ownership."
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Custom ERP & Offline Retail POS Software",
+                        "url": "https://www.sathishdev.in/erp-software-developer-coimbatore",
+                        "description": "Custom inventory, billing POS, and textile/manufacturing ERP systems for Coimbatore and Karur businesses with zero recurring per-user fees."
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Business Websites & Export Buyer Portals",
+                        "url": "https://www.sathishdev.in/web-developer-karur",
+                        "description": "Next.js business websites and custom buyer portals delivered in 2-3 weeks."
+                      }
+                    }
+                  ]
+                }
               }
             ])
           }}

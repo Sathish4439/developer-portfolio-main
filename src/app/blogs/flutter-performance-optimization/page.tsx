@@ -68,6 +68,11 @@ export default function FlutterPerformanceBlog() {
         </div>
 
         <article className={styles.articleBody}>
+          <div style={{ background: "rgba(163, 230, 53, 0.06)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "10px", padding: "1rem 1.25rem", marginBottom: "1.5rem" }}>
+            <strong style={{ color: "#a3e635" }}>Quick Answer:</strong>{" "}
+            To keep a Flutter app at 60–120 FPS, isolate rebuilds with targeted state selectors (BLoC/Provider) and <code>const</code> widgets, bound cached image memory with <code>memCacheWidth</code>/<code>memCacheHeight</code>, and profile UI vs. Raster threads in Flutter DevTools before optimizing.
+          </div>
+
           <p>
             While Flutter provides 60 FPS performance out of the box, poorly structured state management, deep widget nesting, or unoptimized image caching can introduce UI jank and memory spikes. Here are practical strategies I use in production to keep Flutter apps buttery smooth.
           </p>
@@ -90,6 +95,16 @@ export default function FlutterPerformanceBlog() {
           <h2>4. Profile with Flutter DevTools</h2>
           <p>
             Never guess performance bottlenecks. Use the <strong>Flutter Performance Profiler</strong> in DevTools to inspect frame rendering timelines (Raster vs UI thread latency) and locate slow build callbacks.
+          </p>
+
+          <h2>Frequently Asked Questions</h2>
+          <h3>Why does my Flutter ListView lag when scrolling images?</h3>
+          <p>
+            Unbounded high-resolution images decode at full resolution on the UI/Raster thread. Setting <code>memCacheWidth</code> on <code>cached_network_image</code> and using <code>ListView.builder</code> eliminates frame drops.
+          </p>
+          <h3>When should I hire a specialist for a Flutter performance audit?</h3>
+          <p>
+            If your app drops below 60 FPS on mid-range Android phones, suffers memory crashes, or needs offline SQLite optimization, a focused 1-week audit usually resolves the root cause.
           </p>
         </article>
 

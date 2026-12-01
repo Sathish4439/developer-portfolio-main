@@ -21,7 +21,7 @@ const skills = [
 ];
 
 const stats = [
-  { value: "2+", label: "Years Experience" },
+  { value: "~3", label: "Years Experience" },
   { value: "15+", label: "Projects Done" },
   { value: "1K+", label: "Users Served" },
   { value: "99.9%", label: "Uptime" },
@@ -58,7 +58,7 @@ export default function About() {
                 <span className={styles.accent}>G </span>Sathish 
               </h2>
               <p className={styles.bioParagraph1}>
-                I am a passionate Full-Stack Engineer and specialized Flutter Developer based in Coimbatore, Tamil Nadu. With over 2 years of hands-on experience building production mobile apps and scalable web architectures, I turn complex business ideas into intuitive, high-performance software.
+                I am a passionate Full-Stack Engineer and specialized Flutter Developer based in Coimbatore, Tamil Nadu. With nearly 3 years of hands-on experience building production mobile apps and scalable web architectures, I turn complex business ideas into intuitive, high-performance software.
               </p>
               <p className={styles.bioParagraph2}>
                 My engineering approach bridges frontend aesthetics with rock-solid backend infrastructure. From designing cross-platform Flutter mobile applications for Android &amp; iOS to writing RESTful microservices in Node.js, Prisma ORM, and PostgreSQL, I engineer systems built for speed, security, and enterprise reliability.

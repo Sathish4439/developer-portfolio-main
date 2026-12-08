@@ -4,16 +4,16 @@ import styles from "../flutter-vs-react-native/page.module.css";
 import AnimeReveal from "../../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "How I Built a 3-App Food Delivery Ecosystem with Flutter & Socket.io | Sathish G",
+  title: "How I Built a Food Delivery App (Flutter + Socket.io)",
   description:
-    "An architectural breakdown of building a real-time food ordering network: consumer ordering app, restaurant vendor manager, and rider GPS tracker built with Flutter and Node.js.",
+    "Architecture breakdown of a live 3-app food delivery ecosystem: Flutter state machines, Socket.io GPS tracking, and Node.js order queues.",
   alternates: {
     canonical: "https://www.sathishdev.in/blogs/how-i-built-a-food-delivery-app",
   },
   openGraph: {
-    title: "Building a Food Delivery Platform with Flutter & Socket.io | Sathish G",
+    title: "How I Built a Food Delivery App (Flutter + Socket.io)",
     description:
-      "Real-time food delivery app architecture: state machines, WebSockets, map tracking, and node server setup.",
+      "Architecture breakdown of a live 3-app food delivery ecosystem: Flutter state machines, Socket.io GPS tracking, and Node.js order queues.",
     url: "https://www.sathishdev.in/blogs/how-i-built-a-food-delivery-app",
   },
 };

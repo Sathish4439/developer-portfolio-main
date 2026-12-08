@@ -322,6 +322,38 @@ export default function FreelanceFlutterDeveloper() {
           </div>
         </section>
 
+        {/* Fixed-Scope MVP Milestone Breakdown & Verified Live Proof */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Fixed-Scope MVP Milestone Breakdown (4–8 Weeks)</h2>
+          <div className={styles.gridTwo} style={{ marginTop: "1.25rem" }}>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>Week 1–2: Architecture &amp; Core Flows</h3>
+              <p className={styles.cardDesc}>
+                PostgreSQL/Node.js API schema, authentication, navigation shell, and primary user screens committed daily to your GitHub repo.
+              </p>
+            </div>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>Week 3–6: Integrations &amp; Store Release</h3>
+              <p className={styles.cardDesc}>
+                Razorpay/Stripe payments, push notifications, offline SQLite caching, internal APK/TestFlight builds, and Google Play / App Store submission.
+              </p>
+            </div>
+          </div>
+          <div style={{ marginTop: "1.25rem", padding: "1rem 1.25rem", borderRadius: "10px", border: "1px solid rgba(163, 230, 53, 0.25)", background: "rgba(163, 230, 53, 0.05)", display: "flex", flexWrap: "wrap", gap: "1rem", alignItems: "center", justifyContent: "space-between" }}>
+            <span style={{ fontSize: "0.95rem", color: "#e4e4e7" }}>
+              <strong style={{ color: "#a3e635" }}>Verified Live Production Apps:</strong> Shipped on Google Play &amp; GitHub — inspect live builds before you hire.
+            </span>
+            <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
+              <a href="https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline", fontSize: "0.9rem" }}>
+                Google Play Console &rarr;
+              </a>
+              <a href="https://github.com/Sathish4439" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline", fontSize: "0.9rem" }}>
+                GitHub (@Sathish4439) &rarr;
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* 3. Full-Stack Capability: Flutter + Node.js + AWS */}
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Full-Stack Capability: Flutter + Node.js + AWS</h2>

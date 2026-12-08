@@ -603,6 +603,35 @@ export default function AppDeveloperKarur() {
           </div>
         </section>
 
+        {/* Verified Engineering Proof */}
+        <section className={styles.section}>
+          <div style={{ padding: "1.25rem", borderRadius: "12px", border: "1px solid rgba(163, 230, 53, 0.25)", background: "rgba(163, 230, 53, 0.05)" }}>
+            <h2 className={styles.cardTitle} style={{ color: "#a3e635", marginBottom: "0.5rem" }}>
+              Verified Engineering Proof &amp; Karur Resources
+            </h2>
+            <p className={styles.cardDesc} style={{ marginBottom: "0.75rem" }}>
+              Verify live shipped Android builds, open-source repositories, and Karur technical guides before booking an on-site meeting:
+            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "1rem", fontSize: "0.92rem" }}>
+              <a href="https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Google Play Console &rarr;
+              </a>
+              <a href="https://github.com/Sathish4439" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                GitHub (@Sathish4439) &rarr;
+              </a>
+              <a href="https://www.linkedin.com/in/sathishgobi/" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                LinkedIn Profile &rarr;
+              </a>
+              <Link href="/blogs/textile-erp-software-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Karur Textile ERP Guide &rarr;
+              </Link>
+              <Link href="/web-developer-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Web Developer in Karur &rarr;
+              </Link>
+            </div>
+          </div>
+        </section>
+
         {/* 8. Consultation CTA */}
         <section className={styles.section}>
           <div className={styles.consultationCard}>

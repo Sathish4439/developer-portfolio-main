@@ -20,6 +20,36 @@ interface Article {
 
 const staticArticles: Article[] = [
   {
+    id: "offline-first-flutter-pos-drift-sqlite",
+    title: "Offline-First Flutter POS with Drift SQLite & Thermal Printing",
+    description: "How to build an offline-first Flutter Windows & Android POS using Drift SQLite, background sync queues, and ESC/POS thermal receipt printing.",
+    url: "/blogs/offline-first-flutter-pos-drift-sqlite",
+    published_at: "2026-12-08T00:00:00Z",
+    reading_time_minutes: 7,
+    tag_list: ["flutter", "sqlite", "pos"],
+    isInternal: true,
+  },
+  {
+    id: "custom-erp-vs-saas-cost-coimbatore",
+    title: "Custom Textile ERP vs SaaS: 3-Year Cost Breakdown (Coimbatore & Tiruppur)",
+    description: "3-year TCO comparison: custom Flutter + Node.js factory ERP vs per-seat SaaS subscriptions for Coimbatore and Tiruppur textile & garment units.",
+    url: "/blogs/custom-erp-vs-saas-cost-coimbatore",
+    published_at: "2026-12-08T00:00:00Z",
+    reading_time_minutes: 6,
+    tag_list: ["erp", "coimbatore", "tiruppur"],
+    isInternal: true,
+  },
+  {
+    id: "realtime-delivery-tracking-nodejs-socketio",
+    title: "Real-Time GPS Delivery Tracking with Node.js, Socket.io & Redis",
+    description: "Engineering low-latency rider GPS tracking with Node.js, Socket.io rooms, Redis pub/sub, and Flutter location streams without battery drain.",
+    url: "/blogs/realtime-delivery-tracking-nodejs-socketio",
+    published_at: "2026-12-08T00:00:00Z",
+    reading_time_minutes: 7,
+    tag_list: ["nodejs", "socketio", "redis"],
+    isInternal: true,
+  },
+  {
     id: "textile-erp-software-karur",
     title: "Textile ERP Software in Karur: What Home Textile Exporters Must Look For (2026)",
     description: "Why off-the-shelf ERPs fail Karur textile exporters, and how custom Flutter + Node.js platforms streamline multi-stage job-work, weaving, dyeing, and container dispatch.",

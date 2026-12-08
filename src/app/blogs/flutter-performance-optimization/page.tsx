@@ -124,11 +124,19 @@ export default function FlutterPerformanceBlog() {
             <strong style={{ color: "#a3e635", fontSize: "1.1rem" }}>Need a Flutter App Audit or Full-Stack Development?</strong>
           </div>
           <p style={{ color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.5", margin: 0 }}>
-            If your mobile app is suffering from UI jank, slow load times, or you are looking to build a high-performance Flutter product from scratch, I can help. See how I achieved 60 FPS offline-first rendering in the{" "}
+            If your mobile app is suffering from UI jank, slow load times, or you are looking to build a high-performance Flutter product from scratch, I can help. Compare{" "}
+            <Link href="/blogs/flutter-state-management-bloc-provider" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              BLoC vs Provider state management
+            </Link>
+            , see 60 FPS offline-first rendering in the{" "}
             <Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>
               MyShop POS Case Study
+            </Link>
+            , or explore{" "}
+            <Link href="/flutter-app-development-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Flutter app development in Coimbatore
             </Link>{" "}
-            or explore{" "}
+            and{" "}
             <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
               Freelance Flutter Development
             </Link>.

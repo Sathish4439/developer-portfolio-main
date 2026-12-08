@@ -255,6 +255,28 @@ export default function GarmentErpTirupur() {
           </div>
         </section>
 
+        {/* Garment & Textile ERP Module Checklist */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Tiruppur Garment &amp; Knitwear ERP Module Checklist</h2>
+          <p className={styles.subtitle} style={{ marginBottom: "1.25rem" }}>
+            Purpose-built modules for Tiruppur knitting, dyeing, cutting, stitching, and export packing operations:
+          </p>
+          <div className={styles.skillsList}>
+            <span className={styles.skillBadge}>Size-Color-Style SKU Matrix</span>
+            <span className={styles.skillBadge}>Cutting-Room Bundle Tracking</span>
+            <span className={styles.skillBadge}>Dyeing Job-Work Shrinkage</span>
+            <span className={styles.skillBadge}>Piece-Rate Tailor Payroll</span>
+            <span className={styles.skillBadge}>Export Packing &amp; Container Manifests</span>
+            <span className={styles.skillBadge}>Buyer Audit Trails (GOTS / SEDEX)</span>
+          </div>
+          <p className={styles.cardDesc} style={{ marginTop: "1rem" }}>
+            Compare 3-year ownership costs in{" "}
+            <Link href="/blogs/custom-erp-vs-saas-cost-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Custom Textile ERP vs SaaS Cost Breakdown
+            </Link>.
+          </p>
+        </section>
+
         {/* 2. Real Production Proof */}
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Production-Tested Software Proof</h2>

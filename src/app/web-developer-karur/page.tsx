@@ -262,11 +262,20 @@ export default function WebDeveloperKarur() {
           <div className={styles.skillsList} style={{ marginTop: "2rem" }}>
             <span className={styles.skillBadge}>Next.js Web Applications</span>
             <span className={styles.skillBadge}>React UI</span>
-            <span className={styles.skillBadge}>WhatsApp Automation</span>
+            <span className={styles.skillBadge}>UPI &amp; GST Invoicing</span>
+            <span className={styles.skillBadge}>WhatsApp Order Alerts</span>
+            <span className={styles.skillBadge}>Tamil &amp; English Bilingual UI</span>
             <span className={styles.skillBadge}>Local SEO Karur</span>
             <span className={styles.skillBadge}>Textile Catalog Portals</span>
             <span className={styles.skillBadge}>PostgreSQL &amp; Node.js</span>
             <span className={styles.skillBadge}>Cloud AWS Deployment</span>
+          </div>
+
+          <div className={styles.card} style={{ marginTop: "1.5rem" }}>
+            <h3 className={styles.cardTitle}>Karur Commerce, Bilingual UI &amp; Local Industrial Coverage</h3>
+            <p className={styles.cardDesc}>
+              Built specifically for Karur exporters, showrooms, and B2B distributors: every web platform supports <strong>UPI &amp; Razorpay checkout with automated GST invoices</strong>, instant <strong>WhatsApp order &amp; inquiry alerts</strong>, and optional <strong>English + Tamil bilingual UI</strong> for floor supervisors. Available for direct on-site requirements sessions across <strong>Vengamedu, Sengunthapuram, Vaiyapuri Nagar, Kovai Road, and Gandhigramam</strong>.
+            </p>
           </div>
         </section>
 

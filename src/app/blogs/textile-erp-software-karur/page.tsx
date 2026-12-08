@@ -275,7 +275,10 @@ export default function TextileErpKarurBlog() {
                 💬 WhatsApp Sathish
               </a>
               <Link href="/app-developer-karur" className={styles.ctaCallBtn} style={{ background: 'transparent', border: '1px solid #a3e635', color: '#a3e635' }}>
-                View Karur Development Services &rarr;
+                View Karur App Services &rarr;
+              </Link>
+              <Link href="/web-developer-karur" className={styles.ctaCallBtn} style={{ background: 'transparent', border: '1px solid rgba(255,255,255,0.25)', color: '#fff' }}>
+                Web Developer in Karur &rarr;
               </Link>
               <Link href="/erp-software-developer-coimbatore" className={styles.ctaCallBtn} style={{ background: 'transparent', border: '1px solid rgba(255,255,255,0.25)', color: '#fff' }}>
                 Custom ERP Software &rarr;

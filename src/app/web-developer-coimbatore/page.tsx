@@ -5,16 +5,16 @@ import AnimeReveal from "../../components/AnimeReveal";
 import Testimonials from "../../components/Testimonials";
 
 export const metadata: Metadata = {
-  title: "Web Developer in Coimbatore — Next.js & React Apps | Sathish G",
+  title: "Web Developer Coimbatore — Next.js & B2B Portals",
   description:
-    "Web developer in Coimbatore building Next.js web applications, client portals, and Node.js APIs for startups and businesses. See portfolio.",
+    "Hire a Coimbatore web developer for fast Next.js websites, B2B portals & SEO dashboards. Transparent pricing from ₹25,000. Direct engineer.",
   alternates: {
     canonical: "https://www.sathishdev.in/web-developer-coimbatore",
   },
   openGraph: {
-    title: "Web Developer in Coimbatore — Next.js & React Apps | Sathish G",
+    title: "Web Developer Coimbatore — Next.js & B2B Portals",
     description:
-      "Modern web development in Coimbatore by Sathish G. Custom Next.js web apps, admin portals, e-commerce platforms, and scalable cloud backends.",
+      "Fast Next.js business websites, B2B portals, and SEO-ready admin dashboards in Coimbatore by Sathish G.",
     url: "https://www.sathishdev.in/web-developer-coimbatore",
     type: "website",
     images: [
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Developer in Coimbatore — Next.js & React Apps | Sathish G",
+    title: "Web Developer Coimbatore — Next.js & B2B Portals",
     description:
-      "High-performance React & Next.js web development for Coimbatore businesses and global founders.",
+      "Fast Next.js business websites, B2B portals, and SEO-ready admin dashboards in Coimbatore.",
     images: ["https://www.sathishdev.in/sathish.png"],
   },
 };
@@ -156,7 +156,15 @@ export default function WebDeveloperCoimbatore() {
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Designing and engineering lightning-fast modern websites, SaaS platforms, and enterprise web dashboards for Coimbatore startups, manufacturers, and growing businesses. Direct engineer accountability with zero agency fluff.
+          Engineering SEO-first Next.js business websites, React B2B customer portals, and fast web dashboards for Coimbatore startups, manufacturers, and growing teams. Need a mobile app or factory ERP instead? See my{" "}
+          <Link href="/flutter-app-development-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+            Flutter app development in Coimbatore
+          </Link>{" "}
+          or{" "}
+          <Link href="/erp-software-developer-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+            Coimbatore ERP software engineering
+          </Link>{" "}
+          services.
         </p>
 
         {/* Local Trust Banner */}

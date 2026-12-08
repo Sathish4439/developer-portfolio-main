@@ -307,6 +307,53 @@ export default function FlutterAppDevelopmentCoimbatore() {
         </section>
 
         {/* 4. Client Testimonials */}
+        {/* Direct Engineer vs Coimbatore Agency Comparison */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Direct Senior Flutter Engineer vs Coimbatore Agency</h2>
+          <p className={styles.subtitle} style={{ marginBottom: "1.25rem" }}>
+            Compare working directly with an independent senior Flutter engineer against hiring a multi-layered local software agency.
+          </p>
+          <div style={{ overflowX: "auto", marginBottom: "1.5rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.92rem", background: "rgba(255,255,255,0.02)", borderRadius: "10px" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.18)", textAlign: "left" }}>
+                  <th style={{ padding: "0.75rem" }}>Comparison Criteria</th>
+                  <th style={{ padding: "0.75rem", color: "#a3e635" }}>Sathish G (Direct Engineer)</th>
+                  <th style={{ padding: "0.75rem" }}>Typical Coimbatore Agency</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>Who Writes Your Code</td>
+                  <td style={{ padding: "0.75rem" }}>Senior engineer directly (~3 yrs, 15+ apps)</td>
+                  <td style={{ padding: "0.75rem" }}>Account manager hands off to junior devs</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>IP &amp; Source Code Ownership</td>
+                  <td style={{ padding: "0.75rem" }}>100% GitHub/GitLab ownership from Day 1</td>
+                  <td style={{ padding: "0.75rem" }}>Often withheld until final invoice</td>
+                </tr>
+                <tr style={{ borderBottom: "0px solid rgba(255,255,255,0.08)", borderBottomWidth: "1px" }}>
+                  <td style={{ padding: "0.75rem" }}>MVP Delivery Speed</td>
+                  <td style={{ padding: "0.75rem" }}>4–8 weeks with weekly testable APKs</td>
+                  <td style={{ padding: "0.75rem" }}>10–16 weeks with layered approvals</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.75rem" }}>Pricing Structure</td>
+                  <td style={{ padding: "0.75rem" }}>Fixed-scope milestones, zero agency markup</td>
+                  <td style={{ padding: "0.75rem" }}>Includes PM, sales &amp; office overhead</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className={styles.card}>
+            <h3 className={styles.cardTitle}>100% Source Code &amp; GitHub IP Handover</h3>
+            <p className={styles.cardDesc}>
+              Every sprint commits directly into your organization&apos;s private GitHub or GitLab repository with clean architecture, BLoC/Provider state separation, CI build instructions, and full Google Play / Apple App Store signing credentials owned exclusively by you.
+            </p>
+          </div>
+        </section>
+
         <Testimonials />
 
         {/* 5. FAQs */}

@@ -201,9 +201,9 @@ export default function FlutterDevelopmentService() {
               href: "/flutter-app-development-coimbatore",
             },
             {
-              title: "Flutter Developer in Coimbatore",
+              title: "Freelance Flutter Developer (India & Remote)",
               description: "Senior freelance Flutter developer available for direct hire, hybrid sprints, and dedicated retainer contracts.",
-              href: "/flutter-developer-coimbatore",
+              href: "/freelance-flutter-developer",
             },
             {
               title: "MyShop Grocery POS Case Study",

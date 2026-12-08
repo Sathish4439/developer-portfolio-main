@@ -3,16 +3,16 @@ import Link from "next/link";
 import styles from "../akirva-rider/page.module.css";
 
 export const metadata: Metadata = {
-  title: "Virtual 2 Live — AI Shopping & VR 360 Platform | Flutter Case Study | Sathish G",
+  title: "Virtual 2 Live — 5,000+ Downloads Flutter & Node.js App",
   description:
-    "Case study on building Virtual 2 Live: an AI-powered shopping, VR 360 content, virtual trial room, and no-code customer journey automation platform built with Flutter & Node.js by Sathish G.",
+    "Case study: how Sathish G built Virtual 2 Live with Flutter & Node.js—featuring VR 360 shopping, AI virtual trial room, and 5,000+ downloads.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/virtual-2-live",
   },
   openGraph: {
-    title: "Virtual 2 Live — AI Shopping & VR 360 Platform | Sathish G",
+    title: "Virtual 2 Live — 5,000+ Downloads Flutter & Node.js App",
     description:
-      "AI-powered virtual shopping, VR 360 viewer, and no-code customer journey Flutter mobile app with 5,000+ downloads.",
+      "Case study: how Sathish G built Virtual 2 Live with Flutter & Node.js—featuring VR 360 shopping, AI virtual trial room, and 5,000+ downloads.",
     url: "https://www.sathishdev.in/work/virtual-2-live",
   },
 };

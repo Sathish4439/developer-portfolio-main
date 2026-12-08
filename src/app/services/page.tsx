@@ -60,6 +60,27 @@ export default function Services() {
         </AnimeReveal>
       </section>
 
+      {/* ─────────── REGIONAL & ARCHITECTURE LINKS ─────────── */}
+      <section className={styles.servicesSection} style={{ paddingTop: 0 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", justifyContent: "center" }}>
+          <Link href="/flutter-app-development-coimbatore" className={styles.returnBtn}>
+            Hire Flutter Developer in Coimbatore &rarr;
+          </Link>
+          <Link href="/freelance-flutter-developer" className={styles.returnBtn}>
+            Freelance Flutter Developer &rarr;
+          </Link>
+          <Link href="/nodejs-developer" className={styles.returnBtn}>
+            Node.js Application Developer &rarr;
+          </Link>
+          <Link href="/web-developer-karur" className={styles.returnBtn}>
+            Web Developer in Karur &rarr;
+          </Link>
+          <Link href="/blogs/flutter-state-management-bloc-provider" className={styles.returnBtn}>
+            BLoC vs Provider Guide &rarr;
+          </Link>
+        </div>
+      </section>
+
       {/* ─────────── RETURN FOOTER ─────────── */}
       <section className={styles.returnFooter}>
         <AnimeReveal direction="fade" duration={600}>

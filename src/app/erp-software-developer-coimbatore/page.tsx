@@ -261,6 +261,53 @@ export default function ErpSoftwareDeveloperCoimbatore() {
           </div>
         </section>
 
+        {/* Custom ERP vs ERPNext / SaaS Comparison */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Custom Flutter + Node.js ERP vs ERPNext / SaaS</h2>
+          <p className={styles.subtitle} style={{ marginBottom: "1.25rem" }}>
+            Understand when a custom-built ERP beats recurring SaaS licenses or rigid open-source templates.
+          </p>
+          <div style={{ overflowX: "auto", marginBottom: "1rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.92rem", background: "rgba(255,255,255,0.02)" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.18)", textAlign: "left" }}>
+                  <th style={{ padding: "0.75rem" }}>Factor</th>
+                  <th style={{ padding: "0.75rem", color: "#a3e635" }}>Custom Flutter + Node.js ERP</th>
+                  <th style={{ padding: "0.75rem" }}>ERPNext / Off-the-Shelf SaaS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>Per-User Seat Fees</td>
+                  <td style={{ padding: "0.75rem" }}>Zero recurring per-user charges</td>
+                  <td style={{ padding: "0.75rem" }}>Monthly fee per supervisor &amp; branch</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>Multi-Stage Job-Work</td>
+                  <td style={{ padding: "0.75rem" }}>Built around exact challan &amp; shrinkage rules</td>
+                  <td style={{ padding: "0.75rem" }}>Needs heavy workarounds or paid plugins</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>Offline Factory Floor</td>
+                  <td style={{ padding: "0.75rem" }}>Native Android/Windows SQLite sync</td>
+                  <td style={{ padding: "0.75rem" }}>Browser-only; stalls when Wi-Fi drops</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.75rem" }}>Source Code Ownership</td>
+                  <td style={{ padding: "0.75rem" }}>100% yours on your AWS / VPS</td>
+                  <td style={{ padding: "0.75rem" }}>Vendor lock-in or framework constraints</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className={styles.cardDesc}>
+            Read the full ROI breakdown:{" "}
+            <Link href="/blogs/custom-erp-vs-saas-cost-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Custom Textile ERP vs SaaS Cost in Coimbatore &amp; Tiruppur &rarr;
+            </Link>
+          </p>
+        </section>
+
         {/* 2. Proven Production ERP Projects */}
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Production Systems &amp; Real Proof</h2>

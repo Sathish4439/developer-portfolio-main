@@ -1,16 +1,16 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Sathish G — Full Stack & Flutter Engineer | Coimbatore",
+  title: "Sathish G — ~3 Yrs Experience, 15+ Flutter & Next.js Apps",
   description:
-    "Background, tech stack, and shipped projects of Sathish G, a full stack and mobile engineer specializing in Flutter, Node.js, PostgreSQL, and AWS.",
+    "Meet Sathish G, a Coimbatore & Karur engineer with ~3 years experience shipping 15+ Flutter, Next.js, and Node.js apps for startups and textile ERPs.",
   alternates: {
     canonical: "https://www.sathishdev.in/about",
   },
   openGraph: {
-    title: "About Sathish G — Full Stack & Flutter Engineer | Coimbatore",
+    title: "Sathish G — ~3 Yrs Experience, 15+ Flutter & Next.js Apps",
     description:
-      "Background, tech stack, and shipped projects of Sathish G, a full stack and mobile engineer specializing in Flutter, Node.js, PostgreSQL, and AWS.",
+      "Meet Sathish G, a Coimbatore & Karur engineer with ~3 years experience shipping 15+ Flutter, Next.js, and Node.js apps for startups and textile ERPs.",
     url: "https://www.sathishdev.in/about",
     siteName: "Sathish G",
     type: "profile",

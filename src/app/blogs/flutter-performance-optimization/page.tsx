@@ -138,7 +138,11 @@ export default function FlutterPerformanceBlog() {
             </Link>{" "}
             and{" "}
             <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
-              Freelance Flutter Development
+              Freelance Flutter Development for Startups
+            </Link>{" "}
+            or{" "}
+            <Link href="/full-stack-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Global Remote Full-Stack Engineering
             </Link>.
           </p>
           <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginTop: "0.5rem" }}>

@@ -4,16 +4,16 @@ import styles from "../hire-flutter-developer/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Full Stack Developer India | React, Node.js, Flutter & AWS — Sathish G",
+  title: "Full-Stack Flutter & Next.js Engineer (Remote) | Sathish G",
   description:
-    "Hire Sathish G, a full stack developer skilled in Flutter, React, Next.js, Node.js, PostgreSQL, Prisma, and AWS deployments. Building complete mobile and web ecosystems.",
+    "Hire a remote full-stack engineer for Flutter mobile apps, Next.js web portals, Node.js APIs, and AWS cloud. 4–8 week startup MVPs with USD billing.",
   alternates: {
     canonical: "https://www.sathishdev.in/full-stack-developer",
   },
   openGraph: {
-    title: "Full Stack Developer India | Sathish G",
+    title: "Full-Stack Flutter & Next.js Engineer (Remote) | Sathish G",
     description:
-      "End-to-end full stack web and mobile engineer specializing in Flutter, React, Node.js, PostgreSQL, and AWS.",
+      "Remote full-stack web and mobile engineer specializing in Flutter, Next.js, Node.js, PostgreSQL, and AWS for global startups.",
     url: "https://www.sathishdev.in/full-stack-developer",
     siteName: "Sathish G",
     type: "website",
@@ -84,7 +84,7 @@ export default function FullStackDeveloper() {
         <div className={styles.badge}>END-TO-END ENGINEERING</div>
 
         <AnimeReveal direction="fade" duration={800}>
-          <h1 className={styles.title}>FULL STACK DEVELOPER</h1>
+          <h1 className={styles.title}>FULL-STACK FLUTTER &amp; NEXT.JS ENGINEER (REMOTE)</h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>

@@ -4,16 +4,16 @@ import styles from "../hire-flutter-developer/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Node.js Developer India | REST APIs & Microservices — Sathish G",
+  title: "Node.js, Voice AI & Real-Time Backend Engineer | Sathish G",
   description:
-    "Hire Sathish G, a skilled Node.js backend developer in India. Express.js REST APIs, PostgreSQL, Prisma ORM, MongoDB, Redis caching, and Docker cloud deployments.",
+    "Hire a remote Node.js backend engineer for scalable REST APIs, Twilio Voice AI WebSockets, BullMQ queues, PostgreSQL, Prisma, and Docker AWS deployments.",
   alternates: {
     canonical: "https://www.sathishdev.in/nodejs-developer",
   },
   openGraph: {
-    title: "Node.js Developer India | Sathish G",
+    title: "Node.js, Voice AI & Real-Time Backend Engineer | Sathish G",
     description:
-      "Backend developer specializing in Node.js, Express, PostgreSQL, Prisma, Docker, and scalable REST/GraphQL APIs.",
+      "Remote Node.js backend engineer specializing in real-time WebSockets, Voice AI, PostgreSQL, Prisma, and Docker cloud infrastructure.",
     url: "https://www.sathishdev.in/nodejs-developer",
     siteName: "Sathish G",
     type: "website",
@@ -84,7 +84,7 @@ export default function NodejsDeveloper() {
         <div className={styles.badge}>BACKEND &amp; API ENGINEERING</div>
 
         <AnimeReveal direction="fade" duration={800}>
-          <h1 className={styles.title}>NODE.JS BACKEND DEVELOPER</h1>
+          <h1 className={styles.title}>NODE.JS, VOICE AI &amp; REAL-TIME BACKEND ENGINEER</h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>

@@ -4,16 +4,16 @@ import styles from "../hire-flutter-developer/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Freelance Flutter Developer India & Remote | Sathish G",
+  title: "Freelance Flutter Developer for Startups (Remote) | Sathish",
   description:
-    "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast MVP delivery, live Play Store apps, and direct code ownership.",
+    "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast 4–8 week MVP delivery, USD billing, and 100% GitHub IP ownership.",
   alternates: {
     canonical: "https://www.sathishdev.in/freelance-flutter-developer",
   },
   openGraph: {
-    title: "Freelance Flutter Developer India & Remote | Sathish G",
+    title: "Freelance Flutter Developer for Startups (Remote) | Sathish",
     description:
-      "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast MVP delivery, live Play Store apps, and direct code ownership.",
+      "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast 4–8 week MVP delivery, USD billing, and 100% GitHub IP ownership.",
     url: "https://www.sathishdev.in/freelance-flutter-developer",
     siteName: "Sathish G",
     type: "website",
@@ -148,11 +148,11 @@ export default function FreelanceFlutterDeveloper() {
         <div className={styles.badge}>FREELANCE &amp; CONTRACT SPECIALIST</div>
 
         <AnimeReveal direction="fade" duration={800}>
-          <h1 className={styles.title}>FREELANCE FLUTTER DEVELOPER</h1>
+          <h1 className={styles.title}>FREELANCE FLUTTER DEVELOPER FOR STARTUPS (REMOTE)</h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Need a dedicated freelance mobile app developer in India to turn your startup vision into a high-performance cross-platform Flutter application? I collaborate directly with startup founders, product managers, and digital agencies worldwide to engineer production-ready iOS &amp; Android apps.
+          Need a dedicated freelance mobile app developer to turn your startup vision into a high-performance cross-platform Flutter application? I collaborate directly with founders, CTOs, and digital agencies across the US, UK, EU, UAE, and Singapore to ship production iOS &amp; Android apps.
         </p>
 
         <div className={styles.ctaGrid}>

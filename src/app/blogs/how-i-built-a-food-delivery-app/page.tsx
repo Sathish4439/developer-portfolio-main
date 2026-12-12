@@ -98,7 +98,8 @@ export default function FoodDeliveryAppBlog() {
           <p style={{ color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6", marginTop: "0.5rem" }}>
             Explore the full{" "}
             <Link href="/work/judah-food-delivery" style={{ color: "#a3e635", textDecoration: "underline" }}>Judah Food Delivery Case Study</Link>,{" "}
-            <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Freelance Flutter Development</Link>, or{" "}
+            <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Hire a Freelance Flutter Developer (Remote)</Link>,{" "}
+            <Link href="/full-stack-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Full-Stack Startup MVP Engineering</Link>, or{" "}
             <Link href="/contact" style={{ color: "#a3e635", textDecoration: "underline" }}>Discuss Your Project</Link>.
           </p>
         </div>

@@ -20,6 +20,26 @@ interface Article {
 
 const staticArticles: Article[] = [
   {
+    id: "voice-ai-telephony-twilio-nodejs",
+    title: "Sub-800ms Voice AI Telephony with Twilio Media Streams & Node.js",
+    description: "How to stream bidirectional Twilio audio over Node.js WebSockets to STT, LLMs, and low-latency TTS with per-second usage ledger billing.",
+    url: "/blogs/voice-ai-telephony-twilio-nodejs",
+    published_at: "2026-12-12T00:00:00Z",
+    reading_time_minutes: 7,
+    tag_list: ["voice-ai", "twilio", "nodejs"],
+    isInternal: true,
+  },
+  {
+    id: "flutter-mvp-architecture-for-startups",
+    title: "Flutter + Node.js MVP Architecture for Seed Startups (4–8 Week Playbook)",
+    description: "A 4–8 week startup playbook: structuring Flutter BLoC/Provider clients, Node.js PostgreSQL APIs, and CI/CD for fast iOS & Android launches.",
+    url: "/blogs/flutter-mvp-architecture-for-startups",
+    published_at: "2026-12-12T00:00:00Z",
+    reading_time_minutes: 6,
+    tag_list: ["flutter", "startups", "mvp"],
+    isInternal: true,
+  },
+  {
     id: "offline-first-flutter-pos-drift-sqlite",
     title: "Offline-First Flutter POS with Drift SQLite & Thermal Printing",
     description: "How to build an offline-first Flutter Windows & Android POS using Drift SQLite, background sync queues, and ESC/POS thermal receipt printing.",

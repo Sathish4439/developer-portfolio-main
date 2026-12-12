@@ -15,6 +15,16 @@ export const metadata: Metadata = {
     description:
       "End-to-end full stack web and mobile engineer specializing in Flutter, React, Node.js, PostgreSQL, and AWS.",
     url: "https://www.sathishdev.in/full-stack-developer",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sathish G — Full Stack Developer",
+      },
+    ],
   },
 };
 
@@ -38,6 +48,7 @@ export default function FullStackDeveloper() {
                 "addressCountry": "IN"
               },
               "priceRange": "$$",
+              "areaServed": ["Worldwide", "United States", "United Kingdom", "UAE", "Singapore", "India"],
               "knowsAbout": ["Full Stack Engineering", "React", "Next.js", "Node.js", "Flutter", "PostgreSQL", "AWS"]
             },
             {
@@ -108,6 +119,24 @@ export default function FullStackDeveloper() {
               <h3 className={styles.cardTitle}>Backend &amp; DevOps</h3>
               <p className={styles.cardDesc}>
                 Node.js, Express, PostgreSQL, Prisma ORM, MongoDB, Docker containers, Nginx reverse proxying, and AWS EC2 hosting.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>For International Startups (US, UK, EU, UAE &amp; SG)</h2>
+          <div className={styles.gridTwo}>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>4–8 Week MVP &amp; Voice AI Builds</h3>
+              <p className={styles.cardDesc}>
+                Ship a complete Next.js web app, Flutter mobile client, and Node.js/PostgreSQL API (including Voice AI &amp; RAG pipelines) with weekly Loom demos and daily GitHub PRs.
+              </p>
+            </div>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>USD Billing, NDA &amp; Overlap Hours</h3>
+              <p className={styles.cardDesc}>
+                Flexible fixed-scope milestones or weekly retainers billed in USD/EUR/GBP/AED via Wise, Stripe, or SWIFT wire. Mutual NDA and 100% IP assignment included, with daily US East, UK/EU, UAE, and Singapore overlap.
               </p>
             </div>
           </div>

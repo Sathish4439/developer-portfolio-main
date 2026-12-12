@@ -220,9 +220,13 @@ export default function Contact() {
             <div className={styles.formCol}>
               <div className={styles.formCard}>
                 <h3 className={styles.formTitle}>Send A Message</h3>
-                <p style={{ color: "#a1a1aa", fontSize: "0.88rem", marginTop: "-0.5rem", marginBottom: "1.25rem", lineHeight: "1.4" }}>
+                <p style={{ color: "#a1a1aa", fontSize: "0.88rem", marginTop: "-0.5rem", marginBottom: "0.75rem", lineHeight: "1.4" }}>
                   Direct communication with senior engineer Sathish G. Expect a response within 2–4 hours with technical feasibility and timeline estimates.
                 </p>
+                <div style={{ background: "rgba(163, 230, 53, 0.06)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "0.7rem 0.9rem", marginBottom: "1.25rem", fontSize: "0.84rem", color: "#d4d4d8", lineHeight: "1.45" }}>
+                  <strong style={{ color: "#a3e635" }}>International Clients (US / UK / EU / UAE / SG):</strong>{" "}
+                  USD/EUR/GBP invoicing via Wise, Stripe, or SWIFT wire &bull; Mutual NDA &amp; 100% IP assignment &bull; Daily overlap call slots available.
+                </div>
                 <form onSubmit={handleSubmit} className={styles.form}>
                   <div className={styles.inputGroup}>
                     <label htmlFor="name" className={styles.label}>Your Name</label>

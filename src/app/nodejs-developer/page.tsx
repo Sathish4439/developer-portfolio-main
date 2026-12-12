@@ -15,6 +15,16 @@ export const metadata: Metadata = {
     description:
       "Backend developer specializing in Node.js, Express, PostgreSQL, Prisma, Docker, and scalable REST/GraphQL APIs.",
     url: "https://www.sathishdev.in/nodejs-developer",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sathish G — Node.js Backend Developer",
+      },
+    ],
   },
 };
 
@@ -38,6 +48,7 @@ export default function NodejsDeveloper() {
                 "addressCountry": "IN"
               },
               "priceRange": "$$",
+              "areaServed": ["Worldwide", "United States", "United Kingdom", "UAE", "Singapore", "India"],
               "knowsAbout": ["Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Docker", "REST APIs", "AWS"]
             },
             {
@@ -113,6 +124,29 @@ export default function NodejsDeveloper() {
               <h3 className={styles.cardTitle}>Real-Time &amp; Cloud Infra</h3>
               <p className={styles.cardDesc}>
                 Socket.io real-time streaming for chat &amp; tracking, Docker containerization, Nginx reverse proxy setup, and AWS EC2 hosting.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>International SaaS, Voice AI &amp; Real-Time Backends</h2>
+          <p className={styles.subtitle} style={{ marginBottom: "1.25rem" }}>
+            Serving global SaaS founders across the US, UK, EU, UAE, and Singapore with Slack/Linear/Loom async workflows, USD invoicing (Wise/Stripe/SWIFT), and mutual NDA + IP ownership.
+          </p>
+          <div className={styles.gridTwo}>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>VoiceVertick AI Telephony</h3>
+              <p className={styles.cardDesc}>
+                Sub-800ms autonomous Voice AI platform built with Node.js, Twilio Media Streams, WebSockets, Prisma, and per-second ledger billing.{" "}
+                <Link href="/work/voice-vertick" style={{ color: "#a3e635", textDecoration: "underline" }}>Case Study &rarr;</Link>
+              </p>
+            </div>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>FlatSMS Distributed Gateway</h3>
+              <p className={styles.cardDesc}>
+                High-throughput Node.js 22 WebSocket gateway with Redis/BullMQ queues, AES-256-GCM encryption, and HMAC-SHA256 webhooks.{" "}
+                <Link href="/work/flatsms-sms-gateway" style={{ color: "#a3e635", textDecoration: "underline" }}>Case Study &rarr;</Link>
               </p>
             </div>
           </div>

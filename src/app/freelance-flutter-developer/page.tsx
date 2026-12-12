@@ -15,6 +15,16 @@ export const metadata: Metadata = {
     description:
       "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast MVP delivery, live Play Store apps, and direct code ownership.",
     url: "https://www.sathishdev.in/freelance-flutter-developer",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sathish G — Freelance Flutter Developer",
+      },
+    ],
   },
 };
 
@@ -351,6 +361,47 @@ export default function FreelanceFlutterDeveloper() {
                 GitHub (@Sathish4439) &rarr;
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* Global Remote Readiness */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Global Remote Readiness (US, UK, EU, UAE &amp; Singapore)</h2>
+          <p className={styles.subtitle} style={{ marginBottom: "1.25rem" }}>
+            Working with overseas founders and product teams via daily timezone overlap, async Loom/Linear/Slack updates, and international billing.
+          </p>
+          <div style={{ overflowX: "auto", marginBottom: "1.5rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.92rem", background: "rgba(255,255,255,0.02)" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.18)", textAlign: "left" }}>
+                  <th style={{ padding: "0.75rem" }}>Client Region</th>
+                  <th style={{ padding: "0.75rem" }}>Daily Overlap (IST)</th>
+                  <th style={{ padding: "0.75rem" }}>Collaboration &amp; Billing</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>US East (EST / EDT)</td>
+                  <td style={{ padding: "0.75rem" }}>3–4 hrs (6:30 PM–10:30 PM IST)</td>
+                  <td style={{ padding: "0.75rem" }}>Slack, Linear/Jira, Loom demos, GitHub PRs</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>UK &amp; Europe (GMT / CET)</td>
+                  <td style={{ padding: "0.75rem" }}>4–5 hrs (1:30 PM–7:00 PM IST)</td>
+                  <td style={{ padding: "0.75rem" }}>USD / EUR / GBP via Wise, Stripe, or SWIFT</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.75rem" }}>UAE &amp; Middle East (GST)</td>
+                  <td style={{ padding: "0.75rem" }}>7+ hrs full-day overlap</td>
+                  <td style={{ padding: "0.75rem" }}>Mutual NDA &amp; Work-for-Hire IP Assignment</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.75rem" }}>Singapore &amp; APAC (SGT)</td>
+                  <td style={{ padding: "0.75rem" }}>6+ hrs full-day overlap</td>
+                  <td style={{ padding: "0.75rem" }}>Fixed-scope milestones or weekly retainers</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </section>
 

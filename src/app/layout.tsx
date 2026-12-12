@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/og-banner.png",
+        url: "https://www.sathishdev.in/og-banner.jpg",
         width: 1200,
         height: 630,
         alt: "Sathish G — Flutter & Node.js Developer in Coimbatore, India",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
     description:
       "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
-    images: ["https://www.sathishdev.in/og-banner.png"],
+    images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
   icons: {
     icon: [

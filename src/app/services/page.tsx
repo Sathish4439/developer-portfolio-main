@@ -3,10 +3,34 @@ import styles from "./page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata = {
-  title: "Full-Stack Dev Services | Sathish G — Mobile Apps, Web, ERP, APIs · Coimbatore",
-  description: "Comprehensive software engineering services: cross-platform Flutter mobile apps, Next.js web applications, custom ERP & POS software, Node.js APIs, and AWS cloud deployment in Coimbatore.",
+  title: "App, Web & ERP Development Services | Sathish G",
+  description:
+    "Flutter mobile apps, Next.js web portals, custom ERP/POS software, and Node.js APIs. Direct engineer collaboration in Coimbatore, Karur & remote.",
   alternates: {
     canonical: "https://www.sathishdev.in/services",
+  },
+  openGraph: {
+    title: "App, Web & ERP Development Services | Sathish G",
+    description:
+      "Flutter mobile apps, Next.js web portals, custom ERP/POS software, and Node.js APIs. Direct engineer collaboration in Coimbatore, Karur & remote.",
+    url: "https://www.sathishdev.in/services",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sathish G — App, Web & ERP Development Services",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "App, Web & ERP Development Services | Sathish G",
+    description:
+      "Flutter mobile apps, Next.js web portals, custom ERP/POS software, and Node.js APIs.",
+    images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
 };
 
@@ -15,14 +39,14 @@ const services = [
   { title: "Web Development", slug: "/web-developer-coimbatore", desc: "High-speed corporate websites, React & Next.js web applications, and admin portals optimized for conversions." },
   { title: "ERP & POS Software", slug: "/erp-software-developer-coimbatore", desc: "Custom business software, multi-warehouse inventory systems, retail billing POS, and automated payroll." },
   { title: "Windows Desktop Apps", slug: "/windows-desktop-app-developer", desc: "Offline-first desktop software for Windows with local SQLite database sync and direct thermal receipt printing." },
-  { title: "Node.js Backend", slug: "/services/nodejs-development", desc: "Scalable REST APIs, Express microservices, Prisma ORM schemas, and real-time Socket.io connections." },
-  { title: "Full Stack Dev", slug: "/services/full-stack-development", desc: "End-to-end integration mapping frontend layouts to secure, scalable Node.js backends and Prisma ORM schemas." },
+  { title: "Node.js Backend", slug: "/nodejs-developer", desc: "Scalable REST APIs, Express microservices, Prisma ORM schemas, and real-time Socket.io connections." },
+  { title: "Full Stack Dev", slug: "/full-stack-developer", desc: "End-to-end integration mapping frontend layouts to secure, scalable Node.js backends and Prisma ORM schemas." },
   { title: "Custom Software", slug: "/custom-software-development-coimbatore", desc: "Tailor-made software engineering from MVP to enterprise scale for regional businesses and global founders." },
   { title: "React Web Dev", slug: "/services/react-development", desc: "Dynamic, fast, responsive web applications built with Next.js, modern CSS, and optimal client-side performance." },
   { title: "MVP Development", slug: "/freelance-flutter-developer", desc: "Rapid prototyping and minimum viable product creation for early stage setups, converting Figma files to clean code." },
   { title: "SaaS Platforms", slug: "/services/saas-development", desc: "Multi-tenant platforms with user management, subscription billing (Stripe/Razorpay), and complex admin workspaces." },
   { title: "AWS & DevOps", slug: "/nodejs-developer", desc: "Configuring containerized setups with Docker, Nginx reverse proxy, EC2 scaling, SSL setup, and CI/CD pipelines." },
-  { title: "API Integration", slug: "/services/nodejs-development", desc: "Connecting WhatsApp Cloud API, payment processors, maps tracking systems, mail gateways, and automated webhook flow." },
+  { title: "API Integration", slug: "/nodejs-developer", desc: "Connecting WhatsApp Cloud API, payment processors, maps tracking systems, mail gateways, and automated webhook flow." },
 ];
 
 export default function Services() {

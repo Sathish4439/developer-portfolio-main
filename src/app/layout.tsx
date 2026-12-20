@@ -101,6 +101,28 @@ export default async function RootLayout({
                 "url": "https://www.sathishdev.in",
                 "image": "https://www.sathishdev.in/sathish.png",
                 "jobTitle": "Full Stack Engineer & Mobile Systems Architect",
+                "worksFor": {
+                  "@type": "Organization",
+                  "name": "DhiGrowth",
+                  "url": "https://www.dhigrowth.com/"
+                },
+                "affiliation": [
+                  {
+                    "@type": "Organization",
+                    "name": "DhiGrowth",
+                    "url": "https://www.dhigrowth.com/"
+                  },
+                  {
+                    "@type": "Organization",
+                    "name": "Befhue",
+                    "url": "https://www.befhue.com/"
+                  },
+                  {
+                    "@type": "Organization",
+                    "name": "Mayiliragu Academy",
+                    "url": "https://mayiliragu.co.in/"
+                  }
+                ],
                 "address": {
                   "@type": "PostalAddress",
                   "addressLocality": "Coimbatore",

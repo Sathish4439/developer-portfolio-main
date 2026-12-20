@@ -5,17 +5,27 @@ import AnimeReveal from "../../../components/AnimeReveal";
 import RelatedItems from "../../../components/RelatedItems";
 
 export const metadata: Metadata = {
-  title: "MyShop — Grocery Business Manager POS, Website & Growth Ecosystem | Sathish G",
+  title: "MyShop POS — Offline Grocery ERP Case Study | Sathish G",
   description:
-    "Technical case study of MyShop — Grocery Business Manager POS by Sathish G, lead Flutter & Full-Stack engineer. Featuring offline-first Drift SQLite, ESC/POS Bluetooth thermal printing, production Next.js 14 website (myshop.sathishdev.in), Instagram Reels growth engine (@myshop.billing), and automated WhatsApp customer Khata dispatcher.",
+    "Case study: offline-first Flutter grocery POS & ERP with Drift SQLite, ESC/POS thermal printing, Next.js portal, and WhatsApp Khata reminders.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/myshop-pos",
   },
   openGraph: {
-    title: "MyShop — Grocery Business Manager POS, Website & Growth Ecosystem | Sathish G",
+    title: "MyShop POS — Offline Grocery ERP Case Study | Sathish G",
     description:
-      "An offline-first enterprise grocery Point of Sale (POS) and inventory management ERP with sub-second barcode checkout, Bluetooth thermal receipt printing, production Next.js website, Instagram campaign (@myshop.billing), and WhatsApp Khata integration.",
+      "Case study: offline-first Flutter grocery POS & ERP with Drift SQLite, ESC/POS thermal printing, Next.js portal, and WhatsApp Khata reminders.",
     url: "https://www.sathishdev.in/work/myshop-pos",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "MyShop POS — Offline-First Grocery ERP Case Study",
+      },
+    ],
   },
 };
 
@@ -656,7 +666,14 @@ export default function MyShopCaseStudy() {
               NEED AN ENTERPRISE POS OR COMPLETE PRODUCT ECOSYSTEM?
             </h3>
             <p className={styles.contentBlock} style={{ maxWidth: "680px", margin: "0 auto 1.5rem auto" }}>
-              From offline-first Flutter mobile apps and hardware peripheral integration (Bluetooth printers/barcode scanners) to production Next.js marketing websites, WhatsApp automation pipelines, and social growth architectures — I build end-to-end commercial solutions.
+              From offline-first Flutter mobile apps and{" "}
+              <Link href="/windows-desktop-app-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Windows desktop POS workstations
+              </Link>{" "}
+              (see the{" "}
+              <Link href="/blogs/offline-first-flutter-pos-drift-sqlite" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Drift SQLite &amp; ESC/POS architecture deep dive
+              </Link>) to production Next.js marketing websites and WhatsApp automation pipelines — I build end-to-end commercial solutions.
             </p>
             <div className={styles.ctaGrid} style={{ justifyContent: "center" }}>
               <a

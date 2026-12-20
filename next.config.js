@@ -202,6 +202,15 @@ module.exports = {
           },
         ],
       },
+      {
+        source: '/:path*.pdf',
+        headers: [
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow',
+          },
+        ],
+      },
     ];
   },
 }

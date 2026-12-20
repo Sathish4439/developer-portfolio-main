@@ -4,17 +4,27 @@ import styles from "./page.module.css";
 import AnimeReveal from "../../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Mayiliragu Academy LMS — Flutter EdTech App Case Study | Sathish G",
+  title: "Mayiliragu Academy — Flutter LMS Case Study | Sathish G",
   description:
-    "Case study of Mayiliragu Academy by Sathish G, e-learning app developer India. How I built a Flutter LMS, React admin portal, and Node.js Prisma backend.",
+    "Case study of Mayiliragu Academy LMS serving 1,000+ learners with a Flutter mobile app, React 19 admin portal, and Node.js Prisma API.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/mayiliragu-academy",
   },
   openGraph: {
-    title: "Mayiliragu Academy LMS — Flutter EdTech App Case Study | Sathish G",
+    title: "Mayiliragu Academy — Flutter LMS Case Study | Sathish G",
     description:
       "Enterprise e-learning LMS supporting 1,000+ learners with a 4-tier architecture across mobile, web, and desktop.",
     url: "https://www.sathishdev.in/work/mayiliragu-academy",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/projects/mayiliragu/mayiliragu_showcase_hero.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Mayiliragu Academy LMS Flutter Case Study",
+      },
+    ],
   },
 };
 
@@ -89,7 +99,8 @@ export default function MayiliraguAcademyCaseStudy() {
             },
             "url": "https://www.sathishdev.in/work/mayiliragu-academy",
             "sameAs": [
-              "https://play.google.com/store/apps/details?id=com.learning.mayiliragu.mayiliragu"
+              "https://play.google.com/store/apps/details?id=com.learning.mayiliragu.mayiliragu",
+              "https://mayiliragu.co.in/"
             ],
             "keywords": [
               "Flutter LMS",
@@ -130,6 +141,14 @@ export default function MayiliraguAcademyCaseStudy() {
             style={{ backgroundColor: "#ff3b3b", color: "#fff" }}
           >
             View on Google Play &rarr;
+          </a>
+          <a
+            href="https://mayiliragu.co.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.secondaryBtn}
+          >
+            Visit Live Website &rarr;
           </a>
           <Link href="/contact" className={styles.secondaryBtn}>
             Hire App Developer
@@ -375,7 +394,13 @@ export default function MayiliraguAcademyCaseStudy() {
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Building an EdTech or E-Learning Platform?</h2>
           <p className={styles.subtitle}>
-            Let&apos;s collaborate to design and develop your custom LMS dashboard, cross-platform mobile apps, or smart educational APIs.
+            Let&apos;s collaborate to design and develop your custom{" "}
+            <Link href="/services/react-development" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              React &amp; Next.js LMS admin dashboard
+            </Link>, cross-platform Flutter mobile apps, or{" "}
+            <Link href="/windows-desktop-app-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Flutter Windows desktop utilities
+            </Link>.
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
             <Link href="/contact" className={styles.primaryBtn} style={{ backgroundColor: "#ff3b3b", color: "#fff" }}>

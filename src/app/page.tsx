@@ -29,8 +29,8 @@ const stats = [
 const services = [
   { title: "Flutter App Dev", desc: "Cross-platform mobile apps for Android & iOS.", href: "/services/flutter-development" },
   { title: "React Web Dev", desc: "Modern, responsive web apps with Next.js.", href: "/services/react-development" },
-  { title: "Node.js Backend", desc: "Scalable REST APIs & full-stack solutions.", href: "/services/nodejs-development" },
-  { title: "Full Stack & Cloud", desc: "Cloud infra, Docker, Nginx, CI/CD pipelines.", href: "/services/full-stack-development" },
+  { title: "Node.js Backend", desc: "Scalable REST APIs & full-stack solutions.", href: "/nodejs-developer" },
+  { title: "Full Stack & Cloud", desc: "Cloud infra, Docker, Nginx, CI/CD pipelines.", href: "/full-stack-developer" },
 ];
 
 const brands = ["Dhigrowth", "Elanoxtech", "Befhue", "MyShop POS", "Mayiliragu Academy", "Premium Parts", "akirva"];
@@ -318,7 +318,14 @@ export default function Home() {
                 <span className={styles.duration}>Sep 2025 - Present</span>
               </div>
               <div className={styles.companyLoc}>
-                <span className={styles.company}>Dhigrowth</span>
+                <a
+                  href="https://www.dhigrowth.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.company}
+                >
+                  Dhigrowth
+                </a>
                 <span className={styles.loc}>Coimbatore, TN (Hybrid)</span>
               </div>
               <p className={styles.timelineDesc}>

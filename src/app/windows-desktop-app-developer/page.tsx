@@ -4,9 +4,9 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Windows & Desktop App Developer | Sathish G — Custom Offline & ERP Software",
+  title: "Windows Desktop App Developer — POS & ERP | Sathish G",
   description:
-    "Hire Sathish G, Windows desktop application developer. Engineered offline-first business software, POS systems, manufacturing ERPs, barcode printer integrations, and SQLite sync.",
+    "Custom Windows desktop software: offline-first POS billing, manufacturing ERPs, thermal barcode printing, and SQLite sync. Direct developer.",
   alternates: {
     canonical: "https://www.sathishdev.in/windows-desktop-app-developer",
   },

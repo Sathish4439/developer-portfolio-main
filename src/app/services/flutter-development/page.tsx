@@ -7,15 +7,25 @@ import RelatedItems from "../../../components/RelatedItems";
 export const metadata: Metadata = {
   title: "Flutter App Development Services in Coimbatore | Sathish G",
   description:
-    "Professional Flutter app development services in Coimbatore, Tamil Nadu. Building fast, native cross-platform iOS & Android mobile apps for startups and enterprises.",
+    "Flutter app development in Coimbatore & remote: cross-platform iOS & Android apps, Node.js REST APIs, offline SQLite sync, and store launch.",
   alternates: {
     canonical: "https://www.sathishdev.in/services/flutter-development",
   },
   openGraph: {
-    title: "Flutter App Development Services | Sathish G",
+    title: "Flutter App Development Services in Coimbatore | Sathish G",
     description:
       "End-to-end Flutter development — custom UI, state management, REST API integration, and app store deployment.",
     url: "https://www.sathishdev.in/services/flutter-development",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Flutter App Development Services — Sathish G",
+      },
+    ],
   },
 };
 

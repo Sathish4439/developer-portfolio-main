@@ -7,7 +7,7 @@ import RelatedItems from "../../../components/RelatedItems";
 export const metadata: Metadata = {
   title: "FlatSMS — Android SMS Gateway SaaS Case Study | Sathish G",
   description:
-    "Technical case study of FlatSMS by Sathish G, SaaS developer India. How I built a real-time API and Android SMS gateway with Node.js WebSocket, BullMQ queue, and Prisma ORM.",
+    "Case study of FlatSMS by Sathish G: managed SMS gateway API turning Android devices into real-time dispatch nodes via Node.js WebSockets & BullMQ.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/flatsms-sms-gateway",
   },
@@ -16,6 +16,16 @@ export const metadata: Metadata = {
     description:
       "A managed cloud SaaS platform and real-time API transforming Android devices into SMS gateways.",
     url: "https://www.sathishdev.in/work/flatsms-sms-gateway",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "FlatSMS Android SMS Gateway SaaS Case Study",
+      },
+    ],
   },
 };
 

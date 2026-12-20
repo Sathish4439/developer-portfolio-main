@@ -68,14 +68,49 @@ export default function FoodDeliveryAppBlog() {
         </div>
 
         <article className={styles.articleBody}>
+          <div style={{ background: "rgba(163, 230, 53, 0.06)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "10px", padding: "1rem 1.25rem", marginBottom: "1.5rem" }}>
+            <strong style={{ color: "#a3e635" }}>Quick Answer:</strong>{" "}
+            A production food delivery platform needs three synchronized Flutter clients (Customer, Restaurant Partner, and Rider), a{" "}
+            <Link href="/nodejs-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>Node.js &amp; Socket.io real-time backend</Link>, and order-scoped rooms with ACK retries—detailed in the{" "}
+            <Link href="/work/judah-food-delivery" style={{ color: "#a3e635", textDecoration: "underline" }}>Judah Food Delivery Case Study</Link>.
+          </div>
+
           <p>
             Building a food delivery app is far more complex than standard e-commerce because it requires continuous multi-party real-time coordination. In this post, I detail the architecture behind the <strong>Judah Food Delivery platform</strong>.
           </p>
 
-          <h2>1. Ecosystem Breakdown</h2>
+          <h2>1. 3-App Food Delivery Ecosystem Breakdown</h2>
           <p>
             The system comprises 3 distinct mobile apps working simultaneously:
           </p>
+          <div style={{ overflowX: "auto", margin: "1rem 0 1.5rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.92rem" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.2)", textAlign: "left" }}>
+                  <th style={{ padding: "0.65rem" }}>App / Role</th>
+                  <th style={{ padding: "0.65rem" }}>Core Workflow</th>
+                  <th style={{ padding: "0.65rem" }}>Real-Time Mechanism</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.65rem" }}>Customer App</td>
+                  <td style={{ padding: "0.65rem" }}>Menu search, cart, Razorpay checkout, live map</td>
+                  <td style={{ padding: "0.65rem" }}>Subscribes to <code>order_id</code> Socket.io room</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.65rem" }}>Restaurant Partner App</td>
+                  <td style={{ padding: "0.65rem" }}>KOT accept/reject, prep timer, audio alerts</td>
+                  <td style={{ padding: "0.65rem" }}>FCM high-priority push + Socket ACK</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.65rem" }}>Rider Delivery App</td>
+                  <td style={{ padding: "0.65rem" }}>Dispatch acceptance, turn-by-turn navigation</td>
+                  <td style={{ padding: "0.65rem" }}>10m distance-filtered GPS stream</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <ul>
             <li><strong>Customer App:</strong> Menu browsing, cart, Razorpay payment processing, and live rider map tracking.</li>
             <li><strong>Restaurant Partner App:</strong> Kitchen order accept/reject workflow and live sound alerts.</li>
@@ -84,12 +119,25 @@ export default function FoodDeliveryAppBlog() {
 
           <h2>2. Real-Time Tracking via Socket.io</h2>
           <p>
-            To achieve live map marker movements on the consumer screen without exhausting battery life or server memory, riders stream location updates over low-latency WebSocket channels managed by Socket.io. When a rider moves 10 meters, coordinates transmit to Node.js and broadcast directly to the customer listening to that specific <code>order_id</code> channel.
+            To achieve live map marker movements on the consumer screen without exhausting battery life or server memory, riders stream location updates over low-latency WebSocket channels managed by Socket.io. When a rider moves 10 meters, coordinates transmit to Node.js and broadcast directly to the customer listening to that specific <code>order_id</code> channel (see our deep dive on{" "}
+            <Link href="/blogs/realtime-delivery-tracking-nodejs-socketio" style={{ color: "#a3e635", textDecoration: "underline" }}>Node.js &amp; Socket.io GPS tracking</Link>).
           </p>
 
           <h2>3. Handling Edge Cases &amp; Reconnections</h2>
           <p>
             Mobile networks fluctuate constantly during deliveries. We implemented exponential backoff reconnection strategies in Flutter and server-side message acknowledgment (ACK) callbacks to prevent lost order status changes.
+          </p>
+
+          <h2>Frequently Asked Questions</h2>
+          <h3>Why use Socket.io instead of REST polling for food delivery tracking?</h3>
+          <p>
+            REST polling every 3 seconds drains rider battery and creates redundant database queries. Socket.io rooms push GPS coordinates only when a rider moves and only to active order watchers.
+          </p>
+          <h3>How long does it take to build a 3-app food delivery MVP?</h3>
+          <p>
+            Using a shared{" "}
+            <Link href="/services/flutter-development" style={{ color: "#a3e635", textDecoration: "underline" }}>Flutter codebase architecture</Link>{" "}
+            and modular Node.js APIs, a 3-app MVP typically ships in 6 to 10 weeks.
           </p>
         </article>
 

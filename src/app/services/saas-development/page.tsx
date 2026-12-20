@@ -4,17 +4,27 @@ import styles from "./page.module.css";
 import RelatedItems from "../../../components/RelatedItems";
 
 export const metadata: Metadata = {
-  title: "SaaS Platform Development Services in Coimbatore | Sathish G",
+  title: "SaaS App Development in Coimbatore & Remote | Sathish G",
   description:
-    "Full-stack SaaS application development services in Coimbatore, Tamil Nadu. Building multi-tenant cloud platforms, subscription billing workflows, and enterprise management tools.",
+    "Custom multi-tenant SaaS development in Coimbatore & remote: Next.js, Node.js APIs, Razorpay/Stripe billing, RBAC auth, and AWS Docker hosting.",
   alternates: {
     canonical: "https://www.sathishdev.in/services/saas-development",
   },
   openGraph: {
-    title: "SaaS Platform Development | Sathish G",
+    title: "SaaS App Development in Coimbatore & Remote | Sathish G",
     description:
       "End-to-end SaaS architecture development — multi-tenancy, Stripe/Razorpay billing, auth, RBAC, and scalable microservices.",
     url: "https://www.sathishdev.in/services/saas-development",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "SaaS App Development — Sathish G",
+      },
+    ],
   },
 };
 

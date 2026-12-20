@@ -1,16 +1,16 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Sathish G — Hire Flutter & Next.js Developer",
+  title: "Contact Sathish G — Hire Flutter & Next.js Dev",
   description:
-    "Book a direct scoping call with Sathish G for Flutter apps, Next.js sites, or custom ERPs. 24-hour reply via contact form, email, or WhatsApp.",
+    "Message Sathish G on WhatsApp (+91 78680 31207) or book a scoping call for Flutter, Next.js & ERP projects. Direct reply within 24 hours.",
   alternates: {
     canonical: "https://www.sathishdev.in/contact",
   },
   openGraph: {
-    title: "Contact Sathish G — Hire Flutter & Next.js Developer",
+    title: "Contact Sathish G — Hire Flutter & Next.js Dev",
     description:
-      "Book a direct scoping call with Sathish G for Flutter apps, Next.js sites, or custom ERPs. 24-hour reply via contact form, email, or WhatsApp.",
+      "Message Sathish G on WhatsApp (+91 78680 31207) or book a scoping call for Flutter, Next.js & ERP projects. Direct reply within 24 hours.",
     url: "https://www.sathishdev.in/contact",
     siteName: "Sathish G",
     type: "website",
@@ -22,6 +22,13 @@ export const metadata: Metadata = {
         alt: "Contact Sathish G — Flutter & Full-Stack Engineer",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Sathish G — Hire Flutter & Next.js Dev",
+    description:
+      "Book a 15-min scoping call or message on WhatsApp for Flutter, Next.js & ERP engineering.",
+    images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
 };
 

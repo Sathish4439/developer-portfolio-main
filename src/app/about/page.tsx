@@ -68,13 +68,13 @@ export default function About() {
                 Work History &amp; Experience
               </h3>
               <p className={styles.bioParagraph2}>
-                <strong>Full Stack Developer at Dhigrowth (Sep 2025 – Present):</strong> Leading mobile and backend initiatives in a hybrid setup. Engineered cross-platform Flutter applications integrated with real-time webhooks, automated subscription workflows, and custom payment gateway pipelines. Built responsive Next.js web portals optimized for Core Web Vitals and rapid page load speeds.
+                <strong>Full Stack Developer at <a href="https://www.dhigrowth.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>Dhigrowth</a> (Sep 2025 – Present):</strong> Leading mobile and backend initiatives in a hybrid setup. Engineered cross-platform Flutter applications integrated with real-time webhooks, automated subscription workflows, and custom payment gateway pipelines. Built responsive Next.js web portals optimized for Core Web Vitals and rapid page load speeds.
               </p>
               <p className={styles.bioParagraph2}>
                 <strong>Full Stack Developer at Elanoxtech (May 2024 – Sep 2025):</strong> Developed high-concurrency Node.js REST APIs serving 1,000+ active users. Managed PostgreSQL databases with Prisma ORM, configured background job queues, and deployed Dockerized services onto AWS EC2 instances behind Nginx reverse proxies with automated SSL renewal.
               </p>
               <p className={styles.bioParagraph2}>
-                <strong>Freelance Software Engineer (2023 – Present):</strong> Partnered with startups and regional businesses in Tamil Nadu to deliver end-to-end custom mobile solutions — including multi-app delivery ecosystems, offline-first attendance trackers with SQLite synchronization, and educational LMS platforms serving thousands of students.
+                <strong>Freelance Software Engineer (2023 – Present):</strong> Partnered with startups, digital agencies like <a href="https://www.befhue.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>Befhue</a>, and regional businesses in Tamil Nadu to deliver end-to-end custom mobile solutions — including multi-app delivery ecosystems, offline-first attendance trackers with SQLite synchronization, and educational LMS platforms like <a href="https://mayiliragu.co.in/" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>Mayiliragu Academy</a> serving thousands of students.
               </p>
 
               <h3 style={{ fontSize: "1.5rem", color: "#fff", marginTop: "2rem", marginBottom: "1rem", fontWeight: "600" }}>

@@ -167,6 +167,15 @@ export default function WebDeveloperCoimbatore() {
           services.
         </p>
 
+        {/* Quick Answer Overview */}
+        <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
+          <strong style={{ color: "#a3e635" }}>Overview: </strong>
+          Sathish G engineers SEO-first Next.js websites,{" "}
+          <Link href="/services/react-development" style={{ color: "#a3e635", textDecoration: "underline" }}>React B2B portals</Link>, and{" "}
+          <Link href="/services/saas-development" style={{ color: "#a3e635", textDecoration: "underline" }}>multi-tenant SaaS dashboards</Link>{" "}
+          in Coimbatore starting from ₹25,000, with 2–6 week delivery and 100% source-code ownership.
+        </div>
+
         {/* Local Trust Banner */}
         <div className={styles.trustBox}>
           <div className={styles.trustItem}>
@@ -354,7 +363,45 @@ export default function WebDeveloperCoimbatore() {
 
         {/* 4. Transparent Pricing Models */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Transparent Investment Models for Coimbatore Businesses</h2>
+          <h2 className={styles.sectionTitle}>How Much Does Web Development Cost in Coimbatore?</h2>
+          <div style={{ overflowX: "auto", marginTop: "1.25rem", marginBottom: "1.75rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.95rem", color: "#d4d4d8" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(163,230,53,0.4)", color: "#a3e635" }}>
+                  <th style={{ padding: "0.85rem" }}>Web Tier</th>
+                  <th style={{ padding: "0.85rem" }}>Investment (INR)</th>
+                  <th style={{ padding: "0.85rem" }}>Timeline</th>
+                  <th style={{ padding: "0.85rem" }}>Core Deliverables</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Business Website (Next.js)</td>
+                  <td style={{ padding: "0.85rem" }}>₹25,000 – ₹45,000</td>
+                  <td style={{ padding: "0.85rem" }}>2 – 3 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Up to 6 SEO pages, WhatsApp/CRM leads, SSL</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>B2B Portal &amp; Admin Dashboard</td>
+                  <td style={{ padding: "0.85rem" }}>₹50,000 – ₹95,000</td>
+                  <td style={{ padding: "0.85rem" }}>4 – 6 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>PostgreSQL + Prisma, RBAC roles, live reporting</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Multi-Tenant SaaS Platform</td>
+                  <td style={{ padding: "0.85rem" }}>₹95,000+</td>
+                  <td style={{ padding: "0.85rem" }}>6 – 10 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Razorpay/Stripe billing, queues, AWS Docker</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Monthly Retainer</td>
+                  <td style={{ padding: "0.85rem" }}>Flexible Terms</td>
+                  <td style={{ padding: "0.85rem" }}>Ongoing</td>
+                  <td style={{ padding: "0.85rem" }}>Feature sprints, Core Web Vitals &amp; server ops</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div className={styles.gridTwo} style={{ marginTop: "1.5rem" }}>
             <div className={styles.card} style={{ borderTop: "3px solid #a3e635" }}>
               <div style={{ color: "#a3e635", fontSize: "0.85rem", fontWeight: "700", textTransform: "uppercase", letterSpacing: "0.05em" }}>High-Speed Business Website</div>

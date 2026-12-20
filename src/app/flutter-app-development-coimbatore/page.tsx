@@ -6,14 +6,14 @@ import Testimonials from "../../components/Testimonials";
 import RelatedItems from "../../components/RelatedItems";
 
 export const metadata: Metadata = {
-  title: "Flutter Developer in Coimbatore — App Development | Sathish G",
+  title: "Flutter App Development in Coimbatore | Sathish G",
   description:
-    "Flutter developer in Coimbatore for Android & iOS apps, REST APIs, and offline-first business apps. Review shipped projects and get in touch.",
+    "Hire a Flutter app developer in Coimbatore for Android & iOS apps, REST APIs, and offline-first business tools. Review shipped apps & pricing.",
   alternates: {
     canonical: "https://www.sathishdev.in/flutter-app-development-coimbatore",
   },
   openGraph: {
-    title: "Flutter Developer in Coimbatore — App Development | Sathish G",
+    title: "Flutter App Development in Coimbatore | Sathish G",
     description:
       "Cross-platform iOS and Android mobile app development in Coimbatore. Production-proven Flutter engineering by Sathish G.",
     url: "https://www.sathishdev.in/flutter-app-development-coimbatore",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Flutter Developer in Coimbatore — App Development | Sathish G",
+    title: "Flutter App Development in Coimbatore | Sathish G",
     description:
       "High-performance cross-platform Flutter app engineering in Coimbatore for startups and businesses.",
     images: ["https://www.sathishdev.in/sathish.png"],
@@ -283,6 +283,17 @@ export default function FlutterAppDevelopmentCoimbatore() {
               </p>
               <div style={{ marginTop: "0.75rem" }}>
                 <Link href="/work/premium-parts" style={{ color: "#a3e635", fontSize: "0.9rem", fontWeight: "600" }}>
+                  Case Study &rarr;
+                </Link>
+              </div>
+            </div>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>Virtual 2 Live AI &amp; VR App</h3>
+              <p className={styles.cardDesc}>
+                5,000+ downloads cross-platform Flutter app with 360-degree VR shopping tours, AI virtual try-on, and no-code journey automation.
+              </p>
+              <div style={{ marginTop: "0.75rem" }}>
+                <Link href="/work/virtual-2-live" style={{ color: "#a3e635", fontSize: "0.9rem", fontWeight: "600" }}>
                   Case Study &rarr;
                 </Link>
               </div>

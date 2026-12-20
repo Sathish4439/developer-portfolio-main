@@ -216,7 +216,14 @@ export default function CustomSoftwareDevelopmentCoimbatore() {
             <div className={styles.card}>
               <h3 className={styles.cardTitle}>Next.js &amp; React Web Applications</h3>
               <p className={styles.cardDesc}>
-                High-converting websites, SaaS consoles, and enterprise admin control panels optimized for sub-second page loads and technical SEO dominance.
+                High-converting websites,{" "}
+                <Link href="/services/saas-development" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                  multi-tenant SaaS consoles
+                </Link>, and{" "}
+                <Link href="/web-developer-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                  Coimbatore B2B web portals
+                </Link>{" "}
+                optimized for sub-second page loads and technical SEO.
               </p>
             </div>
             <div className={styles.card}>

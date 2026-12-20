@@ -84,7 +84,10 @@ export default function FlutterMvpStartupsBlog() {
           </div>
 
           <p>
-            Early-stage founders often burn 4 months and double the budget hiring separate iOS, Android, and backend teams—or conversely, ship brittle no-code prototypes that have to be thrown away after the first 500 users.
+            Early-stage founders often burn 4 months and double the budget hiring separate iOS, Android, and backend teams—or conversely, ship brittle no-code prototypes that have to be thrown away after the first 500 users. Still deciding on the mobile framework? Read our{" "}
+            <Link href="/blogs/flutter-vs-react-native" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              Flutter vs React Native (2026) comparison
+            </Link>.
           </p>
 
           <h2>1. Feature-First Flutter Architecture</h2>

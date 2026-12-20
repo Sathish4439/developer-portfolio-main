@@ -5,9 +5,9 @@ import AnimeReveal from "../../../components/AnimeReveal";
 import RelatedItems from "../../../components/RelatedItems";
 
 export const metadata: Metadata = {
-  title: "VoiceVertick AI — Autonomous Voice Telephony & Lead Qualification Platform Case Study | Sathish G",
+  title: "VoiceVertick AI — Voice Telephony Case Study | Sathish G",
   description:
-    "Technical case study of VoiceVertick AI by Sathish G, Full-Stack & Voice AI Systems Engineer. Architected an ultra-low latency (<800ms) bidirectional telephony engine with Node.js WebSockets, Twilio Media Streams, Sarvam Indic STT, Cartesia Sonic TTS, and continuous learning CRM.",
+    "How Sathish G built a sub-800ms Voice AI telephony engine using Node.js WebSockets, Twilio Media Streams, Sarvam STT, and Cartesia TTS.",
   keywords: [
     "Voice AI Developer India",
     "Twilio Media Streams WebSocket",

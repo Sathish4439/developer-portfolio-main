@@ -4,17 +4,27 @@ import styles from "./page.module.css";
 import AnimeReveal from "../../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Judah Food Delivery — Live 4-App Flutter Case Study",
+  title: "Food Delivery App Case Study (Judah) — 4 Flutter Apps",
   description:
-    "Live on Google Play: inside Judah Food Delivery's Customer, Vendor, Rider & Admin apps built with Flutter, Node.js, and Socket.io live GPS.",
+    "Live on Google Play: how Sathish G engineered Judah Food Delivery's Customer, Vendor, Rider & Admin apps using Flutter, Node.js, and Socket.io GPS.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/judah-food-delivery",
   },
   openGraph: {
-    title: "Judah Food Delivery — Live 4-App Flutter Case Study",
+    title: "Food Delivery App Case Study (Judah) — 4 Flutter Apps",
     description:
-      "Live on Google Play: inside Judah Food Delivery's Customer, Vendor, Rider & Admin apps built with Flutter, Node.js, and Socket.io live GPS.",
+      "Live on Google Play: how Sathish G engineered Judah Food Delivery's Customer, Vendor, Rider & Admin apps using Flutter, Node.js, and Socket.io GPS.",
     url: "https://www.sathishdev.in/work/judah-food-delivery",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Judah Food Delivery — 4-App Flutter Case Study",
+      },
+    ],
   },
 };
 

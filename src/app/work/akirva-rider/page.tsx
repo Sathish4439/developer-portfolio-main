@@ -3,17 +3,27 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Akirva Rider — Flutter Logistics & GPS Tracking App | Sathish G",
+  title: "Akirva Rider — Flutter GPS Tracking App | Sathish G",
   description:
-    "Case study on building Akirva Rider Partner App: a real-time rider tracking app developer india solution built with Flutter background isolates, adaptive GPS distance filtering, Google Maps API, and Node.js backend.",
+    "Case study: Akirva Rider logistics app built with Flutter background isolates, adaptive GPS filtering, Google Maps API, and a Node.js backend.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/akirva-rider",
   },
   openGraph: {
-    title: "Akirva Rider — Flutter Logistics & GPS Tracking App | Sathish G",
+    title: "Akirva Rider — Flutter GPS Tracking App | Sathish G",
     description:
       "Real-time logistics and delivery partner Flutter app with background location tracking and automated route optimization.",
     url: "https://www.sathishdev.in/work/akirva-rider",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Akirva Rider — Flutter Logistics & GPS Tracking App",
+      },
+    ],
   },
 };
 

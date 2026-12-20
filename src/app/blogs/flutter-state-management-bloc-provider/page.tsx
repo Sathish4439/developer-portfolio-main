@@ -3,16 +3,27 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Flutter State Management: BLoC vs Provider | Sathish G",
+  title: "Flutter BLoC vs Provider (2026): When to Use Each",
   description:
-    "An architectural guide comparing BLoC and Provider in production Flutter applications. Learn when to use event-driven reactive state vs pragmatic dependency injection.",
+    "Production comparison of Flutter BLoC vs Provider with real architecture trade-offs. Learn when event-driven state beats lightweight DI.",
   alternates: {
     canonical: "https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider",
   },
   openGraph: {
-    title: "Flutter State Management: BLoC vs Provider | Sathish G",
-    description: "Production guide comparing BLoC and Provider patterns in Flutter mobile apps.",
+    title: "Flutter BLoC vs Provider (2026): When to Use Each",
+    description:
+      "Production guide comparing BLoC and Provider patterns in Flutter mobile apps with real architecture trade-offs.",
     url: "https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Flutter BLoC vs Provider Architectural Guide",
+      },
+    ],
   },
 };
 

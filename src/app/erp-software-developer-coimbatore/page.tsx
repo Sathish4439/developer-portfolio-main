@@ -435,9 +435,18 @@ export default function ErpSoftwareDeveloperCoimbatore() {
               <Link href="/work/premium-parts" style={{ color: "#a3e635", textDecoration: "underline" }}>
                 Premium Parts ERP
               </Link>
-              , or explore{" "}
+              , explore{" "}
               <Link href="/custom-software-development-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
                 Custom Software Development in Coimbatore
+              </Link>,{" "}
+              <Link href="/garment-erp-software-tirupur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Garment &amp; Textile ERP in Tiruppur
+              </Link>,{" "}
+              <Link href="/web-developer-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Next.js B2B Web Portals in Coimbatore
+              </Link>, or{" "}
+              <Link href="/windows-desktop-app-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Windows Desktop ERP &amp; POS Workstations
               </Link>.
             </p>
             <div className={styles.ctaGrid} style={{ justifyContent: "center", marginBottom: 0 }}>

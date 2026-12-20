@@ -1,0 +1,576 @@
+{
+  "generatedAt": "2026-12-20T03:52:06.388Z",
+  "orphanMoneyPages": [],
+  "pages": [
+    {
+      "route": "/about",
+      "file": "src/app/about/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/flutter-mvp-architecture-for-startups",
+      "file": "src/app/blogs/flutter-mvp-architecture-for-startups/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/blogs/flutter-vs-react-native"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/flutter-performance-optimization",
+      "file": "src/app/blogs/flutter-performance-optimization/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/freelance-flutter-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/flutter-vs-react-native",
+      "file": "src/app/blogs/flutter-vs-react-native/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/blogs/flutter-mvp-architecture-for-startups"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/how-i-built-a-food-delivery-app",
+      "file": "src/app/blogs/how-i-built-a-food-delivery-app/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/blogs/realtime-delivery-tracking-nodejs-socketio"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/offline-first-flutter-pos-drift-sqlite",
+      "file": "src/app/blogs/offline-first-flutter-pos-drift-sqlite/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/work/myshop-pos"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/voice-ai-telephony-twilio-nodejs",
+      "file": "src/app/blogs/voice-ai-telephony-twilio-nodejs/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/nodejs-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/work/akirva-rider",
+      "file": "src/app/work/akirva-rider/page.tsx",
+      "contextualInbound": 1,
+      "linkedFrom": [
+        "/freelance-flutter-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/custom-erp-vs-saas-cost-coimbatore",
+      "file": "src/app/blogs/custom-erp-vs-saas-cost-coimbatore/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/erp-software-developer-coimbatore",
+        "/garment-erp-software-tirupur"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/devops-aws-docker-guide",
+      "file": "src/app/blogs/devops-aws-docker-guide/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/blogs/nodejs-microservices-architecture",
+        "/nodejs-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/nodejs-microservices-architecture",
+      "file": "src/app/blogs/nodejs-microservices-architecture/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/blogs/devops-aws-docker-guide",
+        "/nodejs-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/realtime-delivery-tracking-nodejs-socketio",
+      "file": "src/app/blogs/realtime-delivery-tracking-nodejs-socketio/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/blogs/nodejs-microservices-architecture"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/textile-erp-software-karur",
+      "file": "src/app/blogs/textile-erp-software-karur/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/custom-erp-vs-saas-cost-coimbatore"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/work/flatsms-sms-gateway",
+      "file": "src/app/work/flatsms-sms-gateway/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/custom-software-development-coimbatore",
+        "/nodejs-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/work/virtual-2-live",
+      "file": "src/app/work/virtual-2-live/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/work/voice-vertick",
+      "file": "src/app/work/voice-vertick/page.tsx",
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/blogs/voice-ai-telephony-twilio-nodejs",
+        "/nodejs-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs/flutter-state-management-bloc-provider",
+      "file": "src/app/blogs/flutter-state-management-bloc-provider/page.tsx",
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-vs-react-native",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/web-developer-karur",
+      "file": "src/app/web-developer-karur/page.tsx",
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/textile-erp-software-karur",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/app-developer-karur",
+      "file": "src/app/app-developer-karur/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/",
+        "/blogs/textile-erp-software-karur",
+        "/flutter-app-development-coimbatore",
+        "/web-developer-karur"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/custom-software-development-coimbatore",
+      "file": "src/app/custom-software-development-coimbatore/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/",
+        "/blogs/nodejs-microservices-architecture",
+        "/erp-software-developer-coimbatore",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/full-stack-developer",
+      "file": "src/app/full-stack-developer/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/blogs/flutter-mvp-architecture-for-startups",
+        "/blogs/flutter-performance-optimization",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/garment-erp-software-tirupur",
+      "file": "src/app/garment-erp-software-tirupur/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/blogs/custom-erp-vs-saas-cost-coimbatore",
+        "/blogs/textile-erp-software-karur",
+        "/erp-software-developer-coimbatore",
+        "/web-developer-karur"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/services",
+      "file": "src/app/services/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/",
+        "/services/flutter-development",
+        "/services/react-development",
+        "/services/saas-development"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/web-developer-coimbatore",
+      "file": "src/app/web-developer-coimbatore/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/blogs/devops-aws-docker-guide",
+        "/custom-software-development-coimbatore",
+        "/erp-software-developer-coimbatore",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/work/mayiliragu-academy",
+      "file": "src/app/work/mayiliragu-academy/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/custom-software-development-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/flutter-app-development-coimbatore",
+      "file": "src/app/flutter-app-development-coimbatore/page.tsx",
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-state-management-bloc-provider",
+        "/blogs/flutter-vs-react-native",
+        "/services",
+        "/web-developer-coimbatore"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/services/flutter-development",
+      "file": "src/app/services/flutter-development/page.tsx",
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/blogs/flutter-vs-react-native",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/blogs/offline-first-flutter-pos-drift-sqlite",
+        "/services",
+        "/work/virtual-2-live"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/services/react-development",
+      "file": "src/app/services/react-development/page.tsx",
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/blogs/devops-aws-docker-guide",
+        "/services",
+        "/web-developer-coimbatore",
+        "/web-developer-karur",
+        "/work/mayiliragu-academy"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/erp-software-developer-coimbatore",
+      "file": "src/app/erp-software-developer-coimbatore/page.tsx",
+      "contextualInbound": 6,
+      "linkedFrom": [
+        "/blogs/custom-erp-vs-saas-cost-coimbatore",
+        "/blogs/textile-erp-software-karur",
+        "/services",
+        "/web-developer-coimbatore",
+        "/work/myshop-pos",
+        "/work/premium-parts"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/nodejs-developer",
+      "file": "src/app/nodejs-developer/page.tsx",
+      "contextualInbound": 6,
+      "linkedFrom": [
+        "/blogs/devops-aws-docker-guide",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/blogs/nodejs-microservices-architecture",
+        "/blogs/realtime-delivery-tracking-nodejs-socketio",
+        "/blogs/voice-ai-telephony-twilio-nodejs",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/windows-desktop-app-developer",
+      "file": "src/app/windows-desktop-app-developer/page.tsx",
+      "contextualInbound": 6,
+      "linkedFrom": [
+        "/blogs/offline-first-flutter-pos-drift-sqlite",
+        "/blogs/textile-erp-software-karur",
+        "/erp-software-developer-coimbatore",
+        "/services",
+        "/work/mayiliragu-academy",
+        "/work/myshop-pos"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/services/saas-development",
+      "file": "src/app/services/saas-development/page.tsx",
+      "contextualInbound": 7,
+      "linkedFrom": [
+        "/blogs/devops-aws-docker-guide",
+        "/blogs/nodejs-microservices-architecture",
+        "/blogs/voice-ai-telephony-twilio-nodejs",
+        "/custom-software-development-coimbatore",
+        "/nodejs-developer",
+        "/services",
+        "/web-developer-coimbatore"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/work/judah-food-delivery",
+      "file": "src/app/work/judah-food-delivery/page.tsx",
+      "contextualInbound": 7,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/blogs/realtime-delivery-tracking-nodejs-socketio",
+        "/custom-software-development-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer",
+        "/web-developer-coimbatore"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/work/premium-parts",
+      "file": "src/app/work/premium-parts/page.tsx",
+      "contextualInbound": 8,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/textile-erp-software-karur",
+        "/custom-software-development-coimbatore",
+        "/erp-software-developer-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer",
+        "/garment-erp-software-tirupur",
+        "/windows-desktop-app-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/freelance-flutter-developer",
+      "file": "src/app/freelance-flutter-developer/page.tsx",
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/",
+        "/blogs/flutter-mvp-architecture-for-startups",
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-state-management-bloc-provider",
+        "/blogs/flutter-vs-react-native",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/services",
+        "/work/judah-food-delivery",
+        "/work/myshop-pos",
+        "/work/virtual-2-live"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/work/myshop-pos",
+      "file": "src/app/work/myshop-pos/page.tsx",
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-vs-react-native",
+        "/blogs/offline-first-flutter-pos-drift-sqlite",
+        "/erp-software-developer-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer",
+        "/garment-erp-software-tirupur",
+        "/web-developer-coimbatore",
+        "/windows-desktop-app-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/blogs",
+      "file": "src/app/blogs/page.tsx",
+      "contextualInbound": 12,
+      "linkedFrom": [
+        "/blogs/custom-erp-vs-saas-cost-coimbatore",
+        "/blogs/devops-aws-docker-guide",
+        "/blogs/flutter-mvp-architecture-for-startups",
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-state-management-bloc-provider",
+        "/blogs/flutter-vs-react-native",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/blogs/nodejs-microservices-architecture",
+        "/blogs/offline-first-flutter-pos-drift-sqlite",
+        "/blogs/realtime-delivery-tracking-nodejs-socketio",
+        "/blogs/textile-erp-software-karur",
+        "/blogs/voice-ai-telephony-twilio-nodejs"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
+      "route": "/work",
+      "file": "src/app/work/page.tsx",
+      "contextualInbound": 14,
+      "linkedFrom": [
+        "/",
+        "/erp-software-developer-coimbatore",
+        "/full-stack-developer",
+        "/services/flutter-development",
+        "/web-developer-coimbatore",
+        "/windows-desktop-app-developer",
+        "/work/akirva-rider",
+        "/work/flatsms-sms-gateway",
+        "/work/judah-food-delivery",
+        "/work/mayiliragu-academy",
+        "/work/myshop-pos",
+        "/work/premium-parts",
+        "/work/virtual-2-live",
+        "/work/voice-vertick"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/",
+      "file": "src/app/page.tsx",
+      "contextualInbound": 16,
+      "linkedFrom": [
+        "/about",
+        "/app-developer-karur",
+        "/blogs",
+        "/contact",
+        "/custom-software-development-coimbatore",
+        "/erp-software-developer-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer",
+        "/full-stack-developer",
+        "/garment-erp-software-tirupur",
+        "/nodejs-developer",
+        "/services",
+        "/web-developer-coimbatore",
+        "/web-developer-karur",
+        "/windows-desktop-app-developer",
+        "/work"
+      ],
+      "inNavOrFooter": true,
+      "money": false
+    },
+    {
+      "route": "/contact",
+      "file": "src/app/contact/page.tsx",
+      "contextualInbound": 35,
+      "linkedFrom": [
+        "/",
+        "/app-developer-karur",
+        "/blogs",
+        "/blogs/custom-erp-vs-saas-cost-coimbatore",
+        "/blogs/devops-aws-docker-guide",
+        "/blogs/flutter-mvp-architecture-for-startups",
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-state-management-bloc-provider",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/blogs/nodejs-microservices-architecture",
+        "/blogs/offline-first-flutter-pos-drift-sqlite",
+        "/blogs/realtime-delivery-tracking-nodejs-socketio",
+        "/blogs/voice-ai-telephony-twilio-nodejs",
+        "/custom-software-development-coimbatore",
+        "/erp-software-developer-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer",
+        "/full-stack-developer",
+        "/garment-erp-software-tirupur",
+        "/nodejs-developer",
+        "/services/flutter-development",
+        "/services/react-development",
+        "/services/saas-development",
+        "/web-developer-coimbatore",
+        "/web-developer-karur",
+        "/windows-desktop-app-developer",
+        "/work",
+        "/work/akirva-rider",
+        "/work/flatsms-sms-gateway",
+        "/work/judah-food-delivery",
+        "/work/mayiliragu-academy",
+        "/work/myshop-pos",
+        "/work/premium-parts",
+        "/work/virtual-2-live",
+        "/work/voice-vertick"
+      ],
+      "inNavOrFooter": true,
+      "money": true
+    }
+  ]
+}

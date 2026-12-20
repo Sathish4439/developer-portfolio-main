@@ -156,6 +156,15 @@ export default function WebDeveloperKarur() {
           Building modern, high-speed corporate websites, online export catalogs, and custom factory portals for Karur home textile manufacturers, bus body fabricators, and retailers. Direct engineering partnership with on-site availability.
         </p>
 
+        {/* Quick Answer Overview */}
+        <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
+          <strong style={{ color: "#a3e635" }}>Overview: </strong>
+          Sathish G builds custom Next.js websites, textile export catalogs, and factory order portals in Karur starting from ₹20,000, with 2–5 week delivery, WhatsApp lead alerts, and full source-code ownership. Explore{" "}
+          <Link href="/services/react-development" style={{ color: "#a3e635", textDecoration: "underline" }}>React &amp; Next.js web engineering</Link>{" "}
+          or{" "}
+          <Link href="/garment-erp-software-tirupur" style={{ color: "#a3e635", textDecoration: "underline" }}>textile &amp; garment ERP systems</Link>.
+        </div>
+
         {/* Local Karur Trust Banner */}
         <div className={styles.trustBox}>
           <div className={styles.trustItem}>
@@ -191,7 +200,7 @@ export default function WebDeveloperKarur() {
 
         {/* 1. Tailored for Karur Industries */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Web Solutions Tailored for Karur Businesses</h2>
+          <h2 className={styles.sectionTitle}>What Web Solutions Do Karur Businesses Need?</h2>
           <div className={styles.contentBlock}>
             <p>
               Karur is globally celebrated for home textiles, export garments, bus body building, and agriculture trade. Yet many established manufacturers in the region still rely on outdated static websites that do not reflect their true production capability to overseas clients.
@@ -281,7 +290,45 @@ export default function WebDeveloperKarur() {
 
         {/* 3. Pricing Packages */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Transparent Web Packages for Karur Businesses</h2>
+          <h2 className={styles.sectionTitle}>How Much Does a Website or Web Portal Cost in Karur?</h2>
+          <div style={{ overflowX: "auto", marginTop: "1.25rem", marginBottom: "1.75rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.95rem", color: "#d4d4d8" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(163,230,53,0.4)", color: "#a3e635" }}>
+                  <th style={{ padding: "0.85rem" }}>Package</th>
+                  <th style={{ padding: "0.85rem" }}>Investment (INR)</th>
+                  <th style={{ padding: "0.85rem" }}>Timeline</th>
+                  <th style={{ padding: "0.85rem" }}>Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Corporate Business Website</td>
+                  <td style={{ padding: "0.85rem" }}>₹20,000 – ₹38,000</td>
+                  <td style={{ padding: "0.85rem" }}>2 – 3 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Manufacturers, fabricators &amp; local firms</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Textile Export Product Portal</td>
+                  <td style={{ padding: "0.85rem" }}>₹40,000 – ₹75,000</td>
+                  <td style={{ padding: "0.85rem" }}>3 – 5 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Home textile exporters &amp; overseas buyer RFQs</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Custom Factory / Billing Portal</td>
+                  <td style={{ padding: "0.85rem" }}>₹75,000+</td>
+                  <td style={{ padding: "0.85rem" }}>5 – 8 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Job-work order tracking &amp; multi-branch billing</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Maintenance &amp; Support</td>
+                  <td style={{ padding: "0.85rem" }}>Flexible Retainer</td>
+                  <td style={{ padding: "0.85rem" }}>Monthly</td>
+                  <td style={{ padding: "0.85rem" }}>Catalog updates, SSL &amp; cloud monitoring</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div className={styles.gridTwo} style={{ marginTop: "1.5rem" }}>
             <div className={styles.card} style={{ borderTop: "3px solid #a3e635" }}>
               <div style={{ color: "#a3e635", fontSize: "0.85rem", fontWeight: "700", textTransform: "uppercase", letterSpacing: "0.05em" }}>Corporate Business Website</div>
@@ -316,7 +363,7 @@ export default function WebDeveloperKarur() {
 
         {/* 4. Frequently Asked Questions */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Frequently Asked Questions</h2>
+          <h2 className={styles.sectionTitle}>Frequently Asked Questions on Web Development in Karur</h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginTop: "1.5rem" }}>
             {faqs.map((f, i) => (
               <div key={i} className={styles.card} style={{ padding: "1.5rem" }}>

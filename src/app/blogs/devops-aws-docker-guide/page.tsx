@@ -3,16 +3,26 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Deploying Node.js Apps on AWS EC2 with Docker & Nginx | Sathish G",
+  title: "Deploy Node.js on AWS EC2 with Docker & Nginx | Guide",
   description:
-    "Step-by-step production guide for containerizing Node.js microservices with Docker, configuring Nginx reverse proxying, and deploying onto AWS EC2 with free SSL certificates.",
+    "Step-by-step guide to containerizing Node.js microservices with multi-stage Docker builds, Nginx reverse proxy, and free Certbot SSL on AWS EC2.",
   alternates: {
     canonical: "https://www.sathishdev.in/blogs/devops-aws-docker-guide",
   },
   openGraph: {
-    title: "Deploying Node.js Apps on AWS EC2 with Docker & Nginx | Sathish G",
+    title: "Deploy Node.js on AWS EC2 with Docker & Nginx | Guide",
     description: "Production guide for Dockerized Node.js deployment on AWS EC2 with Nginx & Certbot.",
     url: "https://www.sathishdev.in/blogs/devops-aws-docker-guide",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Deploy Node.js on AWS EC2 with Docker & Nginx",
+      },
+    ],
   },
 };
 
@@ -64,7 +74,11 @@ export default function DevOpsAwsDockerGuideBlog() {
 
         <article className={styles.articleBody}>
           <p>
-            Deploying a Node.js REST API to production requires more than just running <code>node index.js</code>. For enterprise reliability, you need container isolation using Docker, reverse proxying with Nginx, process supervision, and automated SSL termination via Let&apos;s Encrypt.
+            Deploying a{" "}
+            <Link href="/nodejs-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>production Node.js REST API</Link>{" "}
+            or{" "}
+            <Link href="/web-developer-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>Next.js business web portal</Link>{" "}
+            requires more than just running <code>node index.js</code>. For enterprise reliability, you need container isolation using Docker, reverse proxying with Nginx, process supervision, and automated SSL termination via Let&apos;s Encrypt.
           </p>
 
           <h2>1. Multi-Stage Dockerfile Strategy</h2>
@@ -110,6 +124,17 @@ CMD ["node", "dist/index.js"]`}</pre>
           <p>
             Once your Docker container is running on AWS EC2, run <code>sudo certbot --nginx -d api.yourdomain.com</code> to automatically request and install an SSL certificate. This setup ensures zero downtime and automated SSL renewals.
           </p>
+
+          <div style={{ background: "rgba(163, 230, 53, 0.06)", border: "1px solid rgba(163, 230, 53, 0.3)", borderRadius: "12px", padding: "1.25rem", margin: "2rem 0 1.5rem" }}>
+            <strong style={{ color: "#a3e635", fontSize: "1.05rem" }}>Deploying a SaaS Backend or Web Portal?</strong>
+            <p style={{ color: "#d4d4d8", fontSize: "0.95rem", lineHeight: "1.6", marginTop: "0.5rem" }}>
+              Explore{" "}
+              <Link href="/services/saas-development" style={{ color: "#a3e635", textDecoration: "underline" }}>SaaS Cloud Platform Engineering</Link>,{" "}
+              <Link href="/services/react-development" style={{ color: "#a3e635", textDecoration: "underline" }}>React &amp; Next.js Development</Link>,{" "}
+              <Link href="/blogs/nodejs-microservices-architecture" style={{ color: "#a3e635", textDecoration: "underline" }}>Node.js Microservices Architecture</Link>, or{" "}
+              <Link href="/contact" style={{ color: "#a3e635", textDecoration: "underline" }}>Book a Deployment Call</Link>.
+            </p>
+          </div>
         </article>
       </div>
     </main>

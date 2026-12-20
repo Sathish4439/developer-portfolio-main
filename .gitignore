@@ -32,6 +32,13 @@ dist-ssr
 openspec/
 .agent/
 
+# Local AI skills & config (do not push to GitHub)
+.agents/
+skills-lock.json
+
+# Local SEO & project docs (do not push to GitHub)
+docs/
+
 # Next.js Build Output and Cache
 .next/
 next-env.d.ts

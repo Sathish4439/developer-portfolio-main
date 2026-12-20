@@ -91,6 +91,14 @@ export default function NodejsDeveloper() {
           Building high-concurrency Node.js microservices, secure RESTful APIs, relational SQL schema migrations, real-time WebSocket channels, and containerized backend deployments.
         </p>
 
+        {/* Quick Answer Overview */}
+        <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
+          <strong style={{ color: "#a3e635" }}>Overview: </strong>
+          Sathish G engineers production Node.js + TypeScript backends, PostgreSQL (Prisma ORM) APIs, and{" "}
+          <Link href="/services/saas-development" style={{ color: "#a3e635", textDecoration: "underline" }}>multi-tenant SaaS architectures</Link>{" "}
+          for global teams—shipping sub-100ms endpoints, BullMQ queues, and Dockerized AWS EC2 infrastructure with 100% GitHub IP ownership.
+        </div>
+
         <div className={styles.ctaGrid}>
           <Link href="/contact" className={styles.primaryBtn}>
             Hire Backend Engineer &rarr;
@@ -117,13 +125,15 @@ export default function NodejsDeveloper() {
             <div className={styles.card}>
               <h3 className={styles.cardTitle}>Scalable API Endpoints</h3>
               <p className={styles.cardDesc}>
-                Clean MVC / Layered architecture, request validation, middleware security headers, rate limiting, and automated error logging.
+                Clean MVC / Layered architecture, request validation, middleware security headers, rate limiting, and automated error logging. Read our{" "}
+                <Link href="/blogs/nodejs-microservices-architecture" style={{ color: "#a3e635", textDecoration: "underline" }}>Node.js microservices guide &rarr;</Link>
               </p>
             </div>
             <div className={styles.card}>
               <h3 className={styles.cardTitle}>Real-Time &amp; Cloud Infra</h3>
               <p className={styles.cardDesc}>
-                Socket.io real-time streaming for chat &amp; tracking, Docker containerization, Nginx reverse proxy setup, and AWS EC2 hosting.
+                Socket.io real-time streaming for chat &amp; tracking, Docker containerization, Nginx reverse proxy setup, and AWS EC2 hosting. See{" "}
+                <Link href="/blogs/devops-aws-docker-guide" style={{ color: "#a3e635", textDecoration: "underline" }}>AWS Docker deployment workflow &rarr;</Link>
               </p>
             </div>
           </div>
@@ -139,7 +149,9 @@ export default function NodejsDeveloper() {
               <h3 className={styles.cardTitle}>VoiceVertick AI Telephony</h3>
               <p className={styles.cardDesc}>
                 Sub-800ms autonomous Voice AI platform built with Node.js, Twilio Media Streams, WebSockets, Prisma, and per-second ledger billing.{" "}
-                <Link href="/work/voice-vertick" style={{ color: "#a3e635", textDecoration: "underline" }}>Case Study &rarr;</Link>
+                <Link href="/work/voice-vertick" style={{ color: "#a3e635", textDecoration: "underline" }}>Case Study</Link>{" "}
+                &bull;{" "}
+                <Link href="/blogs/voice-ai-telephony-twilio-nodejs" style={{ color: "#a3e635", textDecoration: "underline" }}>Architecture Post</Link>
               </p>
             </div>
             <div className={styles.card}>
@@ -163,6 +175,64 @@ export default function NodejsDeveloper() {
             <span className={styles.skillBadge}>MongoDB</span>
             <span className={styles.skillBadge}>Redis Caching</span>
             <span className={styles.skillBadge}>Docker &amp; Nginx</span>
+          </div>
+        </section>
+
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Node.js Backend Engagement Tiers &amp; Deliverables</h2>
+          <div style={{ overflowX: "auto", marginTop: "1.25rem" }}>
+            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.95rem", color: "#d4d4d8" }}>
+              <thead>
+                <tr style={{ borderBottom: "1px solid rgba(163,230,53,0.4)", color: "#a3e635" }}>
+                  <th style={{ padding: "0.85rem" }}>Backend Scope</th>
+                  <th style={{ padding: "0.85rem" }}>Core Stack</th>
+                  <th style={{ padding: "0.85rem" }}>Timeline</th>
+                  <th style={{ padding: "0.85rem" }}>Key Deliverables</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>SaaS REST API &amp; Auth</td>
+                  <td style={{ padding: "0.85rem" }}>Node.js, Express, PostgreSQL, Prisma</td>
+                  <td style={{ padding: "0.85rem" }}>2 – 4 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>JWT/RBAC, Stripe/Razorpay webhooks, OpenAPI docs</td>
+                </tr>
+                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>Real-Time &amp; Voice AI Server</td>
+                  <td style={{ padding: "0.85rem" }}>WebSockets, Socket.io, Redis, BullMQ</td>
+                  <td style={{ padding: "0.85rem" }}>3 – 6 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Bidirectional audio/GPS rooms &amp; job queues</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: "0.85rem", fontWeight: 600, color: "#fff" }}>AWS Docker Production Setup</td>
+                  <td style={{ padding: "0.85rem" }}>Docker, Nginx, EC2, Certbot SSL</td>
+                  <td style={{ padding: "0.85rem" }}>1 – 2 weeks</td>
+                  <td style={{ padding: "0.85rem" }}>Multi-stage containers, CI/CD &amp; log alerts</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Frequently Asked Questions: Hiring a Node.js Engineer</h2>
+          <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginTop: "1.25rem" }}>
+            <div className={styles.card} style={{ padding: "1.5rem" }}>
+              <h3 className={styles.cardTitle} style={{ fontSize: "1.1rem", color: "#a3e635", marginBottom: "0.5rem" }}>
+                Do you build both the Node.js API and the database schema?
+              </h3>
+              <p className={styles.cardDesc} style={{ fontSize: "0.95rem", lineHeight: "1.6" }}>
+                Yes. I design normalized PostgreSQL schemas with Prisma ORM migrations, Redis caching/BullMQ worker queues, and clean REST or WebSocket endpoints with 100% source code ownership in your GitHub organization.
+              </p>
+            </div>
+            <div className={styles.card} style={{ padding: "1.5rem" }}>
+              <h3 className={styles.cardTitle} style={{ fontSize: "1.1rem", color: "#a3e635", marginBottom: "0.5rem" }}>
+                How do you handle remote timezone overlap and billing?
+              </h3>
+              <p className={styles.cardDesc} style={{ fontSize: "0.95rem", lineHeight: "1.6" }}>
+                I work async-first over Slack, Linear, and Loom with 3–4 hours of live overlap for US/UK/EU/UAE/SG teams, supporting USD/EUR/INR milestone or retainer billing under mutual NDA.
+              </p>
+            </div>
           </div>
         </section>
 

@@ -4,17 +4,27 @@ import styles from "./page.module.css";
 import AnimeReveal from "../../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "React & Next.js Web Development Services in Coimbatore | Sathish G",
+  title: "React & Next.js Development in Coimbatore | Sathish G",
   description:
-    "Expert React.js and Next.js web application development services in Coimbatore, Tamil Nadu. Building fast, SEO-optimized web portals, dashboards, and enterprise web solutions.",
+    "React.js and Next.js web development in Coimbatore for fast SEO portals, SaaS dashboards, and B2B admin apps with TypeScript & SSR.",
   alternates: {
     canonical: "https://www.sathishdev.in/services/react-development",
   },
   openGraph: {
-    title: "React & Next.js Web Development | Sathish G",
+    title: "React & Next.js Development in Coimbatore | Sathish G",
     description:
       "Modern React and Next.js web application development with sub-second page loads, Server Components, and clean state management.",
     url: "https://www.sathishdev.in/services/react-development",
+    siteName: "Sathish G",
+    type: "website",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "React & Next.js Development — Sathish G",
+      },
+    ],
   },
 };
 

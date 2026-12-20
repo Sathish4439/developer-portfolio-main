@@ -3,17 +3,27 @@ import Link from "next/link";
 import styles from "../akirva-rider/page.module.css";
 
 export const metadata: Metadata = {
-  title: "Virtual 2 Live — 5,000+ Downloads Flutter & Node.js App",
+  title: "Virtual 2 Live — Flutter VR App Case Study (5K+ Users)",
   description:
-    "Case study: how Sathish G built Virtual 2 Live with Flutter & Node.js—featuring VR 360 shopping, AI virtual trial room, and 5,000+ downloads.",
+    "Developer case study: how Sathish G engineered Virtual 2 Live with Flutter & Node.js—VR 360 shopping, AI virtual trial room, and 5,000+ downloads.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/virtual-2-live",
   },
   openGraph: {
-    title: "Virtual 2 Live — 5,000+ Downloads Flutter & Node.js App",
+    title: "Virtual 2 Live — Flutter VR App Case Study (5K+ Users)",
     description:
-      "Case study: how Sathish G built Virtual 2 Live with Flutter & Node.js—featuring VR 360 shopping, AI virtual trial room, and 5,000+ downloads.",
+      "Developer case study: how Sathish G engineered Virtual 2 Live with Flutter & Node.js—VR 360 shopping, AI virtual trial room, and 5,000+ downloads.",
     url: "https://www.sathishdev.in/work/virtual-2-live",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Virtual 2 Live Flutter VR App Case Study",
+      },
+    ],
   },
 };
 
@@ -182,7 +192,14 @@ export default function Virtual2LiveCaseStudy() {
         <div className={styles.cta}>
           <h2 className={styles.ctaTitle}>Building an AI or VR-Enhanced App?</h2>
           <p style={{ color: "#a1a1aa", maxWidth: "600px", margin: "0 auto 1.5rem" }}>
-            Let&apos;s collaborate to design an innovative mobile experience with Flutter.
+            Let&apos;s collaborate to design an innovative mobile experience with{" "}
+            <Link href="/services/flutter-development" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              custom Flutter app development
+            </Link>{" "}
+            or{" "}
+            <Link href="/freelance-flutter-developer" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              hire a freelance Flutter engineer
+            </Link>.
           </p>
           <Link href="/contact" className={styles.ctaBtn}>
             Discuss Your Project &rarr;

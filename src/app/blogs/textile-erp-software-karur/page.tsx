@@ -4,18 +4,27 @@ import styles from "./page.module.css";
 import AnimeReveal from "../../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Textile ERP Software in Karur: Complete Guide for Exporters (2026)",
+  title: "Textile ERP Software in Karur: Exporter Guide (2026)",
   description:
-    "A practical guide for Karur home textile exporters, spinning mills, and manufacturers on selecting and building custom ERP software with offline floor tracking.",
+    "Practical 2026 guide for Karur textile exporters & mills on choosing custom ERP software with job-work challans, GSM tracking, and offline sync.",
   alternates: {
     canonical: "https://www.sathishdev.in/blogs/textile-erp-software-karur",
   },
   openGraph: {
-    title: "Textile ERP Software in Karur: Complete Guide for Exporters (2026)",
+    title: "Textile ERP Software in Karur: Exporter Guide (2026)",
     description:
       "Why generic ERPs fail Karur textile exporters and how custom Flutter + Node.js systems streamline job-work, weaving, dyeing, and container dispatch.",
     url: "https://www.sathishdev.in/blogs/textile-erp-software-karur",
+    siteName: "Sathish G",
     type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Textile ERP Software in Karur Guide",
+      },
+    ],
   },
 };
 
@@ -152,8 +161,9 @@ export default function TextileErpKarurBlog() {
             <div className={styles.calloutTitle}>Direct Karur Tech Partner</div>
             <p>
               Looking for tailored factory management software or mobile tracking apps for your unit? Explore our local{" "}
-              <Link href="/app-developer-karur"><strong>mobile app and software development services in Karur</strong></Link>{" "}
-              or call Sathish G directly at <a href="tel:+917868031207">+91 78680 31207</a> for an on-site visit.
+              <Link href="/app-developer-karur"><strong>mobile app and software development services in Karur</strong></Link>,{" "}
+              <Link href="/garment-erp-software-tirupur"><strong>Tiruppur garment &amp; knitwear ERP solutions</strong></Link>, or{" "}
+              <Link href="/windows-desktop-app-developer"><strong>Windows desktop factory workstations</strong></Link>, or call Sathish G directly at <a href="tel:+917868031207">+91 78680 31207</a> for an on-site visit.
             </p>
           </div>
 

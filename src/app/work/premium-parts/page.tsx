@@ -4,17 +4,27 @@ import styles from "./page.module.css";
 import AnimeReveal from "../../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Premium Parts ERP — Automotive Supply Chain Case Study | Sathish G",
+  title: "Premium Parts ERP — Flutter Supply Chain Case Study",
   description:
-    "Technical case study of Premium Parts ERP by Sathish G, premier flutter ERP developer in India. Features GetX state, mobile QR scan, and Prisma Express API.",
+    "Case study of Premium Parts ERP built by Sathish G: multi-role Flutter app with GetX, mobile QR scanning, geo-fenced attendance & Express Prisma API.",
   alternates: {
     canonical: "https://www.sathishdev.in/work/premium-parts",
   },
   openGraph: {
-    title: "Premium Parts ERP — Automotive Supply Chain Case Study | Sathish G",
+    title: "Premium Parts ERP — Flutter Supply Chain Case Study",
     description:
       "A multi-role automotive supply chain Premium Parts ERP app automating check-ins, QR rewards, and payouts.",
     url: "https://www.sathishdev.in/work/premium-parts",
+    siteName: "Sathish G",
+    type: "article",
+    images: [
+      {
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Premium Parts ERP Case Study",
+      },
+    ],
   },
 };
 

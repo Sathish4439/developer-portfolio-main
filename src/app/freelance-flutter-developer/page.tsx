@@ -4,14 +4,14 @@ import styles from "../hire-flutter-developer/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Freelance Flutter Developer for Startups (Remote) | Sathish",
+  title: "Hire Freelance Flutter Developer (Remote) | Sathish G",
   description:
     "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast 4–8 week MVP delivery, USD billing, and 100% GitHub IP ownership.",
   alternates: {
     canonical: "https://www.sathishdev.in/freelance-flutter-developer",
   },
   openGraph: {
-    title: "Freelance Flutter Developer for Startups (Remote) | Sathish",
+    title: "Hire Freelance Flutter Developer (Remote) | Sathish G",
     description:
       "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast 4–8 week MVP delivery, USD billing, and 100% GitHub IP ownership.",
     url: "https://www.sathishdev.in/freelance-flutter-developer",
@@ -457,6 +457,15 @@ export default function FreelanceFlutterDeveloper() {
                 Background GPS location tracking isolate with adaptive distance filters for delivery partner fleet management.
               </p>
               <Link href="/work/akirva-rider" style={{ color: "#a3e635", fontSize: "0.9rem", fontWeight: "600", marginTop: "0.75rem", display: "inline-block" }}>
+                Read Case Study &rarr;
+              </Link>
+            </div>
+            <div className={styles.card}>
+              <h3 className={styles.cardTitle}>Virtual 2 Live (5,000+ Users)</h3>
+              <p className={styles.cardDesc}>
+                AI-powered VR 360 shopping and virtual trial room app built with Flutter &amp; Node.js microservices.
+              </p>
+              <Link href="/work/virtual-2-live" style={{ color: "#a3e635", fontSize: "0.9rem", fontWeight: "600", marginTop: "0.75rem", display: "inline-block" }}>
                 Read Case Study &rarr;
               </Link>
             </div>

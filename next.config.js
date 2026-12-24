@@ -178,6 +178,16 @@ module.exports = {
         destination: '/contact',
         permanent: true,
       },
+      {
+        source: '/offline-pos-billing-software',
+        destination: '/grocery-billing-software-india',
+        permanent: true,
+      },
+      {
+        source: '/textile-erp-karur',
+        destination: '/app-developer-karur',
+        permanent: true,
+      },
     ];
   },
   async headers() {

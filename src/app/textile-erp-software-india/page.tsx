@@ -198,6 +198,11 @@ export default function TextileErpSoftwareIndiaPage() {
           title="Related Manufacturing &amp; ERP Resources"
           items={[
             {
+              title: "ERPNext vs Custom ERP & Tally Alternative (2026)",
+              description: "3-year comparison of Tally + Excel, ERPNext customization, and custom Flutter + Node.js ERPs.",
+              href: "/blogs/erpnext-vs-custom-erp-tally-alternative",
+            },
+            {
               title: "Textile ERP Guide for Karur Exporters",
               description: "Deep dive into eliminating register-book delays across weaving, dyeing & finishing stages.",
               href: "/blogs/textile-erp-software-karur",

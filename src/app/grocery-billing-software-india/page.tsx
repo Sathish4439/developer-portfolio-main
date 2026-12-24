@@ -118,10 +118,10 @@ export default function GroceryBillingSoftwareIndiaPage() {
         </div>
 
         <section className={styles.hero}>
-          <span className={styles.badge}>RETAIL POS &bull; KIRANA &bull; SUPERMARKET INDIA</span>
-          <h1 className={styles.title}>Grocery &amp; Supermarket Billing Software in India</h1>
+          <span className={styles.badge}>OFFLINE POS &bull; KIRANA &bull; SUPERMARKET INDIA</span>
+          <h1 className={styles.title}>Offline Grocery &amp; Supermarket POS Billing Software in India</h1>
           <p className={styles.lead}>
-            Fast offline-first retail &amp; grocery POS engineered to replace slow desktop billing and recurring monthly software subscriptions. Barcode scanning, 58mm/80mm thermal receipts, GST billing, stock expiry alerts, and 1-click WhatsApp customer Khata ledgers — proven live in{" "}
+            100% offline-first POS billing software that keeps running through power cuts and weak store Wi-Fi — replacing slow desktop billing and recurring monthly software subscriptions. Sub-second barcode scanning, 58mm/80mm Bluetooth thermal receipts, GST billing, stock expiry alerts, and 1-click WhatsApp customer Khata ledgers, proven live in{" "}
             <Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>
               MyShop POS
             </Link>

@@ -141,21 +141,21 @@ export default function Home() {
         </div>
 
         <p className={`${styles.heroOffer} ${styles.heroRiseAnim}`}>
-          Custom mobile apps, business websites, billing POS/ERP software &amp; AI automation across India — shipped in 2–8 weeks with 99.9% uptime and 100% code ownership.
+          Eliminate manual billing errors, slow websites &amp; recurring SaaS fees. Custom mobile apps, business portals, offline POS/ERP &amp; AI automation across India in 2–8 weeks with 100% code ownership.
         </p>
 
         {/* Hero CTA & Availability */}
         <div className={styles.heroCta}>
           <Link href="/contact" className={styles.heroContactBtn}>
-            Discuss Your Project &rarr;
+            Get Free Project Scope &rarr;
           </Link>
           <a
-            href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
+            href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20need%20a%20free%20software/app%20project%20estimate.%20Here%20is%20what%20we%20want%20to%20build:"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.heroWaBtn}
           >
-            💬 Chat on WhatsApp
+            💬 Free Quote on WhatsApp
           </a>
           <Link href="/work" className={styles.heroResumeBtn}>
             View Case Studies &rarr;

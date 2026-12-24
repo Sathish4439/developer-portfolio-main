@@ -74,10 +74,10 @@ export default function AppDeveloperKarur() {
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
               "name": "Sathish G — Software & Mobile App Development Karur",
-              "image": "https://www.sathishdev.in/sathish.png",
+              "image": "https://www.sathishdev.in/sathish.webp",
               "url": "https://www.sathishdev.in/app-developer-karur",
               "telephone": "+91-7868031207",
-              "priceRange": "$$",
+              "priceRange": "₹25,000 - ₹2,80,000",
               "description":
                 "Professional software development and mobile app engineering services in Karur, Tamil Nadu. Specializing in custom business software, Flutter iOS & Android apps, Node.js backends, and cloud deployment.",
               "areaServed": [
@@ -194,7 +194,7 @@ export default function AppDeveloperKarur() {
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Custom software development, mobile apps, business websites, and textile ERPs for Karur companies. Work directly with senior engineer Sathish G—clean UI design, reliable technology, and zero agency markups.
+          Eliminate manual billing errors, stock mismatches, and recurring SaaS license fees. Custom software development, mobile apps, business websites, and textile ERPs for Karur companies — shipped in 4–8 weeks directly with senior engineer Sathish G.
         </p>
 
         {/* AI Overview & Local Knowledge Graph Definition */}
@@ -229,17 +229,17 @@ export default function AppDeveloperKarur() {
         </div>
 
         <div className={styles.ctaGrid}>
-          <Link href="/contact" className={styles.callHeroBtn} style={{ backgroundColor: "#a3e635", color: "#000", fontWeight: "700" }}>
-            <span>🚀</span> Discuss Your Project &rarr;
-          </Link>
           <a
-            href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20am%20looking%20for%20software/app%20development%20for%20my%20business%20in%20Karur."
+            href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20run%20a%20business%20in%20Karur%20and%20want%20a%20free%20software/ERP%20scope%20audit.%20Here%20is%20our%20current%20workflow:"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.whatsappHeroBtn}
           >
-            <span>💬</span> Chat on WhatsApp
+            <span>💬</span> Get Free Factory Audit on WhatsApp
           </a>
+          <Link href="/contact" className={styles.callHeroBtn} style={{ backgroundColor: "#a3e635", color: "#000", fontWeight: "700" }}>
+            <span>🚀</span> Get Free Project Estimate &rarr;
+          </Link>
           <a href="tel:+917868031207" className={styles.secondaryBtn}>
             <span>📞</span> Call: +91 78680 31207
           </a>
@@ -531,32 +531,32 @@ export default function AppDeveloperKarur() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "1rem", marginTop: "2rem" }}>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/01_dashboard.jpg" alt="MyShop POS executive store dashboard built for Tamil Nadu retail businesses" width={360} height={640} fetchPriority="high" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/01_dashboard.jpg" alt="MyShop POS offline billing and daily sales dashboard for Karur and Tamil Nadu shops" width={360} height={640} fetchPriority="high" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Live Sales &amp; Margin Dashboard</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/02_pos_billing.jpg" alt="Offline-first barcode POS billing screen for Karur grocery and retail shops" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/02_pos_billing.jpg" alt="Offline POS barcode checkout screen working without internet for Karur textile and grocery stores" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Offline Barcode POS Billing</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/05_thermal_receipt.jpg" alt="ESC/POS Bluetooth thermal receipt printing for local Karur distributors" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/05_thermal_receipt.jpg" alt="58mm and 80mm ESC/POS Bluetooth thermal GST receipt printing software for Karur billing counters" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Thermal Receipt Printing</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/04_inventory_stock.jpg" alt="Multi-warehouse stock and low-inventory tracking for Karur wholesale companies" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/04_inventory_stock.jpg" alt="Multi-warehouse textile and wholesale inventory management software in Karur" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Real-Time Stock &amp; Inventory</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/06_customer_khata.jpg" alt="WhatsApp customer credit Khata ledger automation for Karur traders" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/06_customer_khata.jpg" alt="Automated WhatsApp customer Khata credit balance ledger for Karur merchants" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>WhatsApp Credit Khata Ledger</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/myshop_website_dashboard.png" alt="Next.js web admin portal and analytics product built with React and Node.js" width={640} height={360} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/myshop_website_dashboard.png" alt="Custom React and Next.js order tracking portal and admin ERP dashboard built by Sathish G" width={640} height={360} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>React &amp; Next.js Web Portal</figcaption>
             </figure>
           </div>

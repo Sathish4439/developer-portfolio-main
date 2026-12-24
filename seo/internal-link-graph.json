@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-24T05:29:52.266Z",
+  "generatedAt": "2026-12-24T06:49:34.162Z",
   "orphanMoneyPages": [],
   "pages": [
+    {
+      "route": "/blogs/erpnext-vs-custom-erp-tally-alternative",
+      "file": "src/app/blogs/erpnext-vs-custom-erp-tally-alternative/page.tsx",
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "inNavOrFooter": false,
+      "money": false
+    },
     {
       "route": "/about",
       "file": "src/app/about/page.tsx",
@@ -181,18 +189,6 @@
       "money": false
     },
     {
-      "route": "/textile-erp-software-india",
-      "file": "src/app/textile-erp-software-india/page.tsx",
-      "contextualInbound": 3,
-      "linkedFrom": [
-        "/erp-software-developer-coimbatore",
-        "/pricing",
-        "/services"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
       "route": "/web-developer-karur",
       "file": "src/app/web-developer-karur/page.tsx",
       "contextualInbound": 3,
@@ -223,6 +219,19 @@
       "linkedFrom": [
         "/blogs/flutter-mvp-architecture-for-startups",
         "/blogs/flutter-performance-optimization",
+        "/pricing",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/textile-erp-software-india",
+      "file": "src/app/textile-erp-software-india/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/blogs/erpnext-vs-custom-erp-tally-alternative",
+        "/erp-software-developer-coimbatore",
         "/pricing",
         "/services"
       ],
@@ -356,22 +365,6 @@
       "money": true
     },
     {
-      "route": "/app-developer-karur",
-      "file": "src/app/app-developer-karur/page.tsx",
-      "contextualInbound": 7,
-      "linkedFrom": [
-        "/",
-        "/blogs/textile-erp-software-karur",
-        "/custom-software-development-coimbatore",
-        "/flutter-app-development-coimbatore",
-        "/services",
-        "/textile-erp-software-india",
-        "/web-developer-karur"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
       "route": "/garment-erp-software-tirupur",
       "file": "src/app/garment-erp-software-tirupur/page.tsx",
       "contextualInbound": 7,
@@ -452,6 +445,23 @@
       "money": true
     },
     {
+      "route": "/app-developer-karur",
+      "file": "src/app/app-developer-karur/page.tsx",
+      "contextualInbound": 8,
+      "linkedFrom": [
+        "/",
+        "/blogs/erpnext-vs-custom-erp-tally-alternative",
+        "/blogs/textile-erp-software-karur",
+        "/custom-software-development-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/services",
+        "/textile-erp-software-india",
+        "/web-developer-karur"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
       "route": "/work/judah-food-delivery",
       "file": "src/app/work/judah-food-delivery/page.tsx",
       "contextualInbound": 8,
@@ -488,10 +498,11 @@
     {
       "route": "/erp-software-developer-coimbatore",
       "file": "src/app/erp-software-developer-coimbatore/page.tsx",
-      "contextualInbound": 9,
+      "contextualInbound": 10,
       "linkedFrom": [
         "/app-developer-karur",
         "/blogs/custom-erp-vs-saas-cost-coimbatore",
+        "/blogs/erpnext-vs-custom-erp-tally-alternative",
         "/blogs/textile-erp-software-karur",
         "/services",
         "/services/ai-automation",
@@ -546,10 +557,11 @@
     {
       "route": "/blogs",
       "file": "src/app/blogs/page.tsx",
-      "contextualInbound": 12,
+      "contextualInbound": 13,
       "linkedFrom": [
         "/blogs/custom-erp-vs-saas-cost-coimbatore",
         "/blogs/devops-aws-docker-guide",
+        "/blogs/erpnext-vs-custom-erp-tally-alternative",
         "/blogs/flutter-mvp-architecture-for-startups",
         "/blogs/flutter-performance-optimization",
         "/blogs/flutter-state-management-bloc-provider",
@@ -567,10 +579,11 @@
     {
       "route": "/pricing",
       "file": "src/app/pricing/page.tsx",
-      "contextualInbound": 12,
+      "contextualInbound": 13,
       "linkedFrom": [
         "/",
         "/app-developer-karur",
+        "/blogs/erpnext-vs-custom-erp-tally-alternative",
         "/blogs/how-i-built-a-food-delivery-app",
         "/erp-software-developer-coimbatore",
         "/freelance-flutter-developer",
@@ -639,13 +652,14 @@
     {
       "route": "/contact",
       "file": "src/app/contact/page.tsx",
-      "contextualInbound": 40,
+      "contextualInbound": 41,
       "linkedFrom": [
         "/",
         "/app-developer-karur",
         "/blogs",
         "/blogs/custom-erp-vs-saas-cost-coimbatore",
         "/blogs/devops-aws-docker-guide",
+        "/blogs/erpnext-vs-custom-erp-tally-alternative",
         "/blogs/flutter-mvp-architecture-for-startups",
         "/blogs/flutter-performance-optimization",
         "/blogs/flutter-state-management-bloc-provider",

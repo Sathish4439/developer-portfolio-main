@@ -20,6 +20,16 @@ interface Article {
 
 const staticArticles: Article[] = [
   {
+    id: "erpnext-vs-custom-erp-tally-alternative",
+    title: "ERPNext vs Custom Flutter ERP & Tally Alternative for Textile Mills (2026)",
+    description: "Honest comparison for Karur, Tiruppur & Coimbatore factories: Tally + Excel vs ERPNext customization vs custom Flutter + Node.js ERP.",
+    url: "/blogs/erpnext-vs-custom-erp-tally-alternative",
+    published_at: "2026-12-24T00:00:00Z",
+    reading_time_minutes: 6,
+    tag_list: ["erp", "tally-alternative", "textile"],
+    isInternal: true,
+  },
+  {
     id: "voice-ai-telephony-twilio-nodejs",
     title: "Sub-800ms Voice AI Telephony with Twilio Media Streams & Node.js",
     description: "How to stream bidirectional Twilio audio over Node.js WebSockets to STT, LLMs, and low-latency TTS with per-second usage ledger billing.",

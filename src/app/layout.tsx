@@ -110,7 +110,7 @@ export default async function RootLayout({
                 "@id": "https://www.sathishdev.in/#person",
                 "name": "Sathish G",
                 "url": "https://www.sathishdev.in",
-                "image": "https://www.sathishdev.in/sathish.png",
+                "image": "https://www.sathishdev.in/sathish.webp",
                 "jobTitle": "Full Stack Engineer & Mobile Systems Architect",
                 "worksFor": {
                   "@type": "Organization",
@@ -186,10 +186,11 @@ export default async function RootLayout({
                 "@type": "ProfessionalService",
                 "@id": "https://www.sathishdev.in/#service",
                 "name": "Sathish G — Mobile App & Software Development",
-                "image": "https://www.sathishdev.in/sathish.png",
+                "image": "https://www.sathishdev.in/sathish.webp",
                 "url": "https://www.sathishdev.in",
                 "telephone": "+91-7868031207",
-                "priceRange": "$$",
+                "priceRange": "₹20,000 - ₹3,50,000",
+                "openingHours": "Mo-Sa 09:00-21:00",
                 "provider": {
                   "@id": "https://www.sathishdev.in/#person"
                 },

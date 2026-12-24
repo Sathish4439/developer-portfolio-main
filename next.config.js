@@ -188,6 +188,16 @@ module.exports = {
         destination: '/app-developer-karur',
         permanent: true,
       },
+      {
+        source: '/services/erp',
+        destination: '/erp-software-developer-coimbatore',
+        permanent: true,
+      },
+      {
+        source: '/erp-development-coimbatore',
+        destination: '/erp-software-developer-coimbatore',
+        permanent: true,
+      },
     ];
   },
   async headers() {

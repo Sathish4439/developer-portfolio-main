@@ -419,6 +419,101 @@ export default function Home() {
         </AnimeReveal>
       </section>
 
+      {/* ─────────── HOME BUYER FAQS ─────────── */}
+      <section className={styles.whySection} style={{ paddingTop: "1rem" }}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is the cost of custom ERP, mobile app, or website development in India?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Next.js business websites start at ₹20,000, offline GST billing POS setups start at ₹25,000, Flutter Android/iOS apps start at ₹45,000, AI automation workflows start at ₹35,000, and custom manufacturing or textile ERPs start at ₹65,000 with zero monthly per-user license fees.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  "name": "How long does it take to build a mobile app, website, or textile ERP?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Business websites and focused offline POS setups typically launch in 2–3 weeks. Full-stack Flutter + Node.js MVPs ship in 4–8 weeks, while multi-department custom ERPs deploy in phased 4–12 week milestones.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do I get 100% source code ownership?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Custom application repositories, PostgreSQL database schemas, and AWS or Vercel infrastructure are handed over in your GitHub and cloud accounts with full ownership and zero recurring seat fees.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can your billing POS and business apps work without internet?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Using Flutter with local Drift SQLite (WAL) synchronization and Bluetooth ESC/POS thermal receipt printing, checkout and floor logs continue working reliably through power cuts or weak signal and sync when connectivity returns.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which locations do you serve?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Available on-site across Karur, Coimbatore, Tiruppur, and Erode in Tamil Nadu, and remotely for clients across India (Bengaluru, Chennai, Mumbai, Delhi, Surat, Hyderabad) as well as US, UK, EU, UAE, and Singapore startups.",
+                  },
+                },
+              ],
+            }),
+          }}
+        />
+        <div className={styles.whyCard}>
+          <h2 className={styles.whyTitle}>Frequently Asked Questions — Apps, Websites &amp; Custom ERP</h2>
+          <div className={styles.whyGrid}>
+            <div className={styles.whyItem}>
+              <h3 className={styles.whyItemTitle}>What does custom software or app development cost?</h3>
+              <p className={styles.whyItemDesc}>
+                Websites start at ₹20,000, offline GST billing POS from ₹25,000, Flutter apps from ₹45,000, and custom ERPs from ₹65,000 with zero monthly license fees. Check our{" "}
+                <Link href="/pricing" className={styles.inlineLink}>interactive India pricing estimator</Link>.
+              </p>
+            </div>
+            <div className={styles.whyItem}>
+              <h3 className={styles.whyItemTitle}>How fast do you deliver a working system?</h3>
+              <p className={styles.whyItemDesc}>
+                Websites and single-store billing systems ship in 2–3 weeks. Full-stack Flutter + Node.js MVPs ship in 4–8 weeks with weekly staging demos.
+              </p>
+            </div>
+            <div className={styles.whyItem}>
+              <h3 className={styles.whyItemTitle}>Do I get 100% source code ownership?</h3>
+              <p className={styles.whyItemDesc}>
+                Yes. Codebase, database schema, and cloud accounts stay under your own GitHub, AWS/Vercel, and Google Play accounts with zero agency lock-in.
+              </p>
+            </div>
+            <div className={styles.whyItem}>
+              <h3 className={styles.whyItemTitle}>Can billing POS or factory apps work offline?</h3>
+              <p className={styles.whyItemDesc}>
+                Yes. Local SQLite offline-first storage and 58mm/80mm Bluetooth thermal receipts keep running without internet and sync safely later. Explore{" "}
+                <Link href="/grocery-billing-software-india" className={styles.inlineLink}>offline POS billing</Link>.
+              </p>
+            </div>
+            <div className={styles.whyItem}>
+              <h3 className={styles.whyItemTitle}>Do you serve Karur, Coimbatore &amp; all India?</h3>
+              <p className={styles.whyItemDesc}>
+                Yes — on-site support across{" "}
+                <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>,{" "}
+                <Link href="/erp-software-developer-coimbatore" className={styles.inlineLink}>Coimbatore</Link>, and{" "}
+                <Link href="/garment-erp-software-tirupur" className={styles.inlineLink}>Tiruppur</Link>, plus remote delivery across India &amp; worldwide.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ─────────── BRANDS ─────────── */}
       <section className={styles.brandsSection}>
         <AnimeReveal direction="fade" duration={800}>

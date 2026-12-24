@@ -289,7 +289,7 @@
   font-size: clamp(20px, 2.5vw, 24px);
   font-weight: 300;
   color: #fff;
-  transition: all 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
   cursor: default;
   text-transform: capitalize;
 }
@@ -298,7 +298,6 @@
   background: #a3e635;
   border-color: #a3e635;
   color: #000;
-  transform: scale(1.06);
 }
 
 /* Return Footer */

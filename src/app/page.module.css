@@ -54,7 +54,28 @@
   }
 }
 
-/* PORT / FOLIO full-width row */
+/* Pointer 3D stage wrapper (desktop — original colors preserved) */
+.heroStage {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --word-x: 0px;
+  --word-y: 0px;
+  --img-x: 0px;
+  --img-y: 0px;
+  --port-ry: 16deg;
+  --folio-ry: -16deg;
+  --glow-x: 0px;
+  --glow-y: 0px;
+  width: 100%;
+  max-width: 1512px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 10;
+  perspective: 950px;
+}
+
+/* PORT / FOLIO full-width row — real 3D plane */
 .heroTitleRow {
   display: flex;
   align-items: flex-end;
@@ -65,12 +86,18 @@
   gap: 0;
   position: relative;
   z-index: 10;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
+  will-change: transform;
 }
 
 .portSide {
   flex: 1;
   display: flex;
   justify-content: flex-end;
+  transform-origin: right center;
+  transform: translate3d(var(--word-x), var(--word-y), -40px) rotateY(var(--port-ry));
+  will-change: transform;
 }
 
 .folioSide {
@@ -79,6 +106,9 @@
   flex-direction: column;
   align-items: flex-start;
   position: relative;
+  transform-origin: left center;
+  transform: translate3d(var(--word-x), var(--word-y), -40px) rotateY(var(--folio-ry));
+  will-change: transform;
 }
 
 .heroWord {
@@ -101,6 +131,7 @@
   0% {
     opacity: 0;
   }
+
   100% {
     opacity: 1;
   }
@@ -111,6 +142,7 @@
     opacity: 0;
     transform: translateY(16px);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0);
@@ -130,6 +162,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .heroPortAnim,
   .heroFolioAnim,
   .heroRiseAnim {
@@ -149,6 +182,8 @@
   min-height: clamp(100px, 22vw, 420px);
   background: radial-gradient(circle, rgba(163, 230, 53, 0.1) 0%, transparent 80%);
   border-radius: 50%;
+  transform: translate3d(var(--img-x), var(--img-y), 115px) scale(1.03);
+  will-change: transform;
 }
 
 .heroImg {
@@ -158,7 +193,7 @@
   object-fit: cover;
   object-position: top;
   border-radius: 16px;
-  filter: drop-shadow(0 0 60px rgba(163, 230, 53, 0.15));
+  filter: drop-shadow(var(--glow-x) var(--glow-y) 55px rgba(163, 230, 53, 0.18));
   -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
 }
@@ -326,6 +361,7 @@
 
 /* ── MOBILE HERO LAYOUT ─────────────────────────────── */
 @media (max-width: 640px) {
+
   /* Hide desktop 3-column hero */
   .heroDesktop {
     display: none !important;
@@ -415,7 +451,8 @@
     gap: 0.75rem;
   }
 
-  .heroResumeBtn, .heroContactBtn {
+  .heroResumeBtn,
+  .heroContactBtn {
     font-size: 15px;
     padding: 0.55rem 1.25rem;
   }
@@ -474,6 +511,7 @@
     min-height: 80svh;
     padding-bottom: 3rem;
   }
+
   .heroWord {
     letter-spacing: 2px;
   }
@@ -484,32 +522,40 @@
     min-height: 75svh;
     padding-bottom: 2rem;
   }
+
   .heroWord {
     font-size: clamp(48px, 12vw, 85px);
     letter-spacing: 1px;
   }
+
   .heroImgWrap {
     width: clamp(75px, 25vw, 120px);
     min-height: clamp(75px, 25vw, 120px);
     margin-left: 6px;
     margin-right: 6px;
   }
+
   .heroBadgeWrap {
     bottom: -32px;
     width: clamp(140px, 35vw, 190px);
     height: 32px;
   }
+
   .heroBadgeText {
     font-size: 11px;
   }
+
   .locationBadge {
     padding: 0.35rem 0.75rem;
     margin-top: 0.5rem;
   }
+
   .locationText {
     font-size: 11px;
   }
-  .heroResumeBtn, .heroContactBtn {
+
+  .heroResumeBtn,
+  .heroContactBtn {
     font-size: 14px;
     padding: 0.5rem 1.25rem;
   }
@@ -663,7 +709,7 @@
   font-size: clamp(16px, 1.5vw, 22px);
   font-weight: 300;
   color: #fff;
-  transition: all 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
   cursor: default;
 }
 

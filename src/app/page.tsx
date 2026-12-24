@@ -2,6 +2,9 @@ import Link from "next/link";
 import styles from "./page.module.css";
 import AnimeReveal from "../components/AnimeReveal";
 import Testimonials from "../components/Testimonials";
+import Hero3DStage from "../components/Hero3DStage";
+import ParallaxLayer from "../components/ParallaxLayer";
+import SkillPillsMotion from "../components/SkillPillsMotion";
 
 const skills = [
   { name: "Flutter", icon: "devicon-flutter-plain colored" },
@@ -71,34 +74,36 @@ export default function Home() {
       <section className={styles.heroSection}>
         <h1 className={styles.heroH1}>Sathish G — Full-Stack &amp; Mobile App Engineer — Scalable Digital Products</h1>
 
-        {/* ── DESKTOP HERO: PORT | image | FOLIO (hidden on mobile) ── */}
-        <div className={`${styles.heroTitleRow} ${styles.heroDesktop}`}>
-          <div className={styles.portSide}>
-            <div>
-              <span className={`${styles.heroWord} ${styles.heroPortAnim}`}>PORT</span>
+        {/* ── DESKTOP HERO: Parallax PORT | image | FOLIO (hidden on mobile) ── */}
+        <Hero3DStage className={`${styles.heroStage} ${styles.heroDesktop}`}>
+          <div className={styles.heroTitleRow}>
+            <div className={styles.portSide}>
+              <div>
+                <span className={`${styles.heroWord} ${styles.heroPortAnim}`}>PORT</span>
+              </div>
             </div>
-          </div>
 
-          <div className={styles.heroImgWrap}>
-            <div style={{ display: "contents" }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/sathish.webp"
-                alt="Sathish G — Full Stack Engineer and Mobile App Developer"
-                width={400}
-                height={400}
-                fetchPriority="high"
-                className={styles.heroImg}
-              />
+            <div className={styles.heroImgWrap}>
+              <div style={{ display: "contents" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/sathish.webp"
+                  alt="Sathish G — Full Stack Engineer and Mobile App Developer"
+                  width={400}
+                  height={400}
+                  fetchPriority="high"
+                  className={styles.heroImg}
+                />
+              </div>
             </div>
-          </div>
 
-          <div className={styles.folioSide}>
-            <div>
-              <span className={`${styles.heroWord} ${styles.heroFolioAnim}`}>FOLIO</span>
+            <div className={styles.folioSide}>
+              <div>
+                <span className={`${styles.heroWord} ${styles.heroFolioAnim}`}>FOLIO</span>
+              </div>
             </div>
           </div>
-        </div>
+        </Hero3DStage>
 
         {/* Centered Role & Availability Meta Row (Desktop) */}
         <div className={`${styles.heroMetaRow} ${styles.heroDesktop} ${styles.heroRiseAnim}`}>
@@ -173,8 +178,9 @@ export default function Home() {
 
       {/* ─────────── INTRO CARD ─────────── */}
       <section className={styles.introSection}>
-        <AnimeReveal direction="fade" duration={900}>
-          <div className={styles.introCard}>
+        <ParallaxLayer offset={26}>
+          <AnimeReveal direction="fade" duration={900}>
+            <div className={styles.introCard}>
             {/* Left: Name + Description */}
             <aside className={styles.introLeft}>
               <h2 className={styles.introName}>
@@ -197,16 +203,12 @@ export default function Home() {
             {/* Middle: Skills pills */}
             <div className={styles.introMiddle}>
               <h3 className={styles.introSkillsHeading}>Specializations</h3>
-              <AnimeReveal stagger={50} direction="fade" delay={200}>
-                <ul className={styles.skillsList}>
-                  {skills.map((s) => (
-                    <li key={s.name} className={styles.skillPill}>
-                      {s.icon && <i className={`${s.icon} ${styles.skillIcon}`} />}
-                      <span>{s.name}</span>
-                    </li>
-                  ))}
-                </ul>
-              </AnimeReveal>
+              <SkillPillsMotion
+                items={skills}
+                listClassName={styles.skillsList}
+                pillClassName={styles.skillPill}
+                iconClassName={styles.skillIcon}
+              />
             </div>
 
             {/* Right: Stats */}
@@ -223,7 +225,8 @@ export default function Home() {
               </AnimeReveal>
             </div>
           </div>
-        </AnimeReveal>
+          </AnimeReveal>
+        </ParallaxLayer>
       </section>
 
       {/* ─────────── TESTIMONIALS ─────────── */}
@@ -251,12 +254,14 @@ export default function Home() {
 
       {/* ─────────── FEATURED CASE STUDIES & ARCHITECTURES ─────────── */}
       <section className={styles.featuredSection}>
-        <AnimeReveal direction="fade" duration={800}>
-          <div className={styles.sectionTop}>
-            <h2 className={styles.sectionTitle}>Featured Systems</h2>
-            <Link href="/work" className={styles.viewAllBtn}>Explore All Case Studies &rarr;</Link>
-          </div>
-        </AnimeReveal>
+        <ParallaxLayer offset={22}>
+          <AnimeReveal direction="fade" duration={800}>
+            <div className={styles.sectionTop}>
+              <h2 className={styles.sectionTitle}>Featured Systems</h2>
+              <Link href="/work" className={styles.viewAllBtn}>Explore All Case Studies &rarr;</Link>
+            </div>
+          </AnimeReveal>
+        </ParallaxLayer>
         <AnimeReveal stagger={100} direction="fade" delay={150}>
           <div className={styles.featuredGrid}>
             {featuredProjects.map((p) => (
@@ -444,8 +449,9 @@ export default function Home() {
 
       {/* ─────────── CTA ─────────── */}
       <section className={styles.ctaSection}>
-        <AnimeReveal direction="fade" duration={1000}>
-          <div className={styles.ctaCard}>
+        <ParallaxLayer offset={24}>
+          <AnimeReveal direction="fade" duration={1000}>
+            <div className={styles.ctaCard}>
             <div className={styles.ctaGlow1} />
             <div className={styles.ctaGlow2} />
             <h2 className={styles.ctaTitle}>DISCUSS YOUR PROJECT</h2>
@@ -476,7 +482,8 @@ export default function Home() {
               <a href="/Sathish_G_Resume.pdf" target="_blank" rel="noopener noreferrer" className={styles.resumeCtaBtn}>Download Resume</a>
             </div>
           </div>
-        </AnimeReveal>
+          </AnimeReveal>
+        </ParallaxLayer>
       </section>
     </main>
   );

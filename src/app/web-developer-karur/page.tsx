@@ -4,24 +4,24 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Software & Web Developer in Karur | Next.js — Sathish G",
+  title: "Website Design & Web Dev Karur | From ₹20,000 — Sathish G",
   description:
-    "Website design, Next.js business websites, textile export portals & billing software in Karur. Work directly with Sathish G with local on-site visits.",
+    "Website design, Next.js business websites from ₹20,000, export buyer portals & billing software in Karur. Work directly with Sathish G.",
   alternates: {
     canonical: "https://www.sathishdev.in/web-developer-karur",
   },
   openGraph: {
-    title: "Web Developer in Karur | Portals & Next.js | Sathish G",
+    title: "Website Design & Web Dev Karur | From ₹20,000 — Sathish G",
     description:
       "Next.js business websites, buyer portals, and billing dashboards for Karur manufacturers and exporters. Work directly with the developer.",
     url: "https://www.sathishdev.in/web-developer-karur",
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
-        alt: "Sathish G — Web Developer in Karur",
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sathish G — Website Developer in Karur",
       },
     ],
   },

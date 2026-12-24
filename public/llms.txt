@@ -8,6 +8,8 @@
 ## Core Services
 - [App & Website Pricing India](https://www.sathishdev.in/pricing): Transparent INR/USD cost estimator for websites (`₹20,000+`), offline GST billing POS (`₹25,000+`), Flutter apps (`₹45,000+`), custom ERPs (`₹65,000+`), and AI workflows (`₹35,000+`).
 - [AI Automation & Voice AI India](https://www.sathishdev.in/services/ai-automation): Custom Voice AI calling agents (Twilio/Sarvam/Cartesia), RAG PDF chatbots (Qdrant), and WhatsApp Business API workflows.
+- [Grocery & Supermarket Billing Software India](https://www.sathishdev.in/grocery-billing-software-india): Offline-first retail POS with barcode scan, 58mm/80mm thermal receipts & WhatsApp Khata (`₹25,000+`, zero monthly seat fees).
+- [Textile ERP & Accounting Software India](https://www.sathishdev.in/textile-erp-software-india): Custom yarn, dyeing job-card, carton packing & GST ERP for Karur, Tiruppur, Erode & Surat textile units.
 - [Freelance Flutter Developer](https://www.sathishdev.in/freelance-flutter-developer): Cross-platform iOS & Android mobile apps across India and remote worldwide (`4–8 weeks`, 100% code ownership).
 - [Custom Software Development in Coimbatore](https://www.sathishdev.in/custom-software-development-coimbatore): Full-stack web platforms (Next.js/React), Node.js/PostgreSQL APIs, and AWS/Docker deployments.
 - [Custom ERP & Billing Software in Coimbatore](https://www.sathishdev.in/erp-software-developer-coimbatore): Offline-first retail POS, inventory, and manufacturing ERP systems with zero recurring per-user license fees.

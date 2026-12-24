@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Web Developer in Coimbatore",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Web Developer Coimbatore — Next.js & B2B Portals",
     description:
       "Fast Next.js business websites, B2B portals, and SEO-ready admin dashboards in Coimbatore.",
-    images: ["https://www.sathishdev.in/sathish.png"],
+    images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
 };
 

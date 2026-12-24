@@ -97,8 +97,11 @@ export default function About() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   className={styles.profileImg}
-                  alt="Sathish G"
-                  src="/sathish.png"
+                  alt="Sathish G — Full Stack and Flutter App Developer"
+                  src="/sathish.webp"
+                  width={360}
+                  height={360}
+                  fetchPriority="high"
                 />
               </div>
             </div>

@@ -120,11 +120,6 @@ export default async function RootLayout({
                 "affiliation": [
                   {
                     "@type": "Organization",
-                    "name": "DhiGrowth",
-                    "url": "https://www.dhigrowth.com/"
-                  },
-                  {
-                    "@type": "Organization",
                     "name": "Befhue",
                     "url": "https://www.befhue.com/"
                   },

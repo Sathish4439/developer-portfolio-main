@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:27:30.525Z",
+  "generatedAt": "2026-12-24T05:29:52.266Z",
   "orphanMoneyPages": [],
   "pages": [
     {
@@ -181,6 +181,18 @@
       "money": false
     },
     {
+      "route": "/textile-erp-software-india",
+      "file": "src/app/textile-erp-software-india/page.tsx",
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/erp-software-developer-coimbatore",
+        "/pricing",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
       "route": "/web-developer-karur",
       "file": "src/app/web-developer-karur/page.tsx",
       "contextualInbound": 3,
@@ -203,6 +215,19 @@
       ],
       "inNavOrFooter": false,
       "money": false
+    },
+    {
+      "route": "/full-stack-developer",
+      "file": "src/app/full-stack-developer/page.tsx",
+      "contextualInbound": 4,
+      "linkedFrom": [
+        "/blogs/flutter-mvp-architecture-for-startups",
+        "/blogs/flutter-performance-optimization",
+        "/pricing",
+        "/services"
+      ],
+      "inNavOrFooter": false,
+      "money": true
     },
     {
       "route": "/web-developer-coimbatore",
@@ -259,15 +284,15 @@
       "money": true
     },
     {
-      "route": "/full-stack-developer",
-      "file": "src/app/full-stack-developer/page.tsx",
+      "route": "/grocery-billing-software-india",
+      "file": "src/app/grocery-billing-software-india/page.tsx",
       "contextualInbound": 5,
       "linkedFrom": [
-        "/blogs/flutter-mvp-architecture-for-startups",
-        "/blogs/flutter-performance-optimization",
         "/blogs/how-i-built-a-food-delivery-app",
+        "/erp-software-developer-coimbatore",
         "/pricing",
-        "/services"
+        "/services",
+        "/work/myshop-pos"
       ],
       "inNavOrFooter": false,
       "money": true
@@ -299,21 +324,6 @@
       ],
       "inNavOrFooter": false,
       "money": false
-    },
-    {
-      "route": "/garment-erp-software-tirupur",
-      "file": "src/app/garment-erp-software-tirupur/page.tsx",
-      "contextualInbound": 6,
-      "linkedFrom": [
-        "/app-developer-karur",
-        "/blogs/custom-erp-vs-saas-cost-coimbatore",
-        "/blogs/textile-erp-software-karur",
-        "/custom-software-development-coimbatore",
-        "/erp-software-developer-coimbatore",
-        "/web-developer-karur"
-      ],
-      "inNavOrFooter": false,
-      "money": true
     },
     {
       "route": "/services/flutter-development",
@@ -354,8 +364,24 @@
         "/blogs/textile-erp-software-karur",
         "/custom-software-development-coimbatore",
         "/flutter-app-development-coimbatore",
-        "/pricing",
         "/services",
+        "/textile-erp-software-india",
+        "/web-developer-karur"
+      ],
+      "inNavOrFooter": false,
+      "money": true
+    },
+    {
+      "route": "/garment-erp-software-tirupur",
+      "file": "src/app/garment-erp-software-tirupur/page.tsx",
+      "contextualInbound": 7,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/custom-erp-vs-saas-cost-coimbatore",
+        "/blogs/textile-erp-software-karur",
+        "/custom-software-development-coimbatore",
+        "/erp-software-developer-coimbatore",
+        "/textile-erp-software-india",
         "/web-developer-karur"
       ],
       "inNavOrFooter": false,
@@ -426,23 +452,6 @@
       "money": true
     },
     {
-      "route": "/pricing",
-      "file": "src/app/pricing/page.tsx",
-      "contextualInbound": 8,
-      "linkedFrom": [
-        "/",
-        "/erp-software-developer-coimbatore",
-        "/freelance-flutter-developer",
-        "/full-stack-developer",
-        "/nodejs-developer",
-        "/services",
-        "/services/ai-automation",
-        "/terms"
-      ],
-      "inNavOrFooter": false,
-      "money": true
-    },
-    {
       "route": "/work/judah-food-delivery",
       "file": "src/app/work/judah-food-delivery/page.tsx",
       "contextualInbound": 8,
@@ -484,34 +493,15 @@
         "/app-developer-karur",
         "/blogs/custom-erp-vs-saas-cost-coimbatore",
         "/blogs/textile-erp-software-karur",
-        "/pricing",
         "/services",
         "/services/ai-automation",
+        "/textile-erp-software-india",
         "/web-developer-coimbatore",
         "/work/myshop-pos",
         "/work/premium-parts"
       ],
       "inNavOrFooter": false,
       "money": true
-    },
-    {
-      "route": "/work/myshop-pos",
-      "file": "src/app/work/myshop-pos/page.tsx",
-      "contextualInbound": 10,
-      "linkedFrom": [
-        "/app-developer-karur",
-        "/blogs/flutter-performance-optimization",
-        "/blogs/flutter-vs-react-native",
-        "/blogs/offline-first-flutter-pos-drift-sqlite",
-        "/erp-software-developer-coimbatore",
-        "/flutter-app-development-coimbatore",
-        "/freelance-flutter-developer",
-        "/garment-erp-software-tirupur",
-        "/web-developer-coimbatore",
-        "/windows-desktop-app-developer"
-      ],
-      "inNavOrFooter": false,
-      "money": false
     },
     {
       "route": "/freelance-flutter-developer",
@@ -534,6 +524,26 @@
       "money": true
     },
     {
+      "route": "/work/myshop-pos",
+      "file": "src/app/work/myshop-pos/page.tsx",
+      "contextualInbound": 11,
+      "linkedFrom": [
+        "/app-developer-karur",
+        "/blogs/flutter-performance-optimization",
+        "/blogs/flutter-vs-react-native",
+        "/blogs/offline-first-flutter-pos-drift-sqlite",
+        "/erp-software-developer-coimbatore",
+        "/flutter-app-development-coimbatore",
+        "/freelance-flutter-developer",
+        "/garment-erp-software-tirupur",
+        "/grocery-billing-software-india",
+        "/web-developer-coimbatore",
+        "/windows-desktop-app-developer"
+      ],
+      "inNavOrFooter": false,
+      "money": false
+    },
+    {
       "route": "/blogs",
       "file": "src/app/blogs/page.tsx",
       "contextualInbound": 12,
@@ -553,6 +563,27 @@
       ],
       "inNavOrFooter": false,
       "money": false
+    },
+    {
+      "route": "/pricing",
+      "file": "src/app/pricing/page.tsx",
+      "contextualInbound": 12,
+      "linkedFrom": [
+        "/",
+        "/app-developer-karur",
+        "/blogs/how-i-built-a-food-delivery-app",
+        "/erp-software-developer-coimbatore",
+        "/freelance-flutter-developer",
+        "/full-stack-developer",
+        "/grocery-billing-software-india",
+        "/nodejs-developer",
+        "/services",
+        "/services/ai-automation",
+        "/terms",
+        "/textile-erp-software-india"
+      ],
+      "inNavOrFooter": false,
+      "money": true
     },
     {
       "route": "/work",
@@ -608,7 +639,7 @@
     {
       "route": "/contact",
       "file": "src/app/contact/page.tsx",
-      "contextualInbound": 38,
+      "contextualInbound": 40,
       "linkedFrom": [
         "/",
         "/app-developer-karur",
@@ -629,6 +660,7 @@
         "/freelance-flutter-developer",
         "/full-stack-developer",
         "/garment-erp-software-tirupur",
+        "/grocery-billing-software-india",
         "/nodejs-developer",
         "/pricing",
         "/privacy-policy",
@@ -636,6 +668,7 @@
         "/services/flutter-development",
         "/services/react-development",
         "/services/saas-development",
+        "/textile-erp-software-india",
         "/web-developer-coimbatore",
         "/web-developer-karur",
         "/windows-desktop-app-developer",

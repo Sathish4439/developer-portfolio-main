@@ -4,23 +4,23 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Custom ERP & Billing Software in Coimbatore | Sathish G",
+  title: "Custom ERP & Billing Coimbatore | Zero Monthly Fees",
   description:
-    "Custom ERP, inventory, and offline POS software for Coimbatore businesses. Zero recurring user licenses. View MyShop POS & Premium Parts case studies.",
+    "Custom ERP, GST billing & offline POS software in Coimbatore from ₹25,000. Zero recurring user licenses — MyShop POS & manufacturing ERP.",
   alternates: {
     canonical: "https://www.sathishdev.in/erp-software-developer-coimbatore",
   },
   openGraph: {
-    title: "Custom ERP & Billing Software in Coimbatore | Sathish G",
+    title: "Custom ERP & Billing Coimbatore | Zero Monthly Fees",
     description:
       "Custom ERP, inventory, and offline POS software for Coimbatore businesses. Zero recurring user licenses. View MyShop POS & Premium Parts case studies.",
     url: "https://www.sathishdev.in/erp-software-developer-coimbatore",
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Custom ERP Software Developer in Coimbatore",
       },
     ],
@@ -186,7 +186,9 @@ export default function ErpSoftwareDeveloperCoimbatore() {
         <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
           <strong style={{ color: "#a3e635" }}>Overview: </strong>
           Sathish G builds custom ERP, inventory management, and offline-first retail POS systems (such as MyShop POS and Premium Parts ERP) for businesses in Coimbatore, Karur, Tiruppur, and Erode—with full source code ownership, zero recurring per-user license fees,{" "}
-          <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>WhatsApp &amp; AI invoice automation</Link>, and transparent{" "}
+          <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>WhatsApp &amp; AI invoice automation</Link>,{" "}
+          <Link href="/grocery-billing-software-india" style={{ color: "#a3e635", textDecoration: "underline" }}>grocery billing software</Link>,{" "}
+          <Link href="/textile-erp-software-india" style={{ color: "#a3e635", textDecoration: "underline" }}>textile ERP systems</Link>, and transparent{" "}
           <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>billing software &amp; ERP pricing</Link>.
         </div>
 

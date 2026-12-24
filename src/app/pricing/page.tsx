@@ -155,8 +155,8 @@ export default function PricingPage() {
                 </tr>
                 <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
                   <td style={{ padding: "0.9rem 1rem", fontWeight: 600 }}>
-                    <Link href="/app-developer-karur" style={{ color: "#fff", textDecoration: "underline" }}>
-                      GST Billing POS &amp; Inventory
+                    <Link href="/grocery-billing-software-india" style={{ color: "#fff", textDecoration: "underline" }}>
+                      Grocery &amp; GST Billing POS
                     </Link>
                   </td>
                   <td style={{ padding: "0.9rem 1rem", color: "#a3e635", fontWeight: 700 }}>₹25,000 – ₹1,25,000</td>
@@ -177,7 +177,7 @@ export default function PricingPage() {
                 </tr>
                 <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
                   <td style={{ padding: "0.9rem 1rem", fontWeight: 600 }}>
-                    <Link href="/erp-software-developer-coimbatore" style={{ color: "#fff", textDecoration: "underline" }}>
+                    <Link href="/textile-erp-software-india" style={{ color: "#fff", textDecoration: "underline" }}>
                       Custom Textile / Business ERP
                     </Link>
                   </td>

@@ -722,6 +722,13 @@ export default function MyShopCaseStudy() {
                 💬 WhatsApp Demo
               </a>
               <Link
+                href="/grocery-billing-software-india"
+                className={styles.secondaryBtn}
+                style={{ fontSize: "16px", padding: "0.8rem 1.6rem", borderRadius: "9999px" }}
+              >
+                Grocery Billing Pricing (India) &rarr;
+              </Link>
+              <Link
                 href="/contact"
                 className={styles.secondaryBtn}
                 style={{ fontSize: "16px", padding: "0.8rem 1.6rem", borderRadius: "9999px" }}

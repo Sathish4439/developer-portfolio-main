@@ -6,23 +6,23 @@ import Testimonials from "../../components/Testimonials";
 import RelatedItems from "../../components/RelatedItems";
 
 export const metadata: Metadata = {
-  title: "Flutter App Development in Coimbatore | Sathish G",
+  title: "Flutter App Developer Coimbatore | Live Play Store Apps",
   description:
-    "Hire a Flutter app developer in Coimbatore for Android & iOS apps, REST APIs, and offline-first business tools. Review shipped apps & pricing.",
+    "Hire a Flutter app developer in Coimbatore for Android & iOS apps from ₹45,000. Offline SQLite POS, delivery GPS & REST APIs. View Play Store apps.",
   alternates: {
     canonical: "https://www.sathishdev.in/flutter-app-development-coimbatore",
   },
   openGraph: {
-    title: "Flutter App Development in Coimbatore | Sathish G",
+    title: "Flutter App Developer Coimbatore | Live Play Store Apps",
     description:
       "Cross-platform iOS and Android mobile app development in Coimbatore. Production-proven Flutter engineering by Sathish G.",
     url: "https://www.sathishdev.in/flutter-app-development-coimbatore",
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Flutter Developer in Coimbatore",
       },
     ],

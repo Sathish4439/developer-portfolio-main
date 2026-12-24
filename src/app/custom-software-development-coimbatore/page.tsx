@@ -5,23 +5,23 @@ import AnimeReveal from "../../components/AnimeReveal";
 import Testimonials from "../../components/Testimonials";
 
 export const metadata: Metadata = {
-  title: "Custom Software Developer in Coimbatore | Sathish G",
+  title: "Custom Software Coimbatore | 4–8 Wks — Sathish G",
   description:
-    "Custom software development in Coimbatore. Production mobile apps, React web portals, and ERP systems for businesses. Discuss your project directly.",
+    "Custom software development in Coimbatore: Flutter apps, React web portals & ERP from ₹65,000 with 100% source code ownership. Get free estimate.",
   alternates: {
     canonical: "https://www.sathishdev.in/custom-software-development-coimbatore",
   },
   openGraph: {
-    title: "Custom Software Developer in Coimbatore | Sathish G",
+    title: "Custom Software Coimbatore | 4–8 Wks — Sathish G",
     description:
-      "Custom software development in Coimbatore. Production mobile apps, React web portals, and ERP systems for businesses. Discuss your project directly.",
+      "Custom software development in Coimbatore. Production mobile apps, React web portals, and ERP systems for businesses with zero recurring user fees.",
     url: "https://www.sathishdev.in/custom-software-development-coimbatore",
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Custom Software Developer in Coimbatore",
       },
     ],

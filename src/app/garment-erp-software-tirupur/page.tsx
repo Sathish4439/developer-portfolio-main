@@ -6,23 +6,23 @@ import Testimonials from "../../components/Testimonials";
 import RelatedItems from "../../components/RelatedItems";
 
 export const metadata: Metadata = {
-  title: "Garment ERP & Mobile App Developer in Tirupur | Sathish G",
+  title: "Garment & Dye ERP Tirupur | Zero User License Fees",
   description:
-    "Custom garment production tracking, dye-house job registers, and export billing software for Tirupur knitwear manufacturers. On-site consultations.",
+    "Custom garment ERP, dyeing job-card tracking & export carton billing in Tirupur from ₹65,000. 100% source code ownership & on-site setup.",
   alternates: {
     canonical: "https://www.sathishdev.in/garment-erp-software-tirupur",
   },
   openGraph: {
-    title: "Garment ERP & Mobile App Developer in Tirupur | Sathish G",
+    title: "Garment & Dye ERP Tirupur | Zero User License Fees",
     description:
       "Bespoke knitwear production tracking, dyehouse job registers, and carton barcode export billing software for Tirupur garment manufacturers.",
     url: "https://www.sathishdev.in/garment-erp-software-tirupur",
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Garment ERP & Software Developer in Tirupur",
       },
     ],
@@ -350,6 +350,11 @@ export default function GarmentErpTirupur() {
               title: "Custom ERP & Billing Software Coimbatore",
               description: "Tailor-made inventory management, retail POS billing, and automated business workflows.",
               href: "/erp-software-developer-coimbatore",
+            },
+            {
+              title: "Textile ERP & Accounting Software India",
+              description: "Yarn, dyeing job-work, Surat/Tiruppur/Karur mill modules & GST accounting without seat fees.",
+              href: "/textile-erp-software-india",
             },
             {
               title: "Freelance Flutter Developer India",

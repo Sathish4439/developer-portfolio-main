@@ -9,6 +9,8 @@ const footerNav = {
     { label: "Full Stack Engineering", href: "/full-stack-developer" },
     { label: "AI Automation & Voice AI", href: "/services/ai-automation" },
     { label: "Custom ERP & Billing", href: "/erp-software-developer-coimbatore" },
+    { label: "Grocery Billing Software", href: "/grocery-billing-software-india" },
+    { label: "Textile ERP India", href: "/textile-erp-software-india" },
     { label: "App & Website Pricing", href: "/pricing" },
     { label: "Windows Desktop Apps", href: "/windows-desktop-app-developer" },
     { label: "Custom Software Dev", href: "/custom-software-development-coimbatore" },

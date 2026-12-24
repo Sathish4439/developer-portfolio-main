@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Software Development & App Developer in Karur",
       },
     ],
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Software Development in Karur | App & ERP — Sathish G",
     description:
       "Custom software development, textile ERPs, React websites, and Flutter mobile apps engineered for Karur businesses.",
-    images: ["https://www.sathishdev.in/sathish.png"],
+    images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
 };
 
@@ -378,10 +378,12 @@ export default function AppDeveloperKarur() {
 
         {/* Transparent Cost & Investment Breakdown */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Flexible Delivery &amp; Investment Models for Karur Businesses</h2>
+          <h2 className={styles.sectionTitle}>Flexible Delivery Process &amp; Investment Models for Karur Businesses</h2>
           <div className={styles.contentBlock}>
             <p>
-              Unlike generic agency templates or inflexible off-the-shelf software that doesn&apos;t fit Karur&apos;s specific industrial workflows, every solution is built to match your operational requirements. Work directly with an experienced engineer with transparent, milestone-based pricing:
+              Unlike a generic agency or software company template that forces rigid screens onto your workflow, every mobile app, business website, and ERP system is engineered around your exact manufacturing or retail process. Work directly with an experienced engineer with transparent{" "}
+              <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>milestone-based pricing</Link>{" "}
+              and long-term software maintenance:
             </p>
           </div>
 

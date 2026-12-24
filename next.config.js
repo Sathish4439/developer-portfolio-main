@@ -52,7 +52,7 @@ module.exports = {
       },
       {
         source: '/services/business-automation',
-        destination: '/erp-software-developer-coimbatore',
+        destination: '/services/ai-automation',
         permanent: true,
       },
       {
@@ -150,6 +150,32 @@ module.exports = {
       {
         source: '/services/full-stack-development',
         destination: '/full-stack-developer',
+        permanent: true,
+      },
+      // GSC 404 Resolution Redirects
+      {
+        source: '/privacy',
+        destination: '/privacy-policy',
+        permanent: true,
+      },
+      {
+        source: '/account-deletion',
+        destination: '/privacy-policy',
+        permanent: true,
+      },
+      {
+        source: '/hardware',
+        destination: '/grocery-billing-software-india',
+        permanent: true,
+      },
+      {
+        source: '/demo',
+        destination: '/grocery-billing-software-india',
+        permanent: true,
+      },
+      {
+        source: '/cdn-cgi/l/email-protection',
+        destination: '/contact',
         permanent: true,
       },
     ];

@@ -3,16 +3,16 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Flutter BLoC vs Provider (2026): When to Use Each",
+  title: "Flutter BLoC vs Provider (2026): Real Code Comparison",
   description:
-    "Production comparison of Flutter BLoC vs Provider with real architecture trade-offs. Learn when event-driven state beats lightweight DI.",
+    "Side-by-side Flutter BLoC vs Provider guide with production rules: memory, testing, offline SQLite & when to pick each.",
   alternates: {
     canonical: "https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider",
   },
   openGraph: {
-    title: "Flutter BLoC vs Provider (2026): When to Use Each",
+    title: "Flutter BLoC vs Provider (2026): Real Code Comparison",
     description:
-      "Production guide comparing BLoC and Provider patterns in Flutter mobile apps with real architecture trade-offs.",
+      "Side-by-side Flutter BLoC vs Provider guide with production rules: memory, testing, offline SQLite & when to pick each.",
     url: "https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider",
     siteName: "Sathish G",
     type: "article",

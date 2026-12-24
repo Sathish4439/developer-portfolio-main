@@ -289,9 +289,9 @@ export default function WebDeveloperKarur() {
           </div>
 
           <div className={styles.card} style={{ marginTop: "1.5rem" }}>
-            <h3 className={styles.cardTitle}>Karur Commerce, Bilingual UI &amp; Local Industrial Coverage</h3>
+            <h3 className={styles.cardTitle}>E-Commerce Website Design, Bilingual UI &amp; Karur Coverage</h3>
             <p className={styles.cardDesc}>
-              Built specifically for Karur exporters, showrooms, and B2B distributors: every web platform supports <strong>UPI &amp; Razorpay checkout with automated GST invoices</strong>, instant <strong>WhatsApp order &amp; inquiry alerts</strong>, and optional <strong>English + Tamil bilingual UI</strong> for floor supervisors. Available for direct on-site requirements sessions across <strong>Vengamedu, Sengunthapuram, Vaiyapuri Nagar, Kovai Road, and Gandhigramam</strong>.
+              Looking for an <strong>e-commerce website or online store in Karur</strong>? Built specifically for Karur home-textile exporters, retail showrooms, and B2B distributors: every store and portal supports catalog filters, <strong>UPI &amp; Razorpay checkout with automated GST invoices</strong>, instant <strong>WhatsApp order &amp; inquiry alerts</strong>, and optional <strong>English + Tamil bilingual UI</strong>. Available for direct on-site sessions across <strong>Vengamedu, Sengunthapuram, Vaiyapuri Nagar, Kovai Road, and Gandhigramam</strong>.
             </p>
           </div>
         </section>

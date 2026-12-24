@@ -4,16 +4,16 @@ import styles from "../hire-flutter-developer/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Hire Freelance Flutter Developer (Remote) | Sathish G",
+  title: "Hire Dedicated Freelance Flutter Developer India | Sathish G",
   description:
-    "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast 4–8 week MVP delivery, USD billing, and 100% GitHub IP ownership.",
+    "Hire a freelance Flutter app developer in India or remote (USD/INR). Live Google Play apps, Node.js APIs & 4–8 wk MVPs from ₹45,000. 100% code ownership.",
   alternates: {
     canonical: "https://www.sathishdev.in/freelance-flutter-developer",
   },
   openGraph: {
-    title: "Hire Freelance Flutter Developer (Remote) | Sathish G",
+    title: "Hire Dedicated Freelance Flutter Developer India | Sathish G",
     description:
-      "Hire a freelance Flutter developer for iOS & Android apps with Node.js backends. Fast 4–8 week MVP delivery, USD billing, and 100% GitHub IP ownership.",
+      "Hire a freelance Flutter app developer in India or remote (USD/INR). Live Google Play apps, Node.js APIs & 4–8 wk MVPs from ₹45,000. 100% code ownership.",
     url: "https://www.sathishdev.in/freelance-flutter-developer",
     siteName: "Sathish G",
     type: "website",

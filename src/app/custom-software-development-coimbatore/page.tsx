@@ -334,7 +334,14 @@ export default function CustomSoftwareDevelopmentCoimbatore() {
           <div className={styles.consultationCard}>
             <h2 className={styles.consultationTitle}>Have a Software Project in Coimbatore?</h2>
             <p className={styles.consultationDesc}>
-              Let&apos;s turn your product blueprint into a production-grade application. Direct technical partnership with fast milestones and zero agency overhead.
+              Let&apos;s turn your product blueprint into a production-grade application. Direct technical partnership with fast milestones and zero agency overhead—serving Coimbatore as well as{" "}
+              <Link href="/app-developer-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                software development in Karur
+              </Link>{" "}
+              and{" "}
+              <Link href="/garment-erp-software-tirupur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Tiruppur garment ERPs
+              </Link>.
             </p>
             <div className={styles.ctaGrid} style={{ justifyContent: "center", marginBottom: 0 }}>
               <a

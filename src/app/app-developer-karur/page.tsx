@@ -5,32 +5,33 @@ import AnimeReveal from "../../components/AnimeReveal";
 import Testimonials from "../../components/Testimonials";
 
 export const metadata: Metadata = {
-  title: "App & ERP Developer in Karur | Sathish G",
+  title: "Software Development in Karur | App & ERP — Sathish G",
   description:
-    "Hire Sathish G for Flutter mobile apps, retail POS, and custom ERP software in Karur. Direct developer consultation and verified local case studies.",
+    "Custom software development in Karur by Sathish G: Flutter mobile apps, React websites, retail POS & textile ERP systems. Direct engineer & local visits.",
   alternates: {
     canonical: "https://www.sathishdev.in/app-developer-karur",
   },
   openGraph: {
-    title: "App & ERP Developer in Karur | Sathish G",
+    title: "Software Development in Karur | App & ERP — Sathish G",
     description:
-      "High-performance mobile apps, textile ERP systems, and retail POS software for Karur businesses. Direct engineer partnership and local consultations.",
+      "Custom software development, mobile apps, textile ERP systems, React websites, and retail POS software for Karur businesses. Direct engineer consultations.",
     url: "https://www.sathishdev.in/app-developer-karur",
+    siteName: "Sathish G",
     type: "website",
     images: [
       {
         url: "https://www.sathishdev.in/sathish.png",
         width: 800,
         height: 800,
-        alt: "Sathish G — Mobile App Developer in Karur",
+        alt: "Sathish G — Software Development & App Developer in Karur",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "App & ERP Developer in Karur | Sathish G",
+    title: "Software Development in Karur | App & ERP — Sathish G",
     description:
-      "Custom business software, textile ERPs, and Flutter mobile apps engineered for Karur enterprises and startups.",
+      "Custom software development, textile ERPs, React websites, and Flutter mobile apps engineered for Karur businesses.",
     images: ["https://www.sathishdev.in/sathish.png"],
   },
 };
@@ -143,6 +144,21 @@ export default function AppDeveloperKarur() {
             },
             {
               "@context": "https://schema.org",
+              "@type": "WebPage",
+              "@id": "https://www.sathishdev.in/app-developer-karur#webpage",
+              "url": "https://www.sathishdev.in/app-developer-karur",
+              "name": "Software Development in Karur | App & ERP — Sathish G",
+              "description": "Custom software development, mobile apps, React websites, and textile ERP systems in Karur by Sathish G.",
+              "inLanguage": "en-IN",
+              "about": [
+                "Software Development in Karur",
+                "Custom Software Development",
+                "Mobile App Development Karur",
+                "Textile ERP Software Karur"
+              ]
+            },
+            {
+              "@context": "https://schema.org",
               "@type": "BreadcrumbList",
               "itemListElement": [
                 {
@@ -154,7 +170,7 @@ export default function AppDeveloperKarur() {
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Software & App Development Karur",
+                  "name": "Software Development in Karur",
                   "item": "https://www.sathishdev.in/app-developer-karur"
                 }
               ]
@@ -174,11 +190,11 @@ export default function AppDeveloperKarur() {
         <div className={styles.badge}>KARUR &amp; TAMIL NADU</div>
 
         <AnimeReveal direction="fade" duration={800}>
-          <h1 className={styles.title}>MOBILE APP &amp; SOFTWARE DEVELOPMENT IN KARUR BY SATHISH G</h1>
+          <h1 className={styles.title}>SOFTWARE DEVELOPMENT &amp; MOBILE APP ENGINEERING IN KARUR</h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Custom mobile apps, textile ERPs, and offline retail POS billing systems for Karur businesses. Work directly with Sathish G from first call to launch with zero agency markups.
+          Custom software development, mobile apps, business websites, and textile ERPs for Karur companies. Work directly with senior engineer Sathish G—clean UI design, reliable technology, and zero agency markups.
         </p>
 
         {/* AI Overview & Local Knowledge Graph Definition */}
@@ -193,7 +209,7 @@ export default function AppDeveloperKarur() {
           fontSize: "0.95rem"
         }}>
           <strong style={{ color: "#a3e635" }}>Overview: </strong>
-          Sathish G is an independent Full-Stack and Flutter Mobile App Developer providing bespoke software development in Karur and Western Tamil Nadu. Specializing in custom textile manufacturing ERPs, offline-first retail POS billing, and high-concurrency Node.js cloud APIs for Karur home textile exporters, bus-body builders, and commercial enterprises.
+          Looking for reliable <strong>software development in Karur</strong>? Sathish G is an independent Full-Stack and Flutter Engineer serving Karur and Western Tamil Nadu. He builds custom business software, textile manufacturing ERPs, offline-first POS billing products, and SEO-ready React/Next.js websites with full source-code ownership.
         </div>
 
         {/* Local Trust & On-Site Consultation Banner */}
@@ -526,6 +542,45 @@ export default function AppDeveloperKarur() {
               <img src="/projects/myshop/05_thermal_receipt.jpg" alt="ESC/POS Bluetooth thermal receipt printing for local Karur distributors" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Thermal Receipt Printing</figcaption>
             </figure>
+            <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/projects/myshop/04_inventory_stock.jpg" alt="Multi-warehouse stock and low-inventory tracking for Karur wholesale companies" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Real-Time Stock &amp; Inventory</figcaption>
+            </figure>
+            <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/projects/myshop/06_customer_khata.jpg" alt="WhatsApp customer credit Khata ledger automation for Karur traders" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>WhatsApp Credit Khata Ledger</figcaption>
+            </figure>
+            <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/projects/myshop/myshop_website_dashboard.png" alt="Next.js web admin portal and analytics product built with React and Node.js" width={640} height={360} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>React &amp; Next.js Web Portal</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        {/* 4.2 Our Products & Digital Platforms */}
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Our Products &amp; Shipped Software Platforms</h2>
+          <div className={styles.contentBlock}>
+            <p>
+              Unlike agencies that only show static templates, every service we deliver is backed by real software products running in production:
+            </p>
+            <ul style={{ listStyle: "disc", paddingLeft: "1.5rem", marginTop: "1rem", lineHeight: "1.8", color: "#d4d4d8" }}>
+              <li>
+                <strong style={{ color: "#fff" }}>MyShop POS &amp; Billing Product:</strong> Offline-first retail billing app, barcode scanner, and Next.js merchant website (<Link href="/work/myshop-pos" style={{ color: "#a3e635", textDecoration: "underline" }}>MyShop POS Case Study</Link>).
+              </li>
+              <li>
+                <strong style={{ color: "#fff" }}>VoiceVertick AI Telephony:</strong> Autonomous Voice AI lead CRM and call automation engine (<Link href="/work/voice-vertick" style={{ color: "#a3e635", textDecoration: "underline" }}>VoiceVertick Case Study</Link>).
+              </li>
+              <li>
+                <strong style={{ color: "#fff" }}>FlatSMS Gateway SaaS:</strong> Real-time Android SIM SMS API and React 19 cloud dashboard (<Link href="/work/flatsms-sms-gateway" style={{ color: "#a3e635", textDecoration: "underline" }}>FlatSMS Case Study</Link>).
+              </li>
+              <li>
+                <strong style={{ color: "#fff" }}>Custom Karur Textile &amp; Distribution ERPs:</strong> Yarn job-work, dyeing, and finance ledger workflows (<Link href="/erp-software-developer-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>ERP Software Engineering</Link> &bull; <Link href="/garment-erp-software-tirupur" style={{ color: "#a3e635", textDecoration: "underline" }}>Garment ERP Tiruppur</Link>).
+              </li>
+            </ul>
           </div>
         </section>
 
@@ -566,19 +621,31 @@ export default function AppDeveloperKarur() {
           </div>
         </section>
 
-        {/* 5. In-Person & Remote Collaboration */}
+        {/* 5. In-Person & Remote Collaboration + Karur Areas Served */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>In-Person &amp; Remote Collaboration for Karur</h2>
+          <h2 className={styles.sectionTitle}>Our Development Process &amp; Karur Areas Served</h2>
           <div className={styles.contentBlock}>
             <p>
-              Collaborating on a software project requires clarity and prompt communication. I provide flexible working arrangements for businesses in Karur:
+              Every software, website design, and mobile product follows a simple 5-step engineering process. We meet teams in person across Karur and support fast remote sprints:
             </p>
             <ul style={{ listStyle: "disc", paddingLeft: "1.5rem", marginTop: "1rem", lineHeight: "1.8", color: "#a1a1aa" }}>
-              <li><strong style={{ color: "#fff" }}>1. Discovery Call / On-Site Visit:</strong> Discuss what you want to improve, how you handle it today, and your target timeline.</li>
-              <li><strong style={{ color: "#fff" }}>2. Scope &amp; Written Estimate:</strong> Receive a clear breakdown of features included, timeline, and milestone-based pricing.</li>
-              <li><strong style={{ color: "#fff" }}>3. Milestone Builds:</strong> Weekly test APKs or staging web links so you can review real progress directly on your phone.</li>
-              <li><strong style={{ color: "#fff" }}>4. Launch &amp; Code Handover:</strong> Deployment to Google Play, App Store, or cloud servers with full source code ownership.</li>
-              <li><strong style={{ color: "#fff" }}>5. Ongoing Support:</strong> Post-launch maintenance, updates, and new workflow additions as your business scales.</li>
+              <li><strong style={{ color: "#fff" }}>1. Discovery Call / On-Site Visit:</strong> Discuss what you want to improve, current finance/billing workflows, and your target timeline.</li>
+              <li><strong style={{ color: "#fff" }}>2. UI Design &amp; Written Estimate:</strong> Receive screen wireframes, clear technology choices (Flutter, React, Node.js), and milestone pricing.</li>
+              <li><strong style={{ color: "#fff" }}>3. Weekly Milestone Builds:</strong> Test real APKs or staging web portals on your phone every week.</li>
+              <li><strong style={{ color: "#fff" }}>4. Launch &amp; Code Handover:</strong> Full Google Play, App Store, or AWS cloud launch with 100% source code ownership.</li>
+              <li><strong style={{ color: "#fff" }}>5. Ongoing Service &amp; SEO Support:</strong> Long-term updates, server monitoring, and technical SEO improvements.</li>
+            </ul>
+
+            <h3 style={{ fontSize: "1.2rem", color: "#a3e635", marginTop: "1.75rem", marginBottom: "0.75rem", fontWeight: "700" }}>
+              Karur Town &amp; District Industrial Hubs Covered
+            </h3>
+            <ul style={{ listStyle: "disc", paddingLeft: "1.5rem", lineHeight: "1.8", color: "#d4d4d8", columns: 2 }}>
+              <li>Vengamedu &amp; Sengunthapuram (Home Textile Exporters)</li>
+              <li>Vaiyapuri Nagar &amp; Kovai Road (Commercial &amp; Retail Hubs)</li>
+              <li>Old Bypass Road &amp; Salem Bypass Road (Showrooms &amp; Agencies)</li>
+              <li>Gandhigramam &amp; Thanthonimalai (Manufacturing &amp; Institutions)</li>
+              <li>Pasupathipalayam &amp; Puliyur (Mills &amp; Paper Units)</li>
+              <li>Velur, Kulithalai, Pallapatti &amp; Aravakurichi (Regional Trade)</li>
             </ul>
           </div>
         </section>
@@ -626,7 +693,16 @@ export default function AppDeveloperKarur() {
                 Karur Textile ERP Guide &rarr;
               </Link>
               <Link href="/web-developer-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
-                Web Developer in Karur &rarr;
+                Website Design &amp; Web Developer in Karur &rarr;
+              </Link>
+              <Link href="/services/react-development" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                React &amp; Next.js Web Services &rarr;
+              </Link>
+              <Link href="/services/flutter-development" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Flutter App Development Service &rarr;
+              </Link>
+              <Link href="/custom-software-development-coimbatore" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                Custom Software Development Coimbatore &rarr;
               </Link>
             </div>
           </div>

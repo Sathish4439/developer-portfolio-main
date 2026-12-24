@@ -15,7 +15,7 @@ const footerNav = {
     { label: "Freelance Flutter Developer", href: "/freelance-flutter-developer" },
     { label: "Flutter Dev Coimbatore", href: "/flutter-app-development-coimbatore" },
     { label: "Garment ERP Tirupur", href: "/garment-erp-software-tirupur" },
-    { label: "App Developer Karur", href: "/app-developer-karur" },
+    { label: "Software & App Dev Karur", href: "/app-developer-karur" },
     { label: "Web Dev Coimbatore", href: "/web-developer-coimbatore" },
     { label: "Web Dev Karur", href: "/web-developer-karur" },
   ],

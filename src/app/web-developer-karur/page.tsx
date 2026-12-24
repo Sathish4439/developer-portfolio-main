@@ -4,9 +4,9 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Web Developer in Karur | Portals & Next.js | Sathish G",
+  title: "Software & Web Developer in Karur | Next.js — Sathish G",
   description:
-    "Next.js business websites, buyer portals, and billing dashboards for Karur manufacturers and exporters. Work directly with the developer.",
+    "Website design, Next.js business websites, textile export portals & billing software in Karur. Work directly with Sathish G with local on-site visits.",
   alternates: {
     canonical: "https://www.sathishdev.in/web-developer-karur",
   },
@@ -113,6 +113,14 @@ export default function WebDeveloperKarur() {
                   "text": f.a,
                 },
               })),
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "WebPage",
+              "@id": "https://www.sathishdev.in/web-developer-karur#webpage",
+              "url": "https://www.sathishdev.in/web-developer-karur",
+              "name": "Software & Web Developer in Karur | Next.js — Sathish G",
+              "inLanguage": "en-IN"
             },
             {
               "@context": "https://schema.org",
@@ -383,9 +391,9 @@ export default function WebDeveloperKarur() {
           <div className={styles.consultationCard}>
             <h2 className={styles.consultationTitle}>Looking for a Web Developer in Karur?</h2>
             <p className={styles.consultationDesc}>
-              Whether you need a corporate site, buyer portal, or custom billing dashboard, let&apos;s build a solution that generates genuine sales inquiries. Available for direct calls or on-site visits across Karur, Coimbatore, Tiruppur, and Erode. Need a mobile app or offline POS instead? Explore{" "}
+              Whether you need a corporate site, buyer portal, or custom billing dashboard, let&apos;s build a solution that generates genuine sales inquiries. Available for direct calls or on-site visits across Karur, Coimbatore, Tiruppur, and Erode. Need a mobile app, POS, or custom software instead? Explore{" "}
               <Link href="/app-developer-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
-                Mobile App &amp; ERP Development in Karur
+                Custom Software &amp; Mobile App Development in Karur
               </Link>.
             </p>
             <div className={styles.ctaGrid} style={{ justifyContent: "center", marginBottom: 0 }}>

@@ -185,7 +185,7 @@ export default function Home() {
               </p>
               <p className={styles.introDesc}>
                 I have nearly 3 years of experience shipping live apps and business tools. I work directly with founders from first call to launch. Whether you need{" "}
-                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance Flutter app development</Link>, a new startup MVP, or custom business software in{" "}
+                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance Flutter app development</Link>, a new startup MVP, or custom software development in{" "}
                 <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and{" "}
                 <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>, you get clean code and full ownership.
               </p>

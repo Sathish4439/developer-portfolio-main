@@ -82,6 +82,11 @@ module.exports = {
       },
       // Regional & Keyword Redirects
       {
+        source: '/software-development-karur',
+        destination: '/app-developer-karur',
+        permanent: true,
+      },
+      {
         source: '/mobile-app-development-in-karur',
         destination: '/app-developer-karur',
         permanent: true,

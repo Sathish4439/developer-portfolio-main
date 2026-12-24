@@ -66,7 +66,7 @@ const featuredProjects = [
 
 export default function Home() {
   return (
-    <main id="main-content" className={`${styles.main} fadeIn`}>
+    <main className={`${styles.main} fadeIn`}>
       {/* ─────────── HERO ─────────── */}
       <section className={styles.heroSection}>
         <h1 className={styles.heroH1}>Sathish G — Full-Stack &amp; Mobile App Engineer — Scalable Digital Products</h1>
@@ -141,7 +141,7 @@ export default function Home() {
         </div>
 
         <p className={`${styles.heroOffer} ${styles.heroRiseAnim}`}>
-          I build cross-platform Flutter apps, Node.js MVPs, and custom business software for startups and growing businesses.
+          Custom mobile apps, business websites, billing POS/ERP software &amp; AI automation across India — shipped in 2–8 weeks with 99.9% uptime and 100% code ownership.
         </p>
 
         {/* Hero CTA & Availability */}
@@ -184,10 +184,11 @@ export default function Home() {
                 I build fast Flutter mobile apps, clean Node.js backends, and modern React web apps for startups and local businesses.
               </p>
               <p className={styles.introDesc}>
-                I have nearly 3 years of experience shipping live apps and business tools. I work directly with founders from first call to launch. Whether you need{" "}
-                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance Flutter app development</Link>, a new startup MVP, or custom software development in{" "}
+                Nearly 3 years shipping 15+ live apps, e-commerce websites, and billing/ERP tools across India. Direct engineering from discovery to launch (websites from ₹20,000 in 2–3 weeks; MVPs in 4–8 weeks; sub-100ms APIs). Explore{" "}
+                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance app development in India</Link>,{" "}
+                <Link href="/pricing" className={styles.inlineLink}>transparent project pricing</Link>, or custom software in{" "}
                 <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and{" "}
-                <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>, you get clean code and full ownership.
+                <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>.
               </p>
               <Link href="/about" className={styles.introCta}>
                 Learn More &rarr;
@@ -376,7 +377,8 @@ export default function Home() {
                   <h3 className={styles.whyItemTitle}>Full-Stack Coverage</h3>
                 </div>
                 <p className={styles.whyItemDesc}>
-                  Flutter mobile apps + Node.js backend + AWS cloud deployment — one dedicated engineer providing complete product coverage.
+                  Flutter mobile apps, Next.js web platforms, Node.js backends,{" "}
+                  <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>AI automation</Link>, and AWS deployment — one dedicated engineer providing complete product coverage.
                 </p>
               </div>
 

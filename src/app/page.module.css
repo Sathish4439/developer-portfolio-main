@@ -192,6 +192,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  background: #a3e635;
+  border-radius: 4px;
 }
 
 .heroBadgeBg {
@@ -243,9 +245,9 @@
   font-family: 'Londrina Solid', sans-serif;
   font-size: 18px;
   font-weight: 900;
-  color: #25D366;
-  background: rgba(37, 211, 102, 0.08);
-  border: 2px solid #25D366;
+  color: #ffffff;
+  background: #15803d;
+  border: 2px solid #16a34a;
   padding: 0.65rem 1.5rem;
   border-radius: 9999px;
   text-transform: uppercase;
@@ -259,8 +261,8 @@
 }
 
 .heroWaBtn:hover {
-  background: #25D366;
-  color: #000;
+  background: #166534;
+  color: #ffffff;
 }
 
 .heroResumeBtn {

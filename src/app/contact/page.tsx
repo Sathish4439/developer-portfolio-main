@@ -144,7 +144,7 @@ export default function Contact() {
               </div>
 
               <div className={styles.infoBlock}>
-                <h3 className={styles.blockTitle}>Direct Contact</h3>
+                <h2 className={styles.blockTitle}>Direct Contact</h2>
                 <div className={styles.detailsList}>
                   <div className={styles.detailItem}>
                     <span className={styles.detailLabel}>Email</span>
@@ -188,13 +188,13 @@ export default function Contact() {
                 <p style={{ color: "#d4d4d8", fontSize: "0.92rem", lineHeight: "1.5", marginBottom: "0.75rem" }}>
                   Active timezone overlap with US (EST), Europe (GMT), and APAC. High-clarity asynchronous communication with daily standups.
                 </p>
-                <p style={{ color: "#71717a", fontSize: "0.85rem" }}>
+                <p style={{ color: "#a1a1aa", fontSize: "0.85rem" }}>
                   🔒 Direct engineering collaboration — zero middleman markup. Invoicing &amp; contracts ready.
                 </p>
               </div>
 
               <div className={styles.infoBlock}>
-                <h3 className={styles.blockTitle}>Find Me Online</h3>
+                <h2 className={styles.blockTitle}>Find Me Online</h2>
                 <AnimeReveal stagger={80} direction="fade" delay={200}>
                   <div className={styles.socialsGrid}>
                     {socialLinks.map((soc) => (
@@ -219,7 +219,7 @@ export default function Contact() {
           <AnimeReveal direction="fade" duration={900}>
             <div className={styles.formCol}>
               <div className={styles.formCard}>
-                <h3 className={styles.formTitle}>Send A Message</h3>
+                <h2 className={styles.formTitle}>Send A Message</h2>
                 <p style={{ color: "#a1a1aa", fontSize: "0.88rem", marginTop: "-0.5rem", marginBottom: "0.75rem", lineHeight: "1.4" }}>
                   Direct communication with senior engineer Sathish G. Expect a response within 2–4 hours with technical feasibility and timeline estimates.
                 </p>
@@ -234,6 +234,7 @@ export default function Contact() {
                       type="text"
                       id="name"
                       name="name"
+                      autoComplete="name"
                       required
                       placeholder="Sathish G"
                       value={formState.name}
@@ -248,6 +249,7 @@ export default function Contact() {
                       type="email"
                       id="email"
                       name="email"
+                      autoComplete="email"
                       required
                       placeholder="email@example.com"
                       value={formState.email}

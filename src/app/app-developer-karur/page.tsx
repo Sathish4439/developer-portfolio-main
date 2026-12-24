@@ -529,7 +529,7 @@ export default function AppDeveloperKarur() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "1rem", marginTop: "2rem" }}>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/01_dashboard.jpg" alt="MyShop POS executive store dashboard built for Tamil Nadu retail businesses" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/myshop/01_dashboard.jpg" alt="MyShop POS executive store dashboard built for Tamil Nadu retail businesses" width={360} height={640} fetchPriority="high" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Live Sales &amp; Margin Dashboard</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>

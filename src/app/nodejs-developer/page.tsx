@@ -117,7 +117,9 @@ export default function NodejsDeveloper() {
           <h2 className={styles.sectionTitle}>Backend Architecture &amp; Database Design</h2>
           <div className={styles.contentBlock}>
             <p>
-              A fast mobile app or web platform requires a bulletproof backend. I engineer Node.js &amp; Express APIs optimized for query performance, structured with Prisma ORM and PostgreSQL databases, and secured with JWT authentication &amp; role-based access control (RBAC).
+              A fast mobile app or web platform requires a bulletproof backend. I engineer Node.js &amp; Express APIs optimized for query performance, structured with Prisma ORM and PostgreSQL databases, and secured with JWT authentication &amp; role-based access control (RBAC) — powering SaaS platforms,{" "}
+              <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>Voice AI &amp; chatbot automations</Link>, and{" "}
+              <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>fixed-milestone startup builds</Link>.
             </p>
           </div>
 

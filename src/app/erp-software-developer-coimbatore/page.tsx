@@ -185,7 +185,9 @@ export default function ErpSoftwareDeveloperCoimbatore() {
         {/* GEO Answer-First Overview */}
         <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
           <strong style={{ color: "#a3e635" }}>Overview: </strong>
-          Sathish G builds custom ERP, inventory management, and offline-first retail POS systems (such as MyShop POS and Premium Parts ERP) for businesses in Coimbatore, Karur, Tiruppur, and Erode—with full source code ownership and zero recurring per-user license fees.
+          Sathish G builds custom ERP, inventory management, and offline-first retail POS systems (such as MyShop POS and Premium Parts ERP) for businesses in Coimbatore, Karur, Tiruppur, and Erode—with full source code ownership, zero recurring per-user license fees,{" "}
+          <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>WhatsApp &amp; AI invoice automation</Link>, and transparent{" "}
+          <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>billing software &amp; ERP pricing</Link>.
         </div>
 
         {/* Local Advantage Banner */}

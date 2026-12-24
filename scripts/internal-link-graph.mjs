@@ -7,7 +7,7 @@ const ROOTS = ['src']
 const EXT = /\.(mdx?|[jt]sx?)$/
 const CHROME = /(layout\.[jt]sx?$|(nav|header|footer|sidebar|MobileStickyBar)[^/]*\.[jt]sx?$)/i
 const REDIRECT_ONLY = /^\/(hire-flutter-developer|flutter-developer-india|hire-flutter-developer-coimbatore|flutter-developer-coimbatore|services\/nodejs-development|services\/full-stack-development)$/
-const MONEY = /^(\/(freelance-flutter-developer|app-developer-karur|web-developer-karur|web-developer-coimbatore|erp-software-developer-coimbatore|flutter-app-development-coimbatore|custom-software-development-coimbatore|garment-erp-software-tirupur|windows-desktop-app-developer|nodejs-developer|full-stack-developer|services(\/[^/]+)?|contact|work))$/
+const MONEY = /^(\/(freelance-flutter-developer|app-developer-karur|web-developer-karur|web-developer-coimbatore|erp-software-developer-coimbatore|flutter-app-development-coimbatore|custom-software-development-coimbatore|garment-erp-software-tirupur|windows-desktop-app-developer|nodejs-developer|full-stack-developer|pricing|services(\/[^/]+)?|contact|work))$/
 const SITE = (process.env.SITE ?? 'https://www.sathishdev.in').replace(/\/+$/, '')
 
 const walk = (dir, out = []) => {

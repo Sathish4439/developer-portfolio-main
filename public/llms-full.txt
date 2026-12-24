@@ -41,8 +41,10 @@
 5. **VoiceVertick AI** (`/work/voice-vertick`) & **FlatSMS** (`/work/flatsms-sms-gateway`)
    - Real-time WebSocket telephony (<800ms latency) and programmable Android SMS gateway SaaS.
 
-## Timelines & Engagement Models
-- **Business Websites & Export Buyer Portals:** 2–3 weeks (`₹20,000–₹40,000` websites; `₹45,000–₹90,000` portals)
-- **Focused Mobile Apps & Offline POS:** 2–4 weeks (fixed-milestone quote, 100% code ownership)
-- **Full-Stack MVPs:** 4–8 weeks (fixed-price MVP, monthly retainer, or hourly consulting)
-- **Custom Textile / Enterprise ERP Platforms:** 8–12 weeks (phased milestones, zero recurring per-user licenses)
+## Timelines, Pricing & Engagement Models
+- **Pricing & Interactive Cost Estimator:** https://www.sathishdev.in/pricing
+- **AI Automation & Voice AI Services:** https://www.sathishdev.in/services/ai-automation
+- **Business Websites & Export Buyer Portals:** 2–3 weeks (`₹20,000–₹85,000` websites / portals)
+- **Focused Mobile Apps & Offline POS:** 2–4 weeks (`₹25,000+` POS; `₹45,000–₹1,75,000` Flutter apps, fixed-milestone quote, 100% code ownership)
+- **Full-Stack MVPs:** 4–8 weeks (`₹65,000–₹2,20,000+`, fixed-price MVP, monthly retainer, or hourly consulting)
+- **Custom Textile / Enterprise ERP Platforms:** 8–12 weeks (`₹65,000–₹2,80,000`, phased milestones, zero recurring per-user licenses)

@@ -16,17 +16,28 @@ const anton = Anton({ subsets: ["latin"], weight: ["400"], variable: "--font-ant
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sathishdev.in"),
-  title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
+  title: "Sathish G — App, Web & Software Developer India",
   description:
-    "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
+    "Hire Sathish G for mobile apps, business websites, custom ERP/POS billing software & Node.js backends across India & remote. Direct engineer, 100% code ownership.",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   authors: [{ name: "Sathish G" }],
   alternates: {
     canonical: "https://www.sathishdev.in/",
   },
   openGraph: {
-    title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
+    title: "Sathish G — App, Web & Software Developer India",
     description:
-      "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
+      "Hire Sathish G for mobile apps, business websites, custom ERP/POS billing software & Node.js backends across India & remote. Direct engineer, 100% code ownership.",
     url: "https://www.sathishdev.in",
     siteName: "Sathish G",
     type: "website",
@@ -35,15 +46,15 @@ export const metadata: Metadata = {
         url: "https://www.sathishdev.in/og-banner.jpg",
         width: 1200,
         height: 630,
-        alt: "Sathish G — Flutter & Node.js Developer in Coimbatore, India",
+        alt: "Sathish G — App, Web & Software Developer in India",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sathish G — Flutter & Full-Stack Dev | Coimbatore, India",
+    title: "Sathish G — App, Web & Software Developer India",
     description:
-      "Hire Sathish G for production Flutter apps and scalable React/Node.js web systems. Direct engineer collaboration. Discuss your project today.",
+      "Mobile apps, business websites, custom ERP/POS billing software & Node.js APIs across India & remote.",
     images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
   icons: {
@@ -278,7 +289,7 @@ export default async function RootLayout({
         <DeferredDevicon />
         <SmoothScrollProvider />
         <Navbar />
-        <div style={{ flex: 1 }}>
+        <div id="main-content" tabIndex={-1} style={{ flex: 1 }}>
           <PageTransition>{children}</PageTransition>
         </div>
         <Footer />

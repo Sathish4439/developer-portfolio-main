@@ -119,4 +119,29 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-<url><loc>https://www.sathishdev.in/garment-erp-software-tirupur</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url></urlset>
+<url><loc>https://www.sathishdev.in/garment-erp-software-tirupur</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url>
+    <loc>https://www.sathishdev.in/pricing</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.sathishdev.in/services/ai-automation</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.sathishdev.in/privacy-policy</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://www.sathishdev.in/terms</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+</urlset>

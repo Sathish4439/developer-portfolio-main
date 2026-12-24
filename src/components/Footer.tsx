@@ -7,7 +7,9 @@ const footerNav = {
     { label: "React & Next.js Web", href: "/services/react-development" },
     { label: "Node.js & Microservices", href: "/nodejs-developer" },
     { label: "Full Stack Engineering", href: "/full-stack-developer" },
+    { label: "AI Automation & Voice AI", href: "/services/ai-automation" },
     { label: "Custom ERP & Billing", href: "/erp-software-developer-coimbatore" },
+    { label: "App & Website Pricing", href: "/pricing" },
     { label: "Windows Desktop Apps", href: "/windows-desktop-app-developer" },
     { label: "Custom Software Dev", href: "/custom-software-development-coimbatore" },
   ],
@@ -112,7 +114,11 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className={styles.bottom}>
           <span className={styles.copy}>© {year} Sathish G. All rights reserved.</span>
-          <span className={styles.copy}>Built with Next.js &amp; ♥ &bull; <time dateTime="2026-11-30">Updated Nov 2026</time></span>
+          <span className={styles.copy}>
+            <Link href="/privacy-policy" style={{ color: "inherit", textDecoration: "underline", marginRight: "1rem" }}>Privacy Policy</Link>
+            <Link href="/terms" style={{ color: "inherit", textDecoration: "underline", marginRight: "1rem" }}>Terms</Link>
+            Built with Next.js &amp; ♥ &bull; <time dateTime="2026-12-24">Updated Dec 2026</time>
+          </span>
         </div>
       </div>
     </footer>

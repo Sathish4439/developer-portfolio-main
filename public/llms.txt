@@ -6,7 +6,9 @@
 - Google Play Developer Profile: [Google Play Apps](https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN)
 
 ## Core Services
-- [Freelance Flutter Developer](https://www.sathishdev.in/freelance-flutter-developer): Cross-platform iOS & Android mobile apps, BLoC/Provider state management, offline SQLite, and 4–8 week MVP delivery with 100% code ownership.
+- [App & Website Pricing India](https://www.sathishdev.in/pricing): Transparent INR/USD cost estimator for websites (`₹20,000+`), offline GST billing POS (`₹25,000+`), Flutter apps (`₹45,000+`), custom ERPs (`₹65,000+`), and AI workflows (`₹35,000+`).
+- [AI Automation & Voice AI India](https://www.sathishdev.in/services/ai-automation): Custom Voice AI calling agents (Twilio/Sarvam/Cartesia), RAG PDF chatbots (Qdrant), and WhatsApp Business API workflows.
+- [Freelance Flutter Developer](https://www.sathishdev.in/freelance-flutter-developer): Cross-platform iOS & Android mobile apps across India and remote worldwide (`4–8 weeks`, 100% code ownership).
 - [Custom Software Development in Coimbatore](https://www.sathishdev.in/custom-software-development-coimbatore): Full-stack web platforms (Next.js/React), Node.js/PostgreSQL APIs, and AWS/Docker deployments.
 - [Custom ERP & Billing Software in Coimbatore](https://www.sathishdev.in/erp-software-developer-coimbatore): Offline-first retail POS, inventory, and manufacturing ERP systems with zero recurring per-user license fees.
 - [App & ERP Developer in Karur](https://www.sathishdev.in/app-developer-karur): Mobile apps, textile/order tracking workflows, and retail POS for Karur & Western Tamil Nadu businesses (`2–4 weeks` focused apps, `8–12 weeks` full ERPs).

@@ -7,19 +7,20 @@
   align-items: center;
   gap: 0.6rem;
   padding: 0.75rem 1.25rem;
-  background: #25D366;
+  background: #15803d;
   color: #fff;
   border-radius: 9999px;
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(21, 128, 61, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .desktopWhatsApp:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.45);
+  background: #166534;
+  box-shadow: 0 12px 28px rgba(21, 128, 61, 0.5);
 }
 
 .waIcon {
@@ -78,7 +79,7 @@
     justify-content: center;
     gap: 0.35rem;
     padding: 0.65rem 0.75rem;
-    background: #25D366;
+    background: #15803d;
     border-radius: 9999px;
     color: #fff;
     font-weight: 600;

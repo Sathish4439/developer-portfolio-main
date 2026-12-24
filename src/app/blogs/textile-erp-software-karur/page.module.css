@@ -248,7 +248,7 @@
 }
 
 .ctaWhatsappBtn {
-  background: #25d366;
+  background: #15803d;
   color: #fff;
   font-family: 'Anton', Helvetica, sans-serif;
   font-size: 18px;
@@ -263,7 +263,7 @@
 }
 
 .ctaWhatsappBtn:hover {
-  background: #20ba59;
+  background: #166534;
   transform: translateY(-2px);
 }
 

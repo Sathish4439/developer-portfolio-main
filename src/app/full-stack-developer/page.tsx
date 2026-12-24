@@ -104,7 +104,10 @@ export default function FullStackDeveloper() {
           <h2 className={styles.sectionTitle}>Unified Web, Mobile &amp; Cloud Systems</h2>
           <div className={styles.contentBlock}>
             <p>
-              Instead of hiring separate developers for mobile, frontend web, backend API, and DevOps, I build unified software architectures. From single-tenant tools to complex multi-role platforms like Mayiliragu LMS or Judah Food Delivery.
+              Instead of hiring separate developers for mobile, frontend web, backend API, and DevOps, I build unified software architectures for businesses across India (Bengaluru, Mumbai, Chennai, Coimbatore, Hyderabad) and global remote startups. From{" "}
+              <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>AI automation &amp; Voice AI platforms</Link>
+              {" "}to multi-role SaaS products like Mayiliragu LMS or Judah Food Delivery — check{" "}
+              <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>software &amp; app development costs in India</Link>.
             </p>
           </div>
 

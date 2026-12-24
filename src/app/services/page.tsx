@@ -74,6 +74,9 @@ export default function Services() {
 
       {/* ─────────── SERVICES LIST ─────────── */}
       <section className={styles.servicesSection}>
+        <h2 style={{ fontFamily: "'Anton', Helvetica, sans-serif", fontSize: "clamp(24px, 3vw, 34px)", color: "#a3e635", marginBottom: "1.5rem" }}>
+          Software, Mobile App, Web &amp; AI Services
+        </h2>
         <AnimeReveal stagger={60} direction="fade" delay={150}>
           <div className={styles.servicesGrid}>
             {services.map((svc) => (
@@ -103,6 +106,12 @@ export default function Services() {
           </Link>
           <Link href="/app-developer-karur" className={styles.returnBtn}>
             Software Development in Karur &rarr;
+          </Link>
+          <Link href="/services/ai-automation" className={styles.returnBtn}>
+            AI Automation &amp; Voice AI India &rarr;
+          </Link>
+          <Link href="/pricing" className={styles.returnBtn}>
+            App &amp; Website Cost India &rarr;
           </Link>
           <Link href="/blogs/flutter-state-management-bloc-provider" className={styles.returnBtn}>
             BLoC vs Provider Guide &rarr;

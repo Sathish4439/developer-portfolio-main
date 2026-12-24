@@ -148,11 +148,14 @@ export default function FreelanceFlutterDeveloper() {
         <div className={styles.badge}>FREELANCE &amp; CONTRACT SPECIALIST</div>
 
         <AnimeReveal direction="fade" duration={800}>
-          <h1 className={styles.title}>FREELANCE FLUTTER DEVELOPER FOR STARTUPS (REMOTE)</h1>
+          <h1 className={styles.title}>FREELANCE FLUTTER &amp; MOBILE APP DEVELOPER IN INDIA</h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Need a dedicated freelance mobile app developer to turn your startup vision into a high-performance cross-platform Flutter application? I collaborate directly with founders, CTOs, and digital agencies across the US, UK, EU, UAE, and Singapore to ship production iOS &amp; Android apps.
+          Looking to hire a reliable mobile app developer in India (Bengaluru, Mumbai, Delhi, Hyderabad, Chennai, or Coimbatore) or remote worldwide? I help startups and growing businesses ship high-performance Android &amp; iOS Flutter apps with transparent{" "}
+          <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>India app development pricing</Link>
+          {" "}and optional{" "}
+          <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>AI chatbot &amp; WhatsApp automation</Link>.
         </p>
 
         <div className={styles.ctaGrid}>

@@ -33,7 +33,7 @@ const services = [
   { title: "Full Stack & Cloud", desc: "Cloud infra, Docker, Nginx, CI/CD pipelines.", href: "/full-stack-developer" },
 ];
 
-const brands = ["Dhigrowth", "Elanoxtech", "Befhue", "MyShop POS", "Mayiliragu Academy", "Premium Parts", "akirva"];
+const brands = ["Elanoxtech", "Befhue", "MyShop POS", "Mayiliragu Academy", "Premium Parts", "akirva"];
 
 const featuredProjects = [
   {
@@ -315,22 +315,15 @@ export default function Home() {
           <AnimeReveal stagger={100} direction="fade" delay={150}>
             <div className={styles.timelineItem}>
               <div className={styles.timelineHeader}>
-                <h3 className={styles.roleTitle}>Full Stack Developer</h3>
+                <h3 className={styles.roleTitle}>Full Stack &amp; Mobile Consultant</h3>
                 <span className={styles.duration}>Sep 2025 - Present</span>
               </div>
               <div className={styles.companyLoc}>
-                <a
-                  href="https://www.dhigrowth.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.company}
-                >
-                  Dhigrowth
-                </a>
-                <span className={styles.loc}>Coimbatore, TN (Hybrid)</span>
+                <span className={styles.company}>Independent &amp; Startup Product Lead</span>
+                <span className={styles.loc}>Coimbatore &amp; Karur, TN (Remote / Hybrid)</span>
               </div>
               <p className={styles.timelineDesc}>
-                Engineered the complete Judah Food Delivery 3-app ecosystem with Flutter &amp; Socket.io and developed the Nest Pilot facility management SaaS using Node.js &amp; PostgreSQL.
+                Engineered the complete Judah Food Delivery 3-app ecosystem with Flutter &amp; Socket.io and developed multi-tenant facility management SaaS systems using Node.js &amp; PostgreSQL.
               </p>
             </div>
 

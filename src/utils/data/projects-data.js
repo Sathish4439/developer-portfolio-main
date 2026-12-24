@@ -189,7 +189,7 @@ export const projectsData = [
       "Docker"
     ],
     code: "",
-    demo: "https://play.google.com/store/apps/details?id=com.nestpilot.dhigrowth&pcampaignid=web_share",
+    demo: "",
     role: "Full Stack Engineer",
     featured: true,
   },

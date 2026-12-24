@@ -3,7 +3,7 @@
 ## Identity & Positioning
 - **Name:** Sathish G
 - **Role:** Independent Full-Stack & Flutter Mobile Engineer
-- **Experience:** Nearly 3 years of production engineering (Dhigrowth, Elanoxtech, Befhue, and independent client work)
+- **Experience:** Nearly 3 years of production engineering (Elanoxtech, Befhue, and independent client work)
 - **Base & Service Area:** Coimbatore & Karur, Tamil Nadu, India (IST); available on-site across Coimbatore, Karur, Tiruppur, and Erode, and remote worldwide (US/EU/APAC overlap)
 - **Website:** https://www.sathishdev.in
 - **Contact:** sathishg.dev@gmail.com | +91 78680 31207 (Phone & WhatsApp) | https://www.sathishdev.in/contact

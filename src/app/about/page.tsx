@@ -68,7 +68,7 @@ export default function About() {
                 Work History &amp; Experience
               </h3>
               <p className={styles.bioParagraph2}>
-                <strong>Full Stack Developer at <a href="https://www.dhigrowth.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#a3e635", textDecoration: "underline" }}>Dhigrowth</a> (Sep 2025 – Present):</strong> Leading mobile and backend initiatives in a hybrid setup. Engineered cross-platform Flutter applications integrated with real-time webhooks, automated subscription workflows, and custom payment gateway pipelines. Built responsive Next.js web portals optimized for Core Web Vitals and rapid page load speeds.
+                <strong>Independent Full Stack &amp; Mobile Architect (Sep 2025 – Present):</strong> Leading end-to-end mobile and backend initiatives for startups and businesses. Engineered cross-platform Flutter applications integrated with real-time webhooks, automated subscription workflows, and custom payment gateway pipelines. Built responsive Next.js web portals optimized for Core Web Vitals and rapid page load speeds.
               </p>
               <p className={styles.bioParagraph2}>
                 <strong>Full Stack Developer at Elanoxtech (May 2024 – Sep 2025):</strong> Developed high-concurrency Node.js REST APIs serving 1,000+ active users. Managed PostgreSQL databases with Prisma ORM, configured background job queues, and deployed Dockerized services onto AWS EC2 instances behind Nginx reverse proxies with automated SSL renewal.

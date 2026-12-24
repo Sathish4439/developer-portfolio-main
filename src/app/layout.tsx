@@ -114,8 +114,8 @@ export default async function RootLayout({
                 "jobTitle": "Full Stack Engineer & Mobile Systems Architect",
                 "worksFor": {
                   "@type": "Organization",
-                  "name": "DhiGrowth",
-                  "url": "https://www.dhigrowth.com/"
+                  "name": "Sathish G — Independent Software Studio",
+                  "url": "https://www.sathishdev.in"
                 },
                 "affiliation": [
                   {

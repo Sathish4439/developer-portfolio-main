@@ -263,7 +263,7 @@ export default function FlutterDeveloperCoimbatore() {
           <h2 className={styles.sectionTitle}>Projects Built for Tamil Nadu Businesses</h2>
           <div className={styles.contentBlock}>
             <p>
-              Having worked with regional engineering teams at Dhigrowth, Elanoxtech, and independent clients across Coimbatore, Chennai, and Karur, I bring hands-on experience solving real business challenges:
+              Having worked with regional engineering teams at Elanoxtech and independent clients across Coimbatore, Chennai, and Karur, I bring hands-on experience solving real business challenges:
             </p>
           </div>
 

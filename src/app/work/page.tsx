@@ -108,7 +108,6 @@ const projects = [
     tags: ["Flutter", "SQLite", "React", "Node.js", "PostgreSQL", "Docker"],
     description: "An offline-first facility management SaaS application designed to digitize rent tracking, automated billing, and maintenance operations.",
     accent: "#0284c7",
-    liveUrl: "https://play.google.com/store/apps/details?id=com.nestpilot.dhigrowth&pcampaignid=web_share",
     metrics: "Multi-tenant SaaS",
   },
 
@@ -199,7 +198,6 @@ const projects = [
     tags: ["Flutter", "Dart", "Operations Tracking", "Inventory Mgmt", "Logistics"],
     description: "A dedicated partner platform for managing product supply, inventory readiness, real-time delivery coordination, and warehouse pickup logistics.",
     accent: "#10b981",
-    liveUrl: "https://play.google.com/store/apps/details?id=com.dhigrowth.cleanculture.vendor&pcampaignid=web_share",
     metrics: "B2B Supply Chain",
   },
   {

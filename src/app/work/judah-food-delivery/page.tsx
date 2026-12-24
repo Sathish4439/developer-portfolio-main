@@ -106,7 +106,7 @@ export default function JudahFoodDeliveryCaseStudy() {
           </div>
           <div>
             <div className={styles.metaLabel}>TIMELINE</div>
-            <div className={styles.metaValue}>2025 (Dhigrowth)</div>
+            <div className={styles.metaValue}>2025</div>
           </div>
           <div>
             <div className={styles.metaLabel}>PRIMARY KEYWORD</div>

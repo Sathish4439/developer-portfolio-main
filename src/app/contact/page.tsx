@@ -30,6 +30,22 @@ export default function Contact() {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
+  const markSubmitted = () => {
+    setStatus("success");
+    trackConversion("generate_lead", {
+      role: formState.role,
+      projectType: formState.projectType,
+    });
+    setFormState({
+      name: "",
+      email: "",
+      role: "Founder",
+      projectType: "Flutter",
+      subject: "",
+      message: "",
+    });
+  };
+
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setStatus("sending");
@@ -47,19 +63,58 @@ export default function Contact() {
       const data = await response.json().catch(() => ({}));
 
       if (response.ok && data.success) {
-        setStatus("success");
-        trackConversion("generate_lead", {
+        markSubmitted();
+        return;
+      }
+
+      // Client-side Web3Forms fallback (when server SMTP env vars are not set)
+      const web3ClientRes = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "08b53051-9bf6-4fb4-814d-91b7e4ef4ed7",
+          subject: `[Portfolio Inquiry] ${formState.subject || "New Message from " + formState.name}`,
+          from_name: formState.name,
+          email: formState.email,
+          name: formState.name,
           role: formState.role,
           projectType: formState.projectType,
-        });
-        setFormState({
-          name: "",
-          email: "",
-          role: "Founder",
-          projectType: "Flutter",
-          subject: "",
-          message: "",
-        });
+          message: `Role: ${formState.role}\nProject Type: ${formState.projectType}\nMessage:\n${formState.message}`,
+        }),
+      });
+      const web3ClientData = await web3ClientRes.json().catch(() => ({}));
+      if (web3ClientRes.ok && web3ClientData.success === true) {
+        markSubmitted();
+        return;
+      }
+
+      // Client-side EmailJS fallback
+      const emailJsRes = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          service_id: "service_0g4rqak",
+          template_id: "template_sgzh5es",
+          user_id: "7zCZqx6cwcEbqWaOL",
+          template_params: {
+            from_name: formState.name,
+            from_email: formState.email,
+            name: formState.name,
+            email: formState.email,
+            role: formState.role,
+            project_type: formState.projectType,
+            subject: formState.subject,
+            message: formState.message,
+            reply_to: formState.email,
+          },
+        }),
+      });
+
+      if (emailJsRes.ok) {
+        markSubmitted();
       } else {
         setStatus("error");
         setErrorMsg(data.error || "Failed to send email. Please email sathishg.dev@gmail.com directly.");
@@ -329,8 +384,24 @@ export default function Contact() {
                   )}
 
                   {status === "error" && (
-                    <div style={{ color: "#ef4444", fontSize: "0.9rem", marginBottom: "1rem", lineHeight: "1.4" }}>
-                      ⚠️ {errorMsg}
+                    <div style={{ color: "#fca5a5", background: "rgba(239, 68, 68, 0.1)", border: "1px solid rgba(239, 68, 68, 0.4)", padding: "0.85rem 1rem", borderRadius: "8px", fontSize: "0.9rem", marginBottom: "1rem", lineHeight: "1.5" }}>
+                      <div>⚠️ {errorMsg}</div>
+                      <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "0.6rem" }}>
+                        <a
+                          href={`https://wa.me/917868031207?text=${encodeURIComponent(`Hi Sathish, my name is ${formState.name || "a visitor"} (${formState.email}). ${formState.subject ? formState.subject + ": " : ""}${formState.message}`)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{ color: "#a3e635", fontWeight: 700, textDecoration: "underline" }}
+                        >
+                          Send via WhatsApp instead &rarr;
+                        </a>
+                        <a
+                          href={`mailto:sathishg.dev@gmail.com?subject=${encodeURIComponent(formState.subject || "Project Inquiry")}&body=${encodeURIComponent(`Name: ${formState.name}\nEmail: ${formState.email}\nProject: ${formState.projectType}\n\n${formState.message}`)}`}
+                          style={{ color: "#e4e4e7", fontWeight: 600, textDecoration: "underline" }}
+                        >
+                          Open Email App &rarr;
+                        </a>
+                      </div>
                     </div>
                   )}
 

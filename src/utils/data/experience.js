@@ -2,7 +2,7 @@ export const experiences = [
   {
     id: 1,
     title: 'Full Stack Developer',
-    company: "Dhigrowth",
+    company: "Independent Product Consulting & Startups",
     duration: "(September 2025 - Present)",
     achievements: [
       "Architected and launched scalable production-ready Flutter applications, reducing manual processing time by **40%** and driving cross-functional team collaboration.",

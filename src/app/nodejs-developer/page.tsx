@@ -125,9 +125,9 @@ export default function NodejsDeveloper() {
 
           <div className={styles.gridTwo}>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>Scalable API Endpoints</h3>
+              <h3 className={styles.cardTitle}>REST API &amp; Razorpay Payment Integration</h3>
               <p className={styles.cardDesc}>
-                Clean MVC / Layered architecture, request validation, middleware security headers, rate limiting, and automated error logging. Read our{" "}
+                Clean MVC / layered Node.js APIs, Razorpay &amp; Stripe payment gateway integrations, PostgreSQL optimization, rate limiting, and webhook verification. Read our{" "}
                 <Link href="/blogs/nodejs-microservices-architecture" style={{ color: "#a3e635", textDecoration: "underline" }}>Node.js microservices guide &rarr;</Link>
               </p>
             </div>

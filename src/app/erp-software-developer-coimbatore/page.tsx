@@ -267,9 +267,9 @@ export default function ErpSoftwareDeveloperCoimbatore() {
 
         {/* Custom ERP vs ERPNext / SaaS Comparison */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Custom Flutter + Node.js ERP vs ERPNext / SaaS</h2>
+          <h2 className={styles.sectionTitle}>ERP System Cost for Small Business vs Tally &amp; SaaS</h2>
           <p className={styles.subtitle} style={{ marginBottom: "1.25rem" }}>
-            Understand when a custom-built ERP beats recurring SaaS licenses or rigid open-source templates.
+            Looking for a custom Tally alternative or warehouse &amp; inventory management software in India? Compare transparent one-time custom ERP pricing against recurring SaaS licenses.
           </p>
           <div style={{ overflowX: "auto", marginBottom: "1rem" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.92rem", background: "rgba(255,255,255,0.02)" }}>

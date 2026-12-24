@@ -8,6 +8,7 @@ const footerNav = {
     { label: "Node.js & Microservices", href: "/nodejs-developer" },
     { label: "Full Stack Engineering", href: "/full-stack-developer" },
     { label: "AI Automation & Voice AI", href: "/services/ai-automation" },
+    { label: "Maintenance & Local SEO", href: "/services/maintenance-and-seo" },
     { label: "Custom ERP & Billing", href: "/erp-software-developer-coimbatore" },
     { label: "Grocery Billing Software", href: "/grocery-billing-software-india" },
     { label: "Textile ERP India", href: "/textile-erp-software-india" },

@@ -31,16 +31,20 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "How much does mobile app development cost in India?",
-    a: "A starter Flutter Android app or MVP typically costs ₹45,000–₹75,000 (3–4 weeks). A full production Android + iOS app with backend APIs, Razorpay/UPI checkout, and admin dashboard generally ranges from ₹90,000–₹1,75,000 (5–8 weeks). Complex multi-app platforms like delivery + rider + merchant apps start around ₹1,85,000+.",
+    q: "How much does mobile app development cost in India in rupees (Android & iOS)?",
+    a: "A starter Flutter Android app or MVP typically costs ₹45,000–₹75,000 (3–4 weeks). A full production Android + iOS mobile app with Node.js backend APIs, Razorpay/UPI checkout, and admin dashboard generally ranges from ₹90,000–₹1,75,000 (5–8 weeks). Complex booking, grocery delivery, or 3-app food delivery ecosystems range from ₹1,85,000–₹3,50,000.",
   },
   {
-    q: "What is the cost of a business website in India?",
-    a: "A high-speed, SEO-optimized Next.js business website starts at ₹20,000–₹35,000 and ships in around 2 weeks. Websites with custom CMS dashboards, lead portals, PostgreSQL databases, or payment gateways range between ₹45,000–₹85,000.",
+    q: "What is the static, dynamic & e-commerce website development cost in India (2026)?",
+    a: "A high-speed static or corporate Next.js business website starts at ₹20,000–₹35,000 (2 weeks). Dynamic websites with CMS dashboards, lead portals, and PostgreSQL databases cost ₹40,000–₹85,000, while custom e-commerce websites with Razorpay/UPI checkout and GST invoices start from ₹45,000–₹1,25,000.",
   },
   {
-    q: "Why choose custom billing or ERP software instead of monthly subscription software?",
-    a: "Off-the-shelf POS and ERP subscriptions charge recurring per-user, per-branch fees every year and force your staff to adapt to rigid workflows. Custom software starts from ₹25,000 for offline GST billing or ₹65,000+ for custom ERP with zero recurring license fees and 100% GitHub source code ownership.",
+    q: "What is MVP development cost and AI chatbot / Voice AI price in India?",
+    a: "Startup MVPs (web + backend or Flutter + API) start at ₹65,000–₹1,80,000 in 4–8 weeks. Custom RAG website chatbots or WhatsApp Business API workflows start at ₹35,000–₹65,000, and autonomous AI calling agents with an Indian phone number range from ₹80,000–₹2,50,000+ depending on call concurrency.",
+  },
+  {
+    q: "What is ERP system cost for a small business vs monthly SaaS or maintenance retainers?",
+    a: "Offline GST billing POS software starts from ₹25,000, and custom ERP software for small manufacturing or textile units starts at ₹65,000–₹2,80,000 one-time with zero monthly per-user seat fees and 100% source code ownership. Ongoing website maintenance, speed optimization, and SEO retainers are flexible monthly plans.",
   },
   {
     q: "How are payments structured for software projects?",
@@ -123,7 +127,11 @@ export default function PricingPage() {
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Standard Package &amp; Rate Comparison (India)</h2>
           <p style={{ color: "#a1a1aa", marginBottom: "1.25rem", lineHeight: 1.6 }}>
-            Below is a breakdown of typical project costs across websites, mobile apps, billing software, SaaS products, and AI agents. Need an exact quote tailored to your screens?{" "}
+            Below is a breakdown of typical project costs across websites (including{" "}
+            <Link href="/web-developer-karur" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              web designer in Karur
+            </Link>
+            ), mobile apps, billing software, SaaS products, and AI agents. Need an exact quote tailored to your screens?{" "}
             <Link href="/contact" style={{ color: "#a3e635", textDecoration: "underline" }}>
               Request a written scope breakdown
             </Link>
@@ -235,7 +243,11 @@ export default function PricingPage() {
             <div className={styles.card}>
               <h3 className={styles.cardTitle}>3. Direct Engineer vs. Agency Overhead</h3>
               <p className={styles.cardDesc}>
-                Working directly with a senior full-stack &amp; mobile developer eliminates 30–50% agency account-manager markup while keeping Git commits, AWS infrastructure, and code reviews transparent.
+                Working directly with a senior full-stack &amp; mobile developer eliminates 30–50% agency account-manager markup while keeping Git commits, AWS infrastructure, and code reviews transparent — plus optional{" "}
+                <Link href="/services/maintenance-and-seo" style={{ color: "#a3e635", textDecoration: "underline" }}>
+                  website maintenance &amp; SEO retainers
+                </Link>
+                .
               </p>
             </div>
           </div>

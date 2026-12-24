@@ -172,7 +172,7 @@ export default function FlutterAppDevelopmentCoimbatore() {
           </div>
           <div className={styles.trustItem}>
             <span className={styles.trustIcon}>📍</span>
-            <span><strong>Coimbatore On-Site Support:</strong> Direct face-to-face requirement discussions and milestone demos in Coimbatore, Tirupur, and Erode.</span>
+            <span><strong>Coimbatore, Erode, Tiruppur &amp; Tamil Nadu:</strong> Direct custom mobile app development with face-to-face discovery and milestone demos across Coimbatore, Erode, Tiruppur, Karur, and Tamil Nadu.</span>
           </div>
         </div>
 

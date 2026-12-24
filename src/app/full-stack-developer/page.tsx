@@ -84,11 +84,11 @@ export default function FullStackDeveloper() {
         <div className={styles.badge}>END-TO-END ENGINEERING</div>
 
         <AnimeReveal direction="fade" duration={800}>
-          <h1 className={styles.title}>FULL-STACK FLUTTER &amp; NEXT.JS ENGINEER (REMOTE)</h1>
+          <h1 className={styles.title}>FULL-STACK WEB &amp; MOBILE APP DEVELOPER IN INDIA</h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Engineering entire digital product ecosystems — bridging high-converting frontends (React / Next.js), cross-platform mobile apps (Flutter), robust backend APIs (Node.js / Express), and cloud servers (AWS / Docker).
+          Unified website and mobile app development services across India &amp; remote worldwide — bridging high-speed web portals &amp; Progressive Web Apps (React / Next.js), cross-platform mobile apps (Flutter Android &amp; iOS), custom CRM/LMS APIs (Node.js / PostgreSQL), and AWS Docker cloud infrastructure.
         </p>
 
         <div className={styles.ctaGrid}>

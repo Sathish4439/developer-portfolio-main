@@ -160,21 +160,24 @@ export default function GroceryBillingSoftwareIndiaPage() {
           <h2 className={styles.sectionTitle}>Built for High-Speed Indian Retail &amp; Kirana Checkout</h2>
           <div className={styles.grid}>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>Sub-Second Barcode &amp; Thermal Print</h3>
+              <h3 className={styles.cardTitle}>Sub-Second Barcode Scanner POS &amp; Thermal Print</h3>
               <p className={styles.cardDesc}>
-                Scan SKUs via USB/Bluetooth barcode gun or phone camera and print crisp 58mm/80mm ESC/POS thermal receipts instantaneously — even with 0% internet connectivity.
+                Designed for retail shops, supermarkets, wholesale counters, and small businesses in India. Scan SKUs via USB/Bluetooth barcode scanner or mobile camera and print crisp 58mm/80mm ESC/POS thermal receipts instantaneously — even during power cuts or 0% Wi-Fi.
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>GST Reports &amp; Inventory Control</h3>
+              <h3 className={styles.cardTitle}>GST Billing Software Price &amp; Stock Control</h3>
               <p className={styles.cardDesc}>
-                Track item-level CGST/SGST tax slabs, low-stock warnings, loose weight / unit conversions (kg, g, pcs, pack), supplier purchase bills, and daily profit summaries.
+                Track item-level CGST/SGST tax slabs, low-stock alerts, loose weight / unit conversions (kg, g, pcs, pack), supplier purchase bills, and daily profit summaries — transparent{" "}
+                <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>GST billing software pricing in India</Link>{" "}
+                without monthly seat fees.
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>1-Click WhatsApp Khata Statements</h3>
+              <h3 className={styles.cardTitle}>Billing Software with WhatsApp Integration</h3>
               <p className={styles.cardDesc}>
-                Manage credit (udhaar) balances cleanly and send itemized purchase history or payment reminders straight to customers on WhatsApp with one tap.
+                Manage credit (udhaar) balances cleanly and send itemized bills, purchase history, and payment reminders straight to customers on WhatsApp with one tap via our{" "}
+                <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>WhatsApp billing integration</Link>.
               </p>
             </div>
             <div className={styles.card}>

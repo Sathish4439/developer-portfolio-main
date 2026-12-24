@@ -186,7 +186,8 @@ export default function Home() {
               <p className={styles.introDesc}>
                 Nearly 3 years shipping 15+ live apps, e-commerce websites, and billing/ERP tools across India. Direct engineering from discovery to launch (websites from ₹20,000 in 2–3 weeks; MVPs in 4–8 weeks; sub-100ms APIs). Explore{" "}
                 <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance app development in India</Link>,{" "}
-                <Link href="/pricing" className={styles.inlineLink}>transparent project pricing</Link>, or custom software in{" "}
+                <Link href="/pricing" className={styles.inlineLink}>transparent project pricing</Link>,{" "}
+                <Link href="/web-developer-karur" className={styles.inlineLink}>web designer in Karur</Link>, or custom software in{" "}
                 <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and{" "}
                 <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>.
               </p>

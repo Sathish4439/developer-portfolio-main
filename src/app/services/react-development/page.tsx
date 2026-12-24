@@ -74,10 +74,11 @@ export default function ReactDevelopmentService() {
         </div>
 
         <section className={styles.hero}>
-          <span className={styles.badge}>REACT &amp; NEXT.JS SPECIALIST</span>
-          <h1 className={styles.title}>React &amp; Next.js Web Development Services in Coimbatore</h1>
+          <span className={styles.badge}>REACT, NEXT.JS &amp; E-COMMERCE SPECIALIST</span>
+          <h1 className={styles.title}>React, Next.js &amp; Custom E-Commerce Web Development in India</h1>
           <p className={styles.lead}>
-            Transform your vision into high-speed, SEO-optimized web applications. I craft modern web interfaces using Next.js App Router, React Server Components, TypeScript, and clean CSS Modules for maximum performance and lightning-fast user interactions.
+            Hire a freelance React &amp; Next.js web designer/developer for high-speed corporate websites, website redesigns, custom e-commerce stores, and Progressive Web Apps across Coimbatore, Karur, and all of India. See transparent{" "}
+            <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>website development costs in India</Link>.
           </p>
         </section>
 
@@ -128,9 +129,13 @@ export default function ReactDevelopmentService() {
         </section>
 
         <div className={styles.cta}>
-          <h2 className={styles.ctaTitle}>Ready to Build Your React Web Platform?</h2>
+          <h2 className={styles.ctaTitle}>Ready to Build or Redesign Your React Web Platform?</h2>
           <p style={{ color: "#a1a1aa", maxWidth: "600px", margin: "0 auto 1.5rem" }}>
-            Let&apos;s discuss your web application requirements and engineer a platform tailored for speed and growth.
+            Need ongoing speed optimization or monthly maintenance? Check{" "}
+            <Link href="/services/maintenance-and-seo" style={{ color: "#a3e635", textDecoration: "underline" }}>
+              website maintenance &amp; SEO services
+            </Link>{" "}
+            or discuss your new build directly.
           </p>
           <Link href="/contact" className={styles.ctaBtn}>
             Start Your Project &rarr;

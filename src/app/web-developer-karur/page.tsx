@@ -4,16 +4,16 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Website Design & Web Dev Karur | From ₹20,000 — Sathish G",
+  title: "Web Designer in Karur | Business Websites From ₹20,000",
   description:
-    "Website design, Next.js business websites from ₹20,000, export buyer portals & billing software in Karur. Work directly with Sathish G.",
+    "Freelance web designer in Karur for mobile-first business websites, e-commerce stores & textile portals from ₹20,000. On-site visits, 2–3 wk delivery.",
   alternates: {
     canonical: "https://www.sathishdev.in/web-developer-karur",
   },
   openGraph: {
-    title: "Website Design & Web Dev Karur | From ₹20,000 — Sathish G",
+    title: "Web Designer in Karur | Business Websites From ₹20,000",
     description:
-      "Next.js business websites, buyer portals, and billing dashboards for Karur manufacturers and exporters. Work directly with the developer.",
+      "Freelance web designer & developer in Karur building Next.js business websites, e-commerce stores, and textile export portals from ₹20,000.",
     url: "https://www.sathishdev.in/web-developer-karur",
     type: "website",
     images: [
@@ -48,6 +48,10 @@ const faqs = [
     a: "Yes. I integrate direct WhatsApp click-to-chat, WhatsApp Business automated lead notifications, Razorpay/UPI payment collection, and instant PDF quotation generation.",
   },
   {
+    q: "Why hire a freelance web designer in Karur instead of a web design company?",
+    a: "Working directly with a senior freelance web designer and developer in Karur eliminates agency middlemen, cuts project cost by 40–50%, gives you direct Tamil/English communication, and ensures faster delivery using clean React/Next.js instead of bloated WordPress templates.",
+  },
+  {
     q: "Can we meet in person in Karur to plan the website?",
     a: "Yes. Being based in Western Tamil Nadu, I frequently visit Karur to meet business owners and factory managers for in-person requirements discovery, live demonstrations, and project milestones.",
   },
@@ -63,13 +67,13 @@ export default function WebDeveloperKarur() {
             {
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              "name": "Sathish G — Web Developer Karur",
-              "image": "https://www.sathishdev.in/sathish.png",
+              "name": "Sathish G — Web Designer & Developer Karur",
+              "image": "https://www.sathishdev.in/og-banner.jpg",
               "url": "https://www.sathishdev.in/web-developer-karur",
               "telephone": "+91-7868031207",
-              "priceRange": "$$",
+              "priceRange": "₹20,000 - ₹90,000",
               "description":
-                "Professional web developer serving Karur, Tamil Nadu. Engineering fast business websites, textile export portals, and custom cloud software.",
+                "Freelance web designer and Next.js developer serving Karur, Tamil Nadu. Custom web design, business websites, e-commerce stores, and textile export portals.",
               "areaServed": [
                 {
                   "@type": "City",
@@ -83,13 +87,14 @@ export default function WebDeveloperKarur() {
                 },
               ],
               "knowsAbout": [
-                "Web Development in Karur",
+                "Web Designer in Karur",
+                "Web Design in Karur",
+                "Web Design Company Karur",
                 "Website Design Karur",
+                "E-Commerce Website Design Karur",
                 "Textile Export Portals",
                 "Next.js Web Applications",
-                "Factory Order Tracking Systems",
-                "Retail Billing Dashboards",
-                "Node.js Backend & Cloud Hosting",
+                "Retail Billing Dashboards"
               ],
               "address": {
                 "@type": "PostalAddress",
@@ -119,7 +124,7 @@ export default function WebDeveloperKarur() {
               "@type": "WebPage",
               "@id": "https://www.sathishdev.in/web-developer-karur#webpage",
               "url": "https://www.sathishdev.in/web-developer-karur",
-              "name": "Software & Web Developer in Karur | Next.js — Sathish G",
+              "name": "Web Designer in Karur | Business Websites From ₹20,000",
               "inLanguage": "en-IN"
             },
             {
@@ -156,19 +161,19 @@ export default function WebDeveloperKarur() {
 
         <AnimeReveal direction="fade" duration={800}>
           <h1 className={styles.title}>
-            WEB DEVELOPER IN KARUR — MODERN WEBSITES, WEB PORTALS &amp; E-COMMERCE
+            WEB DESIGNER &amp; DEVELOPER IN KARUR — WEBSITES, E-COMMERCE &amp; PORTALS
           </h1>
         </AnimeReveal>
 
         <p className={styles.subtitle}>
-          Building modern, high-speed corporate websites, online export catalogs, and custom factory portals for Karur home textile manufacturers, bus body fabricators, and retailers. Direct engineering partnership with on-site availability.
+          Looking for an experienced web designer in Karur? I design and build modern, fast-loading corporate websites, e-commerce online stores, and custom factory portals for Karur home textile exporters, bus body builders, and retail showrooms — with direct on-site meetings.
         </p>
 
         {/* Quick Answer Overview */}
         <div style={{ background: "rgba(163, 230, 53, 0.05)", border: "1px solid rgba(163, 230, 53, 0.25)", borderRadius: "8px", padding: "1rem 1.25rem", marginBottom: "1.5rem", color: "#e4e4e7", lineHeight: "1.6", fontSize: "0.95rem" }}>
           <strong style={{ color: "#a3e635" }}>Overview: </strong>
-          Sathish G builds custom Next.js websites, textile export catalogs, and factory order portals in Karur starting from ₹20,000, with 2–5 week delivery, WhatsApp lead alerts, and full source-code ownership. Explore{" "}
-          <Link href="/services/react-development" style={{ color: "#a3e635", textDecoration: "underline" }}>React &amp; Next.js web engineering</Link>{" "}
+          Sathish G provides custom <strong>web design and development in Karur</strong> — shipping mobile-responsive Next.js websites, e-commerce stores, and textile buyer portals starting from ₹20,000 in 2–5 weeks with SEO setup and WhatsApp lead alerts. Check{" "}
+          <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>website design pricing</Link>{" "}
           or{" "}
           <Link href="/garment-erp-software-tirupur" style={{ color: "#a3e635", textDecoration: "underline" }}>textile &amp; garment ERP systems</Link>.
         </div>

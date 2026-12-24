@@ -30,20 +30,20 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "What AI automation systems can you build for my business?",
-    a: "I build practical, revenue-focused AI systems: autonomous Voice AI calling & lead qualification agents (supporting Tamil, Tanglish, Hindi, and English), private RAG chatbots trained on your PDFs/catalogs/SOPs with source citations, and WhatsApp Business API workflows connected directly to your CRM or billing ERP.",
+    q: "Can you build an AI calling agent with an Indian phone number (+91)?",
+    a: "Yes. Proven in VoiceVertick AI, I connect Node.js WebSockets and Twilio / Indian telephony trunks to low-latency Indic STT (Tamil, Tanglish, Hindi, English) and Cartesia TTS so your AI calling agent handles inbound support or outbound real estate, sales, and service calls naturally in under 800ms.",
   },
   {
-    q: "How fast is the Voice AI response time on phone calls?",
-    a: "Using bidirectional Twilio Media Streams WebSockets, Sarvam AI / Deepgram streaming STT, and Cartesia Sonic TTS — proven in VoiceVertick AI — turnaround latency stays under 800ms so callers have a natural conversation without awkward pauses.",
+    q: "What is the AI calling agent & WhatsApp chatbot cost in India?",
+    a: "A custom RAG website chatbot or WhatsApp Business API chatbot with lead capture starts around ₹35,000–₹65,000 (2–3 weeks). Multi-channel AI voicebots or real estate AI calling agent platforms with CRM qualification and usage billing range from ₹80,000–₹2,50,000+. You own the codebase and pay API providers directly.",
   },
   {
-    q: "How much does an AI chatbot or automation workflow cost in India?",
-    a: "A focused RAG website chatbot or WhatsApp automation flow typically starts around ₹35,000–₹65,000 (2–3 weeks). Multi-channel Voice AI + CRM qualification platforms range from ₹80,000–₹3,20,000+ depending on telephony volume and integrations. You own the codebase and pay API providers directly with zero markup.",
+    q: "Can you integrate WhatsApp billing software & payment reminders?",
+    a: "Yes. Using Meta WhatsApp Business Cloud API + Razorpay/UPI webhooks (as shipped in MyShop POS & WhatsApp automation), your billing software automatically sends GST invoice PDFs, customer Khata ledger reminders, order alerts, and payment links right inside WhatsApp.",
   },
   {
-    q: "Is business data safe with custom AI chatbots?",
-    a: "Yes. Instead of dumping company records into public chat interfaces, your documents are indexed into dedicated vector storage (Qdrant or pgvector) behind role-based auth with strict retrieval prompts and human-handoff guardrails.",
+    q: "Is business data safe with custom AI customer support bots?",
+    a: "Yes. Instead of dumping company records into public chat interfaces, your catalogs and SOP PDFs are indexed into dedicated vector storage (Qdrant or pgvector) behind role-based auth with strict retrieval prompts and human-handoff guardrails.",
   },
 ];
 
@@ -142,21 +142,21 @@ export default function AiAutomationServicePage() {
           <h2 className={styles.sectionTitle}>AI Systems Built for Real Business Workflows</h2>
           <div className={styles.grid}>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>Voice AI Calling &amp; Qualification</h3>
+              <h3 className={styles.cardTitle}>AI Calling Agent (Indian Number + Multilingual)</h3>
               <p className={styles.cardDesc}>
-                Inbound and outbound AI phone agents powered by Node.js WebSockets, Twilio Media Streams, Sarvam AI Indic speech models (Tamil, Tanglish, Hindi, English), and Cartesia TTS — delivering sub-800ms response speed and automated lead scorecards.
+                Inbound &amp; outbound AI voicebots for real estate follow-ups, booking confirmation, and customer support in Tamil, Tanglish, Hindi &amp; English — sub-800ms latency via Twilio Media Streams, Sarvam AI, and Cartesia TTS.
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>Private RAG Document Chatbots</h3>
+              <h3 className={styles.cardTitle}>Private RAG Chatbot for Website &amp; Support</h3>
               <p className={styles.cardDesc}>
-                Answer customer or team questions accurately from product catalogs, invoices, or policy PDFs using Qdrant vector search, streaming SSE responses, and direct source citations that eliminate hallucinations.
+                Custom AI customer support chatbot trained on your product catalogs, pricing, and policy PDFs using Qdrant vector search, SSE streaming, and verifiable source citations.
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>WhatsApp Business API Automation</h3>
+              <h3 className={styles.cardTitle}>WhatsApp Chatbot, Billing &amp; Payment API</h3>
               <p className={styles.cardDesc}>
-                Automated order confirmations, payment reminders, invoice PDF dispatch, and smart lead triage built over Meta Business Cloud APIs — connected straight to your Node.js backend, Flutter app, or billing ERP.
+                Automated order confirmations, UPI/Razorpay payment links, GST invoice PDF dispatch, and billing software WhatsApp integration built over Meta Business Cloud APIs.
               </p>
             </div>
             <div className={styles.card}>

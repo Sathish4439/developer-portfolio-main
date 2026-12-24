@@ -74,10 +74,11 @@ export default function SaaSDevelopmentService() {
         </div>
 
         <section className={styles.hero}>
-          <span className={styles.badge}>SAAS ARCHITECTURE SPECIALIST</span>
-          <h1 className={styles.title}>SaaS Platform Development Services in Coimbatore</h1>
+          <span className={styles.badge}>B2B &amp; AI SAAS ARCHITECTURE SPECIALIST</span>
+          <h1 className={styles.title}>B2B &amp; AI SaaS Platform Development in India</h1>
           <p className={styles.lead}>
-            Launch and scale your Software-as-a-Service product with a battle-tested architecture. I build multi-tenant SaaS platforms featuring automated subscription billing (Stripe/Razorpay), secure JWT/OAuth authentication, tenant isolation, and modular Node.js/PostgreSQL backends.
+            Launch and scale your SaaS MVP, custom CRM, or LMS product with a battle-tested architecture. I build multi-tenant SaaS platforms featuring Razorpay &amp; Stripe subscription billing, JWT/OAuth RBAC auth, AI workflow pipelines, and modular Node.js/PostgreSQL backends — check{" "}
+            <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>MVP &amp; SaaS development costs in India</Link>.
           </p>
         </section>
 
@@ -97,9 +98,9 @@ export default function SaaSDevelopmentService() {
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>Role-Based Access Control (RBAC)</h3>
+              <h3 className={styles.cardTitle}>Custom CRM, LMS &amp; MVP Launch (4–8 Weeks)</h3>
               <p className={styles.cardDesc}>
-                Fine-grained team permissions allowing admins, managers, and standard users to operate securely with customized dashboard views.
+                Ship focused B2B SaaS MVPs, learning management systems (proven at 1,000+ users), or custom CRM portals without bloated agency retainers, with 100% GitHub IP ownership.
               </p>
             </div>
           </div>

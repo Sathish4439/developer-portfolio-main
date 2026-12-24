@@ -198,6 +198,16 @@ module.exports = {
         destination: '/erp-software-developer-coimbatore',
         permanent: true,
       },
+      {
+        source: '/web-designer-karur',
+        destination: '/web-developer-karur',
+        permanent: true,
+      },
+      {
+        source: '/web-design-karur',
+        destination: '/web-developer-karur',
+        permanent: true,
+      },
     ];
   },
   async headers() {

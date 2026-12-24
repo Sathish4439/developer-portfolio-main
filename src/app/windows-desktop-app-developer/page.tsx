@@ -4,33 +4,33 @@ import styles from "../app-developer-karur/page.module.css";
 import AnimeReveal from "../../components/AnimeReveal";
 
 export const metadata: Metadata = {
-  title: "Windows Desktop App Developer — POS & ERP | Sathish G",
+  title: "Windows Desktop App & Offline PC Billing Developer | Sathish G",
   description:
-    "Custom Windows desktop software: offline-first POS billing, manufacturing ERPs, thermal barcode printing, and SQLite sync. Direct developer.",
+    "Custom Windows desktop application development & offline billing software for PC in India: SQLite retail POS, ERP & ESC/POS thermal print from ₹35,000.",
   alternates: {
     canonical: "https://www.sathishdev.in/windows-desktop-app-developer",
   },
   openGraph: {
-    title: "Windows & Desktop App Developer | Sathish G — Offline & ERP Software",
+    title: "Windows Desktop App & Offline PC Billing Developer | Sathish G",
     description:
-      "High-performance Windows and desktop applications: offline-first POS systems, ERP software, and hardware integrations for businesses.",
+      "High-performance Windows desktop applications & offline billing software for PC in India: retail POS systems, ERP software, and barcode/thermal integrations.",
     url: "https://www.sathishdev.in/windows-desktop-app-developer",
     type: "website",
     images: [
       {
-        url: "https://www.sathishdev.in/sathish.png",
-        width: 800,
-        height: 800,
+        url: "https://www.sathishdev.in/og-banner.jpg",
+        width: 1200,
+        height: 630,
         alt: "Sathish G — Windows Desktop Application Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Windows & Desktop App Developer | Sathish G",
+    title: "Windows Desktop App & Offline PC Billing Developer | Sathish G",
     description:
-      "Custom Windows desktop applications, offline-first POS systems, and enterprise software.",
-    images: ["https://www.sathishdev.in/sathish.png"],
+      "Custom Windows desktop applications, offline billing software for PC, and ERP software.",
+    images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
 };
 
@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "How much does custom Windows desktop software development cost?",
-    a: "A focused standalone desktop utility or single-store billing POS generally ranges from ₹35,000 to ₹65,000. Multi-counter manufacturing ERPs or multi-branch retail desktop systems with cloud sync typically range from ₹70,000 to ₹1,50,000. Delivered with clean architecture and lifetime source code ownership.",
+    a: "A focused standalone desktop utility or offline billing software for PC generally ranges from ₹35,000 to ₹65,000. Multi-counter manufacturing ERPs or multi-branch retail desktop systems with cloud sync typically range from ₹70,000 to ₹1,50,000 with 100% source code ownership (see sathishdev.in/pricing and sathishdev.in/grocery-billing-software-india).",
   },
 ];
 

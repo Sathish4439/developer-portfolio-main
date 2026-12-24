@@ -47,8 +47,8 @@ const services = [
   { title: "SaaS Platforms", slug: "/services/saas-development", desc: "Multi-tenant platforms with user management, subscription billing (Stripe/Razorpay), and complex admin workspaces." },
   { title: "AWS & DevOps", slug: "/nodejs-developer", desc: "Configuring containerized setups with Docker, Nginx reverse proxy, EC2 scaling, SSL setup, and CI/CD pipelines." },
   { title: "API Integration", slug: "/nodejs-developer", desc: "Connecting WhatsApp Cloud API, payment processors, maps tracking systems, mail gateways, and automated webhook flow." },
-  { title: "AI Automation & Voice AI", slug: "/work/voice-vertick", desc: "Autonomous Voice AI telephony, RAG knowledge bots, and custom AI workflow automation built on Node.js & WebSockets." },
-  { title: "Maintenance & Security", slug: "/nodejs-developer", desc: "Ongoing technical support, Node.js/Next.js security hardening, bug fixes, and database query optimization." },
+  { title: "AI Automation & Voice AI", slug: "/services/ai-automation", desc: "Autonomous Voice AI calling agents (Indian numbers), RAG knowledge bots, and WhatsApp billing/API automation." },
+  { title: "Maintenance, Speed & SEO", slug: "/services/maintenance-and-seo", desc: "Monthly website maintenance, Next.js redesign & speed optimization, Flutter app updates, and Karur/Coimbatore local SEO." },
 ];
 
 export default function Services() {
@@ -118,6 +118,9 @@ export default function Services() {
           </Link>
           <Link href="/textile-erp-software-india" className={styles.returnBtn}>
             Textile ERP Software India &rarr;
+          </Link>
+          <Link href="/services/maintenance-and-seo" className={styles.returnBtn}>
+            Website Maintenance &amp; Local SEO &rarr;
           </Link>
           <Link href="/blogs/flutter-state-management-bloc-provider" className={styles.returnBtn}>
             BLoC vs Provider Guide &rarr;

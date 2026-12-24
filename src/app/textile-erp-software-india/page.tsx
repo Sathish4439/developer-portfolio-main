@@ -106,10 +106,12 @@ export default function TextileErpSoftwareIndiaPage() {
         </div>
 
         <section className={styles.hero}>
-          <span className={styles.badge}>TEXTILE MANUFACTURING &bull; DYEING &bull; EXPORT ERP INDIA</span>
-          <h1 className={styles.title}>Custom Textile ERP &amp; Accounting Software in India</h1>
+          <span className={styles.badge}>TEXTILE &amp; GARMENT MANUFACTURING ERP INDIA</span>
+          <h1 className={styles.title}>Custom Textile &amp; Garment ERP Software in India</h1>
           <p className={styles.lead}>
-            Built around how Indian textile hubs actually operate — from Karur home-textile exporters and Tiruppur knitwear units to Erode looms and Surat processing mills. Track yarn, dyeing job-cards, meter shrinkage, carton packing, and GST/Tally accounting without per-user license fees.
+            Purpose-built ERP software for the textile industry and garment manufacturing companies in India — from Karur home-textile exporters and Tiruppur knitwear units to Erode looms and Surat mills. Manage warehouse &amp; inventory stock, dyeing job-cards, meter shrinkage, carton packing, and Tally-ready GST billing with transparent{" "}
+            <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>custom ERP development cost in India</Link>{" "}
+            and zero monthly seat fees.
           </p>
         </section>
 

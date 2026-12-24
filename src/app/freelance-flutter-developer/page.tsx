@@ -271,15 +271,16 @@ export default function FreelanceFlutterDeveloper() {
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>Full Source Code Ownership</h3>
+              <h3 className={styles.cardTitle}>Booking, Food Delivery &amp; Grocery Apps</h3>
               <p className={styles.cardDesc}>
-                100% IP rights and source code ownership. Clean, documented Dart code pushed to your private GitHub or GitLab repository.
+                Proven production architectures for multi-app food delivery, grocery delivery, e-commerce catalogs, LMS academies, and real-time booking apps — with{" "}
+                <Link href="/pricing" style={{ color: "#a3e635", textDecoration: "underline" }}>transparent app development costs in India</Link>.
               </p>
             </div>
             <div className={styles.card}>
               <h3 className={styles.cardTitle}>Zero Agency Overhead</h3>
               <p className={styles.cardDesc}>
-                Pay strictly for engineering hours and project outcomes — not office rent, project managers, or bloated agency margins.
+                Hire a dedicated Flutter mobile app developer directly — pay strictly for engineering sprints and launched Android/iOS builds, not account managers or agency markups.
               </p>
             </div>
           </div>

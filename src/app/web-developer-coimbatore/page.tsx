@@ -229,9 +229,10 @@ export default function WebDeveloperCoimbatore() {
               </p>
             </div>
             <div className={styles.card}>
-              <h3 className={styles.cardTitle}>SEO &amp; Conversion First</h3>
+              <h3 className={styles.cardTitle}>SEO, E-Commerce &amp; Local Visibility</h3>
               <p className={styles.cardDesc}>
-                Built-in technical SEO, JSON-LD structured data, responsive mobile layouts, and high-converting CTAs that convert organic Google searchers into inbound leads.
+                Freelance web design &amp; e-commerce development in Coimbatore with built-in technical SEO, local &amp; AI SEO readiness, JSON-LD schema, and optional{" "}
+                <Link href="/services/maintenance-and-seo" style={{ color: "#a3e635", textDecoration: "underline" }}>monthly website maintenance &amp; SEO retainers</Link>.
               </p>
             </div>
             <div className={styles.card}>
@@ -404,10 +405,11 @@ export default function WebDeveloperCoimbatore() {
           </div>
           <div className={styles.gridTwo} style={{ marginTop: "1.5rem" }}>
             <div className={styles.card} style={{ borderTop: "3px solid #a3e635" }}>
-              <div style={{ color: "#a3e635", fontSize: "0.85rem", fontWeight: "700", textTransform: "uppercase", letterSpacing: "0.05em" }}>High-Speed Business Website</div>
-              <h3 className={styles.cardTitle} style={{ marginTop: "0.4rem" }}>₹25,000 – ₹45,000</h3>
+              <div style={{ color: "#a3e635", fontSize: "0.85rem", fontWeight: "700", textTransform: "uppercase", letterSpacing: "0.05em" }}>Monthly Care &amp; Local SEO</div>
+              <h3 className={styles.cardTitle} style={{ marginTop: "0.4rem" }}>₹8,000 – ₹35,000 / mo</h3>
               <p className={styles.cardDesc} style={{ marginTop: "0.5rem" }}>
-                Custom Next.js corporate website with up to 6 pages, dynamic lead capture forms, WhatsApp integration, full SEO setup, and SSL hosting. Shipped in 2 to 3 weeks.
+                Website maintenance, Core Web Vitals tuning, SSL backups, and Coimbatore local SEO sprints — see{" "}
+                <Link href="/services/maintenance-and-seo" style={{ color: "#a3e635", textDecoration: "underline" }}>maintenance &amp; SEO plans</Link>.
               </p>
             </div>
             <div className={styles.card} style={{ borderTop: "3px solid #a3e635" }}>

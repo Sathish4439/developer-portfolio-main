@@ -16,9 +16,9 @@ const anton = Anton({ subsets: ["latin"], weight: ["400"], variable: "--font-ant
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sathishdev.in"),
-  title: "Sathish G — App, Web & Software Developer India",
+  title: "Sathish G — Mobile App, Web & ERP Developer in India",
   description:
-    "Hire Sathish G for mobile apps, business websites, custom ERP/POS billing software & Node.js backends across India & remote. Direct engineer, 100% code ownership.",
+    "Hire Sathish G for Android & iOS apps, Next.js websites, and offline ERP billing software in India. Direct senior engineer with 100% code ownership.",
   robots: {
     index: true,
     follow: true,
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
     canonical: "https://www.sathishdev.in/",
   },
   openGraph: {
-    title: "Sathish G — App, Web & Software Developer India",
+    title: "Sathish G — Mobile App, Web & ERP Developer in India",
     description:
-      "Hire Sathish G for mobile apps, business websites, custom ERP/POS billing software & Node.js backends across India & remote. Direct engineer, 100% code ownership.",
+      "Hire Sathish G for Android & iOS apps, Next.js websites, and offline ERP billing software in India. Direct senior engineer with 100% code ownership.",
     url: "https://www.sathishdev.in",
     siteName: "Sathish G",
     type: "website",
@@ -52,9 +52,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sathish G — App, Web & Software Developer India",
+    title: "Sathish G — Mobile App, Web & ERP Developer in India",
     description:
-      "Mobile apps, business websites, custom ERP/POS billing software & Node.js APIs across India & remote.",
+      "Android & iOS mobile apps, Next.js websites, custom ERP/POS billing software & Node.js APIs across India.",
     images: ["https://www.sathishdev.in/og-banner.jpg"],
   },
   icons: {
@@ -103,6 +103,15 @@ export default async function RootLayout({
                   },
                   "query-input": "required name=search_term_string"
                 }
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "WebPage",
+                "@id": "https://www.sathishdev.in/#webpage",
+                "url": "https://www.sathishdev.in/",
+                "name": "Sathish G — Mobile App, Web & ERP Developer in India",
+                "inLanguage": "en-IN",
+                "isPartOf": { "@id": "https://www.sathishdev.in/#website" }
               },
               {
                 "@context": "https://schema.org",

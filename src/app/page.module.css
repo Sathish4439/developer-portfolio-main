@@ -1385,3 +1385,141 @@
   font-size: 0.94rem;
   line-height: 1.6;
 }
+
+/* ─────────── LIVE APP & SYSTEM SCREENS SHOWCASE ─────────── */
+.screensWrap {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.screensGroup {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 22px;
+  padding: 1.5rem;
+}
+
+.screensHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.screensSubTitle {
+  color: #a3e635;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.screensMeta {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.screensGridWide {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.screensGridTall {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .screensGridWide,
+  .screensGridTall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .screensGroup {
+    padding: 1rem;
+  }
+  .screensGridWide {
+    grid-template-columns: 1fr;
+  }
+  .screensGridTall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+}
+
+.screenCard {
+  margin: 0;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.screenCard:hover {
+  border-color: rgba(163, 230, 53, 0.42);
+  background: rgba(163, 230, 53, 0.03);
+  transform: translateY(-2px);
+}
+
+.screenFrameWide {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #09090b;
+}
+
+.screenFrameTall {
+  width: 100%;
+  max-width: 185px;
+  aspect-ratio: 9 / 16;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #09090b;
+}
+
+.screenImgWide {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.screenImgTall {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.screenCaption {
+  color: #e4e4e7;
+  font-size: 0.82rem;
+  font-weight: 500;
+  margin-top: 0.6rem;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.screenTag {
+  color: #a1a1aa;
+  font-size: 0.72rem;
+  margin-top: 0.15rem;
+}

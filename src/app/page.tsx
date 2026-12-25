@@ -119,15 +119,15 @@ const featuredProjects = [
   },
 ];
 
-const screenGallery = [
+const wideScreens = [
   {
     src: "/projects/home/voicevertick-studio.webp",
     sm: "/projects/home/voicevertick-studio-sm.webp",
     w: 400,
     h: 225,
     alt: "VoiceVertick AI voice bot prompt studio UI.",
-    caption: "Voice AI Studio",
-    type: "wide",
+    caption: "Voice AI Prompt Studio",
+    app: "VoiceVertick AI",
   },
   {
     src: "/projects/home/voicevertick-crm.webp",
@@ -136,7 +136,7 @@ const screenGallery = [
     h: 225,
     alt: "AI sales call CRM log and booking leads table.",
     caption: "Lead Booking CRM",
-    type: "wide",
+    app: "VoiceVertick AI",
   },
   {
     src: "/projects/home/voicevertick-analytics.webp",
@@ -144,98 +144,8 @@ const screenGallery = [
     w: 400,
     h: 225,
     alt: "Live call volume and client usage charts page.",
-    caption: "Call Analytics",
-    type: "wide",
-  },
-  {
-    src: "/projects/home/flatsms-pairing.webp",
-    sm: "/projects/home/flatsms-pairing-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "Android phone QR pairing for SMS alerts API.",
-    caption: "Phone API Pairing",
-    type: "wide",
-  },
-  {
-    src: "/projects/home/flatsms-webhooks.webp",
-    sm: "/projects/home/flatsms-webhooks-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "Webhook delivery report for real-time SMS logs.",
-    caption: "SMS Webhook Logs",
-    type: "wide",
-  },
-  {
-    src: "/projects/home/myshop-mobile-sales.webp",
-    sm: "/projects/home/myshop-mobile-sales-sm.webp",
-    w: 239,
-    h: 428,
-    alt: "MyShop mobile daily store profit and sales app.",
-    caption: "Daily Sales App",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/myshop-mobile-pos.webp",
-    sm: "/projects/home/myshop-mobile-pos-sm.webp",
-    w: 239,
-    h: 428,
-    alt: "Offline barcode billing screen for retail shops.",
-    caption: "Barcode POS Billing",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/myshop-mobile-receipt.webp",
-    sm: "/projects/home/myshop-mobile-receipt-sm.webp",
-    w: 239,
-    h: 428,
-    alt: "Bluetooth thermal GST bill print test screen.",
-    caption: "Thermal Bill Print",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/myshop-inventory.webp",
-    sm: "/projects/home/myshop-inventory-sm.webp",
-    w: 239,
-    h: 428,
-    alt: "Real-time wholesale stock tracker in Flutter.",
-    caption: "Stock & Inventory",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/myshop-khata.webp",
-    sm: "/projects/home/myshop-khata-sm.webp",
-    w: 239,
-    h: 428,
-    alt: "WhatsApp customer Khata credit balance tool.",
-    caption: "WhatsApp Khata",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/myshop-profit.webp",
-    sm: "/projects/home/myshop-profit-sm.webp",
-    w: 239,
-    h: 428,
-    alt: "Store expense and margin profit report screen.",
-    caption: "Profit Reports",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/mayiliragu-home.webp",
-    sm: "/projects/home/mayiliragu-home-sm.webp",
-    w: 193,
-    h: 428,
-    alt: "Mayiliragu exam prep home screen in Flutter.",
-    caption: "Exam Prep App",
-    type: "tall",
-  },
-  {
-    src: "/projects/home/mayiliragu-exam.webp",
-    sm: "/projects/home/mayiliragu-exam-sm.webp",
-    w: 193,
-    h: 428,
-    alt: "Timed online mock test screen in Flutter LMS.",
-    caption: "Live Mock Test UI",
-    type: "tall",
+    caption: "Live Call Analytics",
+    app: "VoiceVertick AI",
   },
   {
     src: "/projects/home/voicevertick-voices.webp",
@@ -243,8 +153,35 @@ const screenGallery = [
     w: 400,
     h: 225,
     alt: "VoiceVertick multilingual Indian voice bank UI.",
-    caption: "Voice AI Library",
-    type: "wide",
+    caption: "Multilingual Voice Bank",
+    app: "VoiceVertick AI",
+  },
+  {
+    src: "/projects/home/flatsms-pairing.webp",
+    sm: "/projects/home/flatsms-pairing-sm.webp",
+    w: 400,
+    h: 225,
+    alt: "Android phone QR pairing for SMS alerts API.",
+    caption: "Android SIM QR Pairing",
+    app: "FlatSMS Gateway",
+  },
+  {
+    src: "/projects/home/flatsms-messages.webp",
+    sm: "/projects/home/flatsms-messages-sm.webp",
+    w: 400,
+    h: 225,
+    alt: "Live OTP and transactional SMS queue logs.",
+    caption: "OTP & SMS Queue Log",
+    app: "FlatSMS Gateway",
+  },
+  {
+    src: "/projects/home/flatsms-webhooks.webp",
+    sm: "/projects/home/flatsms-webhooks-sm.webp",
+    w: 400,
+    h: 225,
+    alt: "Webhook delivery report for real-time SMS logs.",
+    caption: "Real-Time Webhooks",
+    app: "FlatSMS Gateway",
   },
   {
     src: "/projects/home/flatsms-docs.webp",
@@ -252,8 +189,91 @@ const screenGallery = [
     w: 400,
     h: 225,
     alt: "FlatSMS REST API docs in web browser console.",
-    caption: "SMS REST API Docs",
-    type: "wide",
+    caption: "REST API Documentation",
+    app: "FlatSMS Gateway",
+  },
+];
+
+const mobileScreens = [
+  {
+    src: "/projects/home/myshop-mobile-sales.webp",
+    sm: "/projects/home/myshop-mobile-sales-sm.webp",
+    w: 239,
+    h: 428,
+    smW: 159,
+    alt: "MyShop mobile daily store profit and sales app.",
+    caption: "Daily Sales Dashboard",
+    app: "MyShop POS",
+  },
+  {
+    src: "/projects/home/myshop-mobile-pos.webp",
+    sm: "/projects/home/myshop-mobile-pos-sm.webp",
+    w: 239,
+    h: 428,
+    smW: 159,
+    alt: "Offline barcode billing screen for retail shops.",
+    caption: "Offline Barcode Billing",
+    app: "MyShop POS",
+  },
+  {
+    src: "/projects/home/myshop-mobile-receipt.webp",
+    sm: "/projects/home/myshop-mobile-receipt-sm.webp",
+    w: 239,
+    h: 428,
+    smW: 159,
+    alt: "Bluetooth thermal GST bill print test screen.",
+    caption: "Thermal GST Receipt",
+    app: "MyShop POS",
+  },
+  {
+    src: "/projects/home/myshop-inventory.webp",
+    sm: "/projects/home/myshop-inventory-sm.webp",
+    w: 239,
+    h: 428,
+    smW: 159,
+    alt: "Real-time wholesale stock tracker in Flutter.",
+    caption: "Wholesale Stock Sync",
+    app: "MyShop POS",
+  },
+  {
+    src: "/projects/home/myshop-khata.webp",
+    sm: "/projects/home/myshop-khata-sm.webp",
+    w: 239,
+    h: 428,
+    smW: 159,
+    alt: "WhatsApp customer Khata credit balance tool.",
+    caption: "WhatsApp Khata Dues",
+    app: "MyShop POS",
+  },
+  {
+    src: "/projects/home/myshop-profit.webp",
+    sm: "/projects/home/myshop-profit-sm.webp",
+    w: 239,
+    h: 428,
+    smW: 159,
+    alt: "Store expense and margin profit report screen.",
+    caption: "Store Profit & Margin",
+    app: "MyShop POS",
+  },
+  {
+    src: "/projects/home/mayiliragu-home.webp",
+    sm: "/projects/home/mayiliragu-home-sm.webp",
+    w: 193,
+    h: 428,
+    smW: 128,
+    alt: "Mayiliragu exam prep home screen in Flutter.",
+    caption: "Student Study Home",
+    app: "Mayiliragu LMS",
+  },
+  {
+    src: "/projects/home/mayiliragu-exam.webp",
+    sm: "/projects/home/mayiliragu-exam-sm.webp",
+    w: 193,
+    h: 428,
+    smW: 128,
+    alt: "Timed online mock test screen in Flutter LMS.",
+    caption: "Timed Online Mock Test",
+    app: "Mayiliragu LMS",
   },
 ];
 
@@ -522,35 +542,65 @@ export default function Home() {
           </div>
         </AnimeReveal>
 
-        <div style={{ marginTop: "2rem" }}>
-          <h3 style={{ color: "#a3e635", fontSize: "1.05rem", marginBottom: "0.75rem" }}>Live App &amp; System Screens</h3>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "0.9rem" }}>
-            {screenGallery.map((shot) => (
-              <figure
-                key={shot.src}
-                style={{
-                  margin: 0,
-                  background: "rgba(255,255,255,0.03)",
-                  border: "1px solid rgba(255,255,255,0.09)",
-                  borderRadius: "14px",
-                  padding: "0.65rem",
-                  textAlign: "center",
-                }}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={shot.src}
-                  srcSet={`${shot.sm} ${shot.type === "wide" ? 280 : shot.w === 193 ? 128 : 159}w, ${shot.src} ${shot.w}w`}
-                  sizes={shot.type === "wide" ? "(max-width: 768px) 90vw, 400px" : `(max-width: 768px) 45vw, ${shot.w}px`}
-                  alt={shot.alt}
-                  width={shot.w}
-                  height={shot.h}
-                  loading="lazy"
-                  style={{ width: "100%", height: "auto", borderRadius: "8px" }}
-                />
-                <figcaption style={{ color: "#a1a1aa", fontSize: "0.8rem", marginTop: "0.45rem" }}>{shot.caption}</figcaption>
-              </figure>
-            ))}
+        <div className={styles.screensWrap}>
+          <div className={styles.screensGroup}>
+            <div className={styles.screensHeader}>
+              <h3 className={styles.screensSubTitle}>Web &amp; AI SaaS Dashboards</h3>
+              <span className={styles.screensMeta}>Next.js • React • Node.js • WebSockets</span>
+            </div>
+            <div className={styles.screensGridWide}>
+              {wideScreens.map((shot) => (
+                <figure key={shot.src} className={styles.screenCard}>
+                  <div className={styles.screenFrameWide}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={shot.src}
+                      srcSet={`${shot.sm} 280w, ${shot.src} ${shot.w}w`}
+                      sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 310px"
+                      alt={shot.alt}
+                      width={shot.w}
+                      height={shot.h}
+                      loading="lazy"
+                      className={styles.screenImgWide}
+                    />
+                  </div>
+                  <figcaption className={styles.screenCaption}>
+                    {shot.caption}
+                    <div className={styles.screenTag}>{shot.app}</div>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+
+          <div className={styles.screensGroup}>
+            <div className={styles.screensHeader}>
+              <h3 className={styles.screensSubTitle}>Mobile App Screens (Flutter)</h3>
+              <span className={styles.screensMeta}>Android • iOS • Offline SQLite • Thermal Print</span>
+            </div>
+            <div className={styles.screensGridTall}>
+              {mobileScreens.map((shot) => (
+                <figure key={shot.src} className={styles.screenCard}>
+                  <div className={styles.screenFrameTall}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={shot.src}
+                      srcSet={`${shot.sm} ${shot.smW}w, ${shot.src} ${shot.w}w`}
+                      sizes="(max-width: 560px) 44vw, 185px"
+                      alt={shot.alt}
+                      width={shot.w}
+                      height={shot.h}
+                      loading="lazy"
+                      className={styles.screenImgTall}
+                    />
+                  </div>
+                  <figcaption className={styles.screenCaption}>
+                    {shot.caption}
+                    <div className={styles.screenTag}>{shot.app}</div>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
         </div>
       </section>

@@ -27,253 +27,40 @@ const stats = [
 ];
 
 const services = [
-  {
-    title: "Flutter App Dev",
-    desc: "Android and iOS apps from one clean code base.",
-    href: "/services/flutter-development",
-    bullets: ["60fps native screens", "Offline SQLite sync", "Play & App Store launch"],
-  },
-  {
-    title: "React Web Dev",
-    desc: "Fast Next.js sites and stores that rank on Google.",
-    href: "/services/react-development",
-    bullets: ["SEO-ready HTML pages", "Clean mobile design", "Custom admin tools"],
-  },
-  {
-    title: "Custom ERP & POS",
-    desc: "Offline shop billing and textile ERP with zero seat fees.",
-    href: "/erp-software-developer-coimbatore",
-    bullets: ["Barcode & GST bills", "Bluetooth thermal print", "WhatsApp order alerts"],
-  },
-  {
-    title: "AI & Backend APIs",
-    desc: "Voice AI bots, WhatsApp tools, and fast Node.js APIs.",
-    href: "/services/ai-automation",
-    bullets: ["AI voice call desks", "Razorpay & UPI hooks", "Safe cloud hosting"],
-  },
+  { title: "Flutter App Dev", desc: "Cross-platform mobile apps for Android & iOS.", href: "/services/flutter-development" },
+  { title: "React Web Dev", desc: "Modern, responsive web apps with Next.js.", href: "/services/react-development" },
+  { title: "Node.js Backend", desc: "Scalable REST APIs & full-stack solutions.", href: "/nodejs-developer" },
+  { title: "Full Stack & Cloud", desc: "Cloud infra, Docker, Nginx, CI/CD pipelines.", href: "/full-stack-developer" },
 ];
 
 const brands = ["Elanoxtech", "Befhue", "MyShop POS", "Mayiliragu Academy", "Premium Parts", "akirva"];
 
-const processSteps = [
-  { num: "01", title: "Free Scope Chat", desc: "Tell me your goal or share your billing sheet on WhatsApp." },
-  { num: "02", title: "Clear Cost & Plan", desc: "Get a screen list, fixed price, and launch dates up front." },
-  { num: "03", title: "Weekly App Builds", desc: "Test real APKs and live site links every Friday." },
-  { num: "04", title: "Full Test & Launch", desc: "Run speed, UI, and bug checks before going live." },
-  { num: "05", title: "100% Code Handover", desc: "Own your GitHub code and cloud with zero monthly fee." },
-];
-
-const projectIncludes = [
-  "100% GitHub code and database rights",
-  "Direct chat with Sathish, your senior engineer",
-  "Clear INR and USD quotes via /pricing",
-  "Offline SQLite sync for weak shop Wi-Fi",
-  "UPI, Razorpay, Stripe, and WhatsApp links",
-  "Launch bug fixes and store updates",
-];
-
 const featuredProjects = [
   {
-    title: "VoiceVertick AI — Voice Calling Desk",
-    tagline: "Fast Reply • Indian & Global Calls • Live Leads",
-    desc: "An AI phone tool built for busy sales teams. It speaks Tamil, Tanglish, Hindi, and English, books client calls, and logs full reports.",
-    bullets: ["Sub-second voice reply", "Live lead scorecards", "Webhook & CRM sync"],
+    title: "VoiceVertick AI — Autonomous Voice Telephony Platform",
+    tagline: "Sub-800ms Latency • Twilio Media Streams • Sarvam AI • Indic LLMs",
+    desc: "An ultra-low latency voice-AI telephony platform built for regional & Indic business communication. Features live bidirectional WebSocket audio streaming, sub-second objection handling, and per-second ledger billing.",
     href: "/work/voice-vertick",
-    badge: "Flagship AI System",
-    image: "/projects/home/voicevertick-dashboard.webp",
-    imageSm: "/projects/home/voicevertick-dashboard-sm.webp",
-    width: 400,
-    height: 225,
-    imageAlt: "VoiceVertick AI call desk and lead scorecard panel.",
+    badge: "Flagship AI Architecture",
     tags: ["Node.js", "WebSocket", "Sarvam AI", "GPT-4o-mini", "Prisma"],
   },
   {
-    title: "FlatSMS — Android SMS Gateway SaaS",
-    tagline: "Live API • Phone Pairing • Instant OTP Alerts",
-    desc: "A cloud tool that turns Android phones into an SMS API. Teams send OTP codes, order alerts, and check logs on a clean web site.",
-    bullets: ["QR phone pairing", "Queue-safe API jobs", "Real-time webhook logs"],
+    title: "FlatSMS — Android Cellular SMS Gateway SaaS",
+    tagline: "Durable BullMQ Queues • Real-Time WebSockets • Kotlin Daemon",
+    desc: "A high-throughput cloud SaaS and real-time WebSocket gateway transforming commodity Android devices with domestic SIM cards into programmable, API-addressable 2-way SMS telecommunication infrastructure.",
     href: "/work/flatsms-sms-gateway",
     badge: "Cloud SaaS Platform",
-    image: "/projects/home/flatsms-gateway.webp",
-    imageSm: "/projects/home/flatsms-gateway-sm.webp",
-    width: 400,
-    height: 225,
-    imageAlt: "FlatSMS Android SIM SMS API gateway web screen.",
     tags: ["Node.js", "Express 5", "WebSocket", "BullMQ", "React 19", "Kotlin"],
   },
   {
-    title: "MyShop — Offline Retail POS & ERP",
-    tagline: "Works Offline • Barcode Scan • Thermal Bill • WhatsApp",
-    desc: "An offline billing app for grocery and textile shops. Cashiers scan goods, print GST bills during power cuts, and send WhatsApp dues.",
-    bullets: ["0.3s offline checkout", "58mm & 80mm bill print", "Daily profit & tax reports"],
+    title: "MyShop — Grocery POS, Website & Growth Ecosystem",
+    tagline: "Offline Drift SQLite • Next.js Website • WhatsApp Khata • Instagram Growth",
+    desc: "An enterprise-grade offline-first retail POS & ERP ecosystem for supermarkets. Features 0ms offline SQLite billing, ESC/POS Bluetooth printing, production merchant website (myshop.sathishdev.in), in-browser simulator, and WhatsApp/Instagram merchant acquisition.",
     href: "/work/myshop-pos",
     liveUrl: "https://myshop.sathishdev.in",
     liveLabel: "Official POS Site 🌐",
-    badge: "Live Production App",
-    image: "/projects/home/myshop-portal.webp",
-    imageSm: "/projects/home/myshop-portal-sm.webp",
-    width: 400,
-    height: 223,
-    imageAlt: "MyShop offline Flutter retail POS billing portal.",
-    tags: ["Flutter", "Drift SQLite", "Next.js 14", "WhatsApp API", "ESC/POS"],
-  },
-];
-
-const wideScreens = [
-  {
-    src: "/projects/home/voicevertick-studio.webp",
-    sm: "/projects/home/voicevertick-studio-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "VoiceVertick AI voice bot prompt studio UI.",
-    caption: "Voice AI Prompt Studio",
-    app: "VoiceVertick AI",
-  },
-  {
-    src: "/projects/home/voicevertick-crm.webp",
-    sm: "/projects/home/voicevertick-crm-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "AI sales call CRM log and booking leads table.",
-    caption: "Lead Booking CRM",
-    app: "VoiceVertick AI",
-  },
-  {
-    src: "/projects/home/voicevertick-analytics.webp",
-    sm: "/projects/home/voicevertick-analytics-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "Live call volume and client usage charts page.",
-    caption: "Live Call Analytics",
-    app: "VoiceVertick AI",
-  },
-  {
-    src: "/projects/home/voicevertick-voices.webp",
-    sm: "/projects/home/voicevertick-voices-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "VoiceVertick Tamil and Hindi voice picker UI.",
-    caption: "Tamil & Hindi Voices",
-    app: "VoiceVertick AI",
-  },
-  {
-    src: "/projects/home/flatsms-pairing.webp",
-    sm: "/projects/home/flatsms-pairing-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "Android phone QR pairing for SMS alerts API.",
-    caption: "Android SIM QR Pair",
-    app: "FlatSMS Gateway",
-  },
-  {
-    src: "/projects/home/flatsms-messages.webp",
-    sm: "/projects/home/flatsms-messages-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "Live OTP and SMS send log view.",
-    caption: "OTP & SMS Queue Log",
-    app: "FlatSMS Gateway",
-  },
-  {
-    src: "/projects/home/flatsms-webhooks.webp",
-    sm: "/projects/home/flatsms-webhooks-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "Webhook report for live SMS logs.",
-    caption: "Real-Time Webhooks",
-    app: "FlatSMS Gateway",
-  },
-  {
-    src: "/projects/home/flatsms-docs.webp",
-    sm: "/projects/home/flatsms-docs-sm.webp",
-    w: 400,
-    h: 225,
-    alt: "FlatSMS REST API docs in web browser view.",
-    caption: "REST API Guide",
-    app: "FlatSMS Gateway",
-  },
-];
-
-const mobileScreens = [
-  {
-    src: "/projects/home/myshop-mobile-sales.webp",
-    sm: "/projects/home/myshop-mobile-sales-sm.webp",
-    w: 239,
-    h: 428,
-    smW: 159,
-    alt: "MyShop mobile daily store profit and sales app.",
-    caption: "Daily Sales Dashboard",
-    app: "MyShop POS",
-  },
-  {
-    src: "/projects/home/myshop-mobile-pos.webp",
-    sm: "/projects/home/myshop-mobile-pos-sm.webp",
-    w: 239,
-    h: 428,
-    smW: 159,
-    alt: "Offline barcode billing screen for retail shops.",
-    caption: "Offline Barcode Billing",
-    app: "MyShop POS",
-  },
-  {
-    src: "/projects/home/myshop-mobile-receipt.webp",
-    sm: "/projects/home/myshop-mobile-receipt-sm.webp",
-    w: 239,
-    h: 428,
-    smW: 159,
-    alt: "Bluetooth thermal GST bill print test screen.",
-    caption: "Thermal GST Receipt",
-    app: "MyShop POS",
-  },
-  {
-    src: "/projects/home/myshop-inventory.webp",
-    sm: "/projects/home/myshop-inventory-sm.webp",
-    w: 239,
-    h: 428,
-    smW: 159,
-    alt: "Real-time wholesale stock tracker in Flutter.",
-    caption: "Wholesale Stock Sync",
-    app: "MyShop POS",
-  },
-  {
-    src: "/projects/home/myshop-khata.webp",
-    sm: "/projects/home/myshop-khata-sm.webp",
-    w: 239,
-    h: 428,
-    smW: 159,
-    alt: "WhatsApp customer Khata credit balance tool.",
-    caption: "WhatsApp Khata Dues",
-    app: "MyShop POS",
-  },
-  {
-    src: "/projects/home/myshop-profit.webp",
-    sm: "/projects/home/myshop-profit-sm.webp",
-    w: 239,
-    h: 428,
-    smW: 159,
-    alt: "Store expense and margin profit report screen.",
-    caption: "Store Profit & Margin",
-    app: "MyShop POS",
-  },
-  {
-    src: "/projects/home/mayiliragu-home.webp",
-    sm: "/projects/home/mayiliragu-home-sm.webp",
-    w: 193,
-    h: 428,
-    smW: 128,
-    alt: "Mayiliragu exam prep home screen in Flutter.",
-    caption: "Student Study Home",
-    app: "Mayiliragu LMS",
-  },
-  {
-    src: "/projects/home/mayiliragu-exam.webp",
-    sm: "/projects/home/mayiliragu-exam-sm.webp",
-    w: 193,
-    h: 428,
-    smW: 128,
-    alt: "Timed online mock test screen in Flutter LMS.",
-    caption: "Timed Online Mock Test",
-    app: "Mayiliragu LMS",
+    badge: "Enterprise Flutter & Ecosystem",
+    tags: ["Flutter", "Drift SQLite", "Next.js 14", "WhatsApp API", "Instagram Growth"],
   },
 ];
 
@@ -358,7 +145,7 @@ export default function Home() {
         </div>
 
         <p className={`${styles.heroOffer} ${styles.heroRiseAnim}`}>
-          Save time and fix Excel billing errors fast. I build clean mobile apps, web sites, offline POS tools, and AI bots in 2 to 8 weeks. You keep 100% code ownership.
+          Eliminate manual billing errors, slow websites &amp; recurring SaaS fees. Custom mobile apps, business portals, offline POS/ERP &amp; AI automation across India in 2–8 weeks with 100% code ownership.
         </p>
 
         {/* Hero CTA & Availability */}
@@ -374,8 +161,8 @@ export default function Home() {
           >
             💬 Free Quote on WhatsApp
           </a>
-          <Link href="/pricing" className={styles.heroResumeBtn}>
-            Cost Calculator (₹ / $) &rarr;
+          <Link href="/work" className={styles.heroResumeBtn}>
+            View Case Studies &rarr;
           </Link>
         </div>
 
@@ -398,13 +185,13 @@ export default function Home() {
                 Sathish <span className={styles.accent}>G</span>
               </h2>
               <p className={styles.introTagline}>
-                I build fast mobile apps, clean web sites, and custom billing software for firms and startups.
+                I build fast Flutter mobile apps, clean Node.js backends, and modern React web apps for startups and local businesses.
               </p>
               <p className={styles.introDesc}>
-                With 3 years of real work, I have shipped 15+ live apps on Google Play and AWS. Web sites start at ₹20,000 in 2–3 weeks. Mobile apps ship in 4–8 weeks. See{" "}
-                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>Flutter app development</Link>,{" "}
-                <Link href="/pricing" className={styles.inlineLink}>cost tool</Link>,{" "}
-                <Link href="/web-developer-karur" className={styles.inlineLink}>web design in Karur</Link>, or custom ERP in{" "}
+                Nearly 3 years shipping 15+ live apps, e-commerce websites, and billing/ERP tools across India. Direct engineering from discovery to launch (websites from ₹20,000 in 2–3 weeks; MVPs in 4–8 weeks; sub-100ms APIs). Explore{" "}
+                <Link href="/freelance-flutter-developer" className={styles.inlineLink}>freelance app development in India</Link>,{" "}
+                <Link href="/pricing" className={styles.inlineLink}>transparent project pricing</Link>,{" "}
+                <Link href="/web-developer-karur" className={styles.inlineLink}>web designer in Karur</Link>, or custom software in{" "}
                 <Link href="/custom-software-development-coimbatore" className={styles.inlineLink}>Coimbatore</Link> and{" "}
                 <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>.
               </p>
@@ -462,11 +249,6 @@ export default function Home() {
               <Link key={svc.title} href={svc.href} className={styles.serviceCard}>
                 <h3 className={styles.serviceTitle}>{svc.title}</h3>
                 <p className={styles.serviceDesc}>{svc.desc}</p>
-                <ul className={styles.checkList} style={{ gridTemplateColumns: "1fr", gap: "0.35rem", marginTop: "0.85rem", fontSize: "0.84rem" }}>
-                  {svc.bullets.map((b) => (
-                    <li key={b}>{b}</li>
-                  ))}
-                </ul>
               </Link>
             ))}
           </div>
@@ -486,19 +268,6 @@ export default function Home() {
             {featuredProjects.map((p) => (
               <div key={p.title} className={styles.featuredCard}>
                 <div>
-                  <div className={styles.featuredMedia}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={p.image}
-                      srcSet={`${p.imageSm} 280w, ${p.image} ${p.width}w`}
-                      sizes="(max-width: 768px) 90vw, 400px"
-                      alt={p.imageAlt}
-                      width={p.width}
-                      height={p.height}
-                      loading="lazy"
-                      className={styles.featuredImg}
-                    />
-                  </div>
                   <span className={styles.featuredBadge}>{p.badge}</span>
                   <h3 className={styles.featuredTitle}>
                     <Link href={p.href} prefetch={false} style={{ textDecoration: "none", color: "inherit" }}>
@@ -507,11 +276,6 @@ export default function Home() {
                   </h3>
                   <div className={styles.featuredTagline}>{p.tagline}</div>
                   <p className={styles.featuredDesc}>{p.desc}</p>
-                  <ul className={styles.checkList} style={{ gridTemplateColumns: "1fr", gap: "0.35rem", margin: "0 0 1rem 0", fontSize: "0.84rem" }}>
-                    {p.bullets.map((b) => (
-                      <li key={b}>{b}</li>
-                    ))}
-                  </ul>
                   <div className={styles.featuredTags}>
                     {p.tags.map((t) => (
                       <span key={t} className={styles.featuredTag}>{t}</span>
@@ -541,162 +305,6 @@ export default function Home() {
             ))}
           </div>
         </AnimeReveal>
-
-        <div className={styles.screensWrap}>
-          <div className={styles.screensGroup}>
-            <div className={styles.screensHeader}>
-              <h3 className={styles.screensSubTitle}>Web &amp; AI SaaS Dashboards</h3>
-              <span className={styles.screensMeta}>Next.js • React • Node.js • WebSockets</span>
-            </div>
-            <div className={styles.screensGridWide}>
-              {wideScreens.map((shot) => (
-                <figure key={shot.src} className={styles.screenCard}>
-                  <div className={styles.screenFrameWide}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={shot.src}
-                      srcSet={`${shot.sm} 280w, ${shot.src} ${shot.w}w`}
-                      sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 310px"
-                      alt={shot.alt}
-                      width={shot.w}
-                      height={shot.h}
-                      loading="lazy"
-                      className={styles.screenImgWide}
-                    />
-                  </div>
-                  <figcaption className={styles.screenCaption}>
-                    {shot.caption}
-                    <div className={styles.screenTag}>{shot.app}</div>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-
-          <div className={styles.screensGroup}>
-            <div className={styles.screensHeader}>
-              <h3 className={styles.screensSubTitle}>Mobile App Screens (Flutter)</h3>
-              <span className={styles.screensMeta}>Android • iOS • Offline SQLite • Thermal Print</span>
-            </div>
-            <div className={styles.screensGridTall}>
-              {mobileScreens.map((shot) => (
-                <figure key={shot.src} className={styles.screenCard}>
-                  <div className={styles.screenFrameTall}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={shot.src}
-                      srcSet={`${shot.sm} ${shot.smW}w, ${shot.src} ${shot.w}w`}
-                      sizes="(max-width: 560px) 44vw, 185px"
-                      alt={shot.alt}
-                      width={shot.w}
-                      height={shot.h}
-                      loading="lazy"
-                      className={styles.screenImgTall}
-                    />
-                  </div>
-                  <figcaption className={styles.screenCaption}>
-                    {shot.caption}
-                    <div className={styles.screenTag}>{shot.app}</div>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─────────── MY PROCESS & DELIVERABLES ─────────── */}
-      <section className={styles.whySection} style={{ paddingTop: "1rem" }}>
-        <div className={styles.whyCard}>
-          <h2 className={styles.whyTitle}>Who I Am</h2>
-          <p style={{ color: "#d4d4d8", fontSize: "0.98rem", lineHeight: 1.65, maxWidth: "820px", marginBottom: "1rem" }}>
-            I am Sathish G, a full-stack developer and mobile app builder based in Tamil Nadu, India. You work right with me from the first call to launch day. There are no sales middlemen, no monthly seat fees, and you see real working builds every week.
-          </p>
-          <p style={{ color: "#d4d4d8", fontSize: "0.96rem", lineHeight: 1.65, maxWidth: "820px", marginBottom: "1.5rem" }}>
-            Every web site, phone app, browser tool, and offline store POS is built for speed and clean daily work. From GST billing and stock sync to client booking and smart bots, I build software tools that help real shops and teams save hours each day.
-          </p>
-          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>How We Build Your Software</p>
-          <ol className={styles.processList}>
-            {processSteps.map((step) => (
-              <li key={step.num} className={styles.processStep}>
-                <span className={styles.processNum}>STEP {step.num}</span>
-                <span className={styles.processTitle} style={{ display: "block" }}>{step.title}</span>
-                <p className={styles.processDesc}>{step.desc}</p>
-              </li>
-            ))}
-          </ol>
-          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>Every Project Includes</p>
-          <ul className={styles.checkList} style={{ marginBottom: "1.75rem" }}>
-            {projectIncludes.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-
-          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>Starting Budgets &amp; Timelines (India)</p>
-          <div style={{ overflowX: "auto", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", marginBottom: "1.75rem" }}>
-            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.92rem", color: "#e4e4e7" }}>
-              <thead>
-                <tr style={{ background: "rgba(163, 230, 53, 0.1)", color: "#a3e635", borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
-                  <th style={{ padding: "0.75rem 1rem" }}>Service</th>
-                  <th style={{ padding: "0.75rem 1rem" }}>Starting Price</th>
-                  <th style={{ padding: "0.75rem 1rem" }}>Launch Time</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Web Site (Next.js SEO)</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>₹20,000+</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>2 – 3 weeks</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Offline GST Billing POS</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>₹25,000+</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>2 – 4 weeks</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Flutter Mobile App</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>₹45,000+</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>4 – 8 weeks</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Custom ERP &amp; AI Bots</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>₹65,000+ (AI from ₹35k)</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>4 – 12 weeks</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>Direct Engineer vs Software Agency</p>
-          <div style={{ overflowX: "auto", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px" }}>
-            <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.92rem", color: "#e4e4e7" }}>
-              <thead>
-                <tr style={{ background: "rgba(163, 230, 53, 0.1)", color: "#a3e635", borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
-                  <th style={{ padding: "0.75rem 1rem" }}>Factor</th>
-                  <th style={{ padding: "0.75rem 1rem" }}>Sathish G (Direct)</th>
-                  <th style={{ padding: "0.75rem 1rem" }}>Typical Agency</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Who builds your code</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>Senior engineer direct</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>Junior staff via manager</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Code ownership</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>100% yours on GitHub</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>Vendor lock-in fees</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: "0.7rem 1rem", fontWeight: 600 }}>Weekly check-in</td>
-                  <td style={{ padding: "0.7rem 1rem", color: "#a3e635" }}>Real APK &amp; live test site</td>
-                  <td style={{ padding: "0.7rem 1rem" }}>Slide decks only</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
       </section>
 
       {/* ─────────── EXPERIENCE TIMELINE ─────────── */}
@@ -720,7 +328,7 @@ export default function Home() {
                 <span className={styles.loc}>Coimbatore &amp; Karur, TN (Remote / Hybrid)</span>
               </div>
               <p className={styles.timelineDesc}>
-                Built the Judah Food 3-app suite with Flutter and Socket.io. Also built client SaaS portals with Node.js and PostgreSQL.
+                Engineered the complete Judah Food Delivery 3-app ecosystem with Flutter &amp; Socket.io and developed multi-tenant facility management SaaS systems using Node.js &amp; PostgreSQL.
               </p>
             </div>
 
@@ -734,7 +342,7 @@ export default function Home() {
                 <span className={styles.loc}>Chennai, TN (On-site)</span>
               </div>
               <p className={styles.timelineDesc}>
-                Built cross-platform apps (Virtual to Live, Ovantica, lalassa) with live Maps, Firebase sync, and safe checkout flows.
+                Built key cross-platform mobile apps (Virtual to Live, Ovantica, lalassa) integrating Google Maps tracking APIs, Firebase listeners, and secure payment modules.
               </p>
             </div>
 
@@ -748,7 +356,7 @@ export default function Home() {
                 <span className={styles.loc}>Coimbatore &amp; Karur, TN</span>
               </div>
               <p className={styles.timelineDesc}>
-                Built MyShop Grocery POS with offline SQLite sync, Premium Parts ERP, and Mayiliragu Academy study apps.
+                Architected enterprise systems including MyShop Grocery POS with Drift offline SQLite synchronization, Premium Parts ERP, and Mayiliragu Academy learning portal.
               </p>
             </div>
           </AnimeReveal>
@@ -767,48 +375,48 @@ export default function Home() {
                   <h3 className={styles.whyItemTitle}>Full-Stack Coverage</h3>
                 </div>
                 <p className={styles.whyItemDesc}>
-                  One senior engineer builds your Flutter app, Next.js web site, Node.js API,{" "}
-                  <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>AI tools</Link>, and AWS cloud setup end to end.
+                  Flutter mobile apps, Next.js web platforms, Node.js backends,{" "}
+                  <Link href="/services/ai-automation" style={{ color: "#a3e635", textDecoration: "underline" }}>AI automation</Link>, and AWS deployment — one dedicated engineer providing complete product coverage.
                 </p>
               </div>
 
               <div className={styles.whyItem}>
                 <div className={styles.whyItemHeader}>
                   <span className={styles.whyIcon}>🚀</span>
-                  <h3 className={styles.whyItemTitle}>Real Live Proof</h3>
+                  <h3 className={styles.whyItemTitle}>Real Production Proof</h3>
                 </div>
                 <p className={styles.whyItemDesc}>
-                  Every listed system is live now. Over 1,000 daily users rely on these apps for food orders, study, and billing.
+                  Every listed app is shipped and active. Serving 1,000+ daily users across food delivery, LMS, and ERP enterprise platforms.
                 </p>
               </div>
 
               <div className={styles.whyItem}>
                 <div className={styles.whyItemHeader}>
                   <span className={styles.whyIcon}>🎯</span>
-                  <h3 className={styles.whyItemTitle}>Fast API Speed</h3>
+                  <h3 className={styles.whyItemTitle}>Sub-100ms API Latencies</h3>
                 </div>
                 <p className={styles.whyItemDesc}>
-                  Clean database indexes, smart Redis cache layers, and fast server queries keep screens snappy under load.
+                  High-speed backend performance micro-tuned with Prisma ORM indexes, PostgreSQL queries, and Redis caching layers.
                 </p>
               </div>
 
               <div className={styles.whyItem}>
                 <div className={styles.whyItemHeader}>
                   <span className={styles.whyIcon}>📱</span>
-                  <h3 className={styles.whyItemTitle}>Store Launch Help</h3>
+                  <h3 className={styles.whyItemTitle}>End-to-End Delivery</h3>
                 </div>
                 <p className={styles.whyItemDesc}>
-                  I guide your product from early mockups right to Google Play, App Store, and live site release.
+                  From initial Figma UI wireframes to Google Play and Apple App Store publishing with zero-crash stability.
                 </p>
               </div>
 
               <div className={styles.whyItem}>
                 <div className={styles.whyItemHeader}>
                   <span className={styles.whyIcon}>🤝</span>
-                  <h3 className={styles.whyItemTitle}>Direct Client Chat</h3>
+                  <h3 className={styles.whyItemTitle}>Direct Communication</h3>
                 </div>
                 <p className={styles.whyItemDesc}>
-                  Talk right to the builder every day. Get quick test links with zero middleman wait.
+                  Daily async updates, clear milestone tracking, and transparent progress without agency middleman delays.
                 </p>
               </div>
             </div>
@@ -873,38 +481,38 @@ export default function Home() {
           <h2 className={styles.whyTitle}>Frequently Asked Questions — Apps, Websites &amp; Custom ERP</h2>
           <div className={styles.whyGrid}>
             <div className={styles.whyItem}>
-              <h3 className={styles.whyItemTitle}>How much does an app or web site cost?</h3>
+              <h3 className={styles.whyItemTitle}>What does custom software or app development cost?</h3>
               <p className={styles.whyItemDesc}>
-                Web sites start at ₹20,000. Offline billing POS starts at ₹25,000. Mobile apps start at ₹45,000, and custom ERP starts at ₹65,000 with zero monthly fees. Try the{" "}
-                <Link href="/pricing" className={styles.inlineLink}>India price tool</Link>.
+                Websites start at ₹20,000, offline GST billing POS from ₹25,000, Flutter apps from ₹45,000, and custom ERPs from ₹65,000 with zero monthly license fees. Check our{" "}
+                <Link href="/pricing" className={styles.inlineLink}>interactive India pricing estimator</Link>.
               </p>
             </div>
             <div className={styles.whyItem}>
-              <h3 className={styles.whyItemTitle}>How fast can we launch my product?</h3>
+              <h3 className={styles.whyItemTitle}>How fast do you deliver a working system?</h3>
               <p className={styles.whyItemDesc}>
-                Web sites and store billing apps ship in 2 to 3 weeks. Full Flutter and Node.js apps ship in 4 to 8 weeks with weekly test builds.
+                Websites and single-store billing systems ship in 2–3 weeks. Full-stack Flutter + Node.js MVPs ship in 4–8 weeks with weekly staging demos.
               </p>
             </div>
             <div className={styles.whyItem}>
-              <h3 className={styles.whyItemTitle}>Do I keep full rights to the code?</h3>
+              <h3 className={styles.whyItemTitle}>Do I get 100% source code ownership?</h3>
               <p className={styles.whyItemDesc}>
-                Yes. Your GitHub repo, cloud host, database, and Play Store account stay 100% yours with zero lock-in.
+                Yes. Codebase, database schema, and cloud accounts stay under your own GitHub, AWS/Vercel, and Google Play accounts with zero agency lock-in.
               </p>
             </div>
             <div className={styles.whyItem}>
-              <h3 className={styles.whyItemTitle}>Can shop billing work with no Wi-Fi?</h3>
+              <h3 className={styles.whyItemTitle}>Can billing POS or factory apps work offline?</h3>
               <p className={styles.whyItemDesc}>
-                Yes. Local SQLite storage and thermal receipt printing keep billing fast offline and sync when internet returns. See{" "}
+                Yes. Local SQLite offline-first storage and 58mm/80mm Bluetooth thermal receipts keep running without internet and sync safely later. Explore{" "}
                 <Link href="/grocery-billing-software-india" className={styles.inlineLink}>offline POS billing</Link>.
               </p>
             </div>
             <div className={styles.whyItem}>
               <h3 className={styles.whyItemTitle}>Do you serve Karur, Coimbatore &amp; all India?</h3>
               <p className={styles.whyItemDesc}>
-                Yes. On-site visits cover{" "}
+                Yes — on-site support across{" "}
                 <Link href="/app-developer-karur" className={styles.inlineLink}>Karur</Link>,{" "}
                 <Link href="/erp-software-developer-coimbatore" className={styles.inlineLink}>Coimbatore</Link>, and{" "}
-                <Link href="/garment-erp-software-tirupur" className={styles.inlineLink}>Tiruppur</Link>. Remote work covers all India and global clients.
+                <Link href="/garment-erp-software-tirupur" className={styles.inlineLink}>Tiruppur</Link>, plus remote delivery across India &amp; worldwide.
               </p>
             </div>
           </div>
@@ -936,7 +544,7 @@ export default function Home() {
             <div className={styles.ctaGlow1} />
             <div className={styles.ctaGlow2} />
             <h2 className={styles.ctaTitle}>DISCUSS YOUR PROJECT</h2>
-            <p className={styles.ctaText}>Need a mobile app, fast web site, or offline billing tool? Chat directly with me to get a clear plan, fixed cost, and launch date.</p>
+            <p className={styles.ctaText}>I build Flutter mobile apps, full-stack MVPs, and custom business software (inventory, billing, and order workflows) — working directly with you from discussion through delivery.</p>
 
             <div className={styles.contactDetailsRow}>
               <a href="mailto:sathishg.dev@gmail.com" className={styles.contactPill}>

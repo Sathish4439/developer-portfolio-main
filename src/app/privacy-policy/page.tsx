@@ -56,7 +56,7 @@ export default function PrivacyPolicyPage() {
           <div className={styles.faqItem}>
             <h2 className={styles.cardTitle}>3. Analytics &amp; Server Logs</h2>
             <p className={styles.faqA}>
-              This website uses Vercel Web Analytics and Speed Insights to measure aggregate performance metrics (Core Web Vitals, page visits, and referrer paths) without selling personal browsing profiles.
+              This website uses Google Analytics 4 (GA4), Vercel Web Analytics, and Speed Insights to measure aggregate usage and performance metrics (page views, Core Web Vitals, referrer paths, and anonymized interaction events such as contact clicks) without selling personal browsing profiles.
             </p>
           </div>
 

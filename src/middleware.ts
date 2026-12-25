@@ -10,7 +10,7 @@ export function middleware(request: NextRequest) {
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net",
     "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
     "img-src 'self' data: blob: https:",
-    "connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://api.emailjs.com https://formsubmit.co https://api.web3forms.com",
+    "connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.emailjs.com https://formsubmit.co https://api.web3forms.com",
     "frame-ancestors 'self'",
     "base-uri 'self'",
     "form-action 'self'",

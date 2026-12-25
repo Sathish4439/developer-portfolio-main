@@ -8,6 +8,7 @@ import PageTransition from "src/components/PageTransition";
 import SmoothScrollProvider from "src/components/SmoothScrollProvider";
 import MobileStickyBar from "src/components/MobileStickyBar";
 import DeferredDevicon from "src/components/DeferredDevicon";
+import GoogleAnalytics from "src/components/GoogleAnalytics";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 const leagueGothic = League_Gothic({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
@@ -75,7 +76,9 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  await headers();
+  const requestHeaders = await headers();
+  const nonce = requestHeaders.get("x-nonce") ?? undefined;
+  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
   return (
     <html
       lang="en"
@@ -310,6 +313,7 @@ export default async function RootLayout({
         </div>
         <Footer />
         <MobileStickyBar />
+        <GoogleAnalytics gaId={gaId} nonce={nonce} />
       </body>
     </html>
   );

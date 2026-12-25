@@ -179,6 +179,7 @@ export default function Contact() {
                   href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-tracked="true"
                   onClick={() => trackConversion("whatsapp_click", { location: "contact_banner" })}
                   style={{
                     display: "inline-flex",
@@ -205,6 +206,7 @@ export default function Contact() {
                     <span className={styles.detailLabel}>Email</span>
                     <a
                       href="mailto:sathishg.dev@gmail.com"
+                      data-tracked="true"
                       onClick={() => trackConversion("email_click", { location: "contact_details" })}
                       className={styles.detailVal}
                     >
@@ -217,6 +219,7 @@ export default function Contact() {
                       href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20would%20like%20to%20discuss%20a%20project"
                       target="_blank"
                       rel="noopener noreferrer"
+                      data-tracked="true"
                       onClick={() => trackConversion("whatsapp_click", { location: "contact_details" })}
                       className={styles.detailVal}
                       style={{ color: "#25D366" }}

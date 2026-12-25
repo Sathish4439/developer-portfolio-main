@@ -1,6 +1,7 @@
 const path = require('path')
  
 module.exports = {
+  poweredByHeader: false,
   experimental: {
     cpus: 2,
   },

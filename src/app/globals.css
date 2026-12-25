@@ -27,6 +27,8 @@
 
 .skipLink:focus {
   left: 0;
+  outline: 2px solid #000000;
+  outline-offset: -3px;
 }
 
 * {
@@ -86,6 +88,13 @@ body::after {
   color: #000000;
 }
 
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus,
+summary:focus,
+[tabindex]:focus,
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;

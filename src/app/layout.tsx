@@ -106,11 +106,20 @@ export default async function RootLayout({
               },
               {
                 "@context": "https://schema.org",
+                "@type": "ImageObject",
+                "@id": "https://www.sathishdev.in/#primaryimage",
+                "url": "https://www.sathishdev.in/sathish.webp",
+                "width": 500,
+                "height": 500
+              },
+              {
+                "@context": "https://schema.org",
                 "@type": "WebPage",
                 "@id": "https://www.sathishdev.in/#webpage",
                 "url": "https://www.sathishdev.in/",
                 "name": "Sathish G — Mobile App, Web & ERP Developer in India",
                 "inLanguage": "en-IN",
+                "primaryImageOfPage": { "@id": "https://www.sathishdev.in/#primaryimage" },
                 "isPartOf": { "@id": "https://www.sathishdev.in/#website" }
               },
               {

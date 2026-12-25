@@ -531,32 +531,32 @@ export default function AppDeveloperKarur() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "1rem", marginTop: "2rem" }}>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/01_dashboard.jpg" alt="MyShop POS offline billing and daily sales dashboard for Karur and Tamil Nadu shops" width={360} height={640} fetchPriority="high" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/home/myshop-mobile-sales.webp" srcSet="/projects/home/myshop-mobile-sales-sm.webp 159w, /projects/home/myshop-mobile-sales.webp 239w" sizes="(max-width: 768px) 45vw, 239px" alt="MyShop POS offline sales dashboard for Karur stores." width={239} height={428} fetchPriority="high" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Live Sales &amp; Margin Dashboard</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/02_pos_billing.jpg" alt="Offline POS barcode checkout screen working without internet for Karur textile and grocery stores" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/home/myshop-mobile-pos.webp" srcSet="/projects/home/myshop-mobile-pos-sm.webp 159w, /projects/home/myshop-mobile-pos.webp 239w" sizes="(max-width: 768px) 45vw, 239px" alt="Offline barcode billing screen for retail shops." width={239} height={428} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Offline Barcode POS Billing</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/05_thermal_receipt.jpg" alt="58mm and 80mm ESC/POS Bluetooth thermal GST receipt printing software for Karur billing counters" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/home/myshop-mobile-receipt.webp" srcSet="/projects/home/myshop-mobile-receipt-sm.webp 159w, /projects/home/myshop-mobile-receipt.webp 239w" sizes="(max-width: 768px) 45vw, 239px" alt="Bluetooth thermal GST receipt print screen." width={239} height={428} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Thermal Receipt Printing</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/04_inventory_stock.jpg" alt="Multi-warehouse textile and wholesale inventory management software in Karur" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/home/myshop-inventory.webp" srcSet="/projects/home/myshop-inventory-sm.webp 159w, /projects/home/myshop-inventory.webp 239w" sizes="(max-width: 768px) 45vw, 239px" alt="Wholesale stock and inventory tracking screen." width={239} height={428} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>Real-Time Stock &amp; Inventory</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/06_customer_khata.jpg" alt="Automated WhatsApp customer Khata credit balance ledger for Karur merchants" width={360} height={640} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/home/myshop-khata.webp" srcSet="/projects/home/myshop-khata-sm.webp 159w, /projects/home/myshop-khata.webp 239w" sizes="(max-width: 768px) 45vw, 239px" alt="WhatsApp customer Khata credit balance ledger." width={239} height={428} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>WhatsApp Credit Khata Ledger</figcaption>
             </figure>
             <figure style={{ margin: 0, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", padding: "0.75rem", textAlign: "center" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/projects/myshop/myshop_website_dashboard.png" alt="Custom React and Next.js order tracking portal and admin ERP dashboard built by Sathish G" width={640} height={360} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
+              <img src="/projects/home/myshop-portal.webp" srcSet="/projects/home/myshop-portal-sm.webp 280w, /projects/home/myshop-portal.webp 400w" sizes="(max-width: 768px) 90vw, 400px" alt="Next.js web order portal and admin dashboard." width={400} height={223} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: "6px" }} />
               <figcaption style={{ color: "#a1a1aa", fontSize: "0.82rem", marginTop: "0.5rem" }}>React &amp; Next.js Web Portal</figcaption>
             </figure>
           </div>

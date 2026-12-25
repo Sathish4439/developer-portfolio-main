@@ -118,6 +118,8 @@ export default async function RootLayout({
                 "@id": "https://www.sathishdev.in/#webpage",
                 "url": "https://www.sathishdev.in/",
                 "name": "Sathish G — Mobile App, Web & ERP Developer in India",
+                "datePublished": "2026-12-24",
+                "dateModified": "2026-12-25",
                 "inLanguage": "en-IN",
                 "primaryImageOfPage": { "@id": "https://www.sathishdev.in/#primaryimage" },
                 "isPartOf": { "@id": "https://www.sathishdev.in/#website" }

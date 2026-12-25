@@ -152,8 +152,8 @@ const wideScreens = [
     sm: "/projects/home/voicevertick-voices-sm.webp",
     w: 400,
     h: 225,
-    alt: "VoiceVertick multilingual Indian voice bank UI.",
-    caption: "Multilingual Voice Bank",
+    alt: "VoiceVertick Tamil and Hindi voice picker UI.",
+    caption: "Tamil & Hindi Voices",
     app: "VoiceVertick AI",
   },
   {
@@ -162,7 +162,7 @@ const wideScreens = [
     w: 400,
     h: 225,
     alt: "Android phone QR pairing for SMS alerts API.",
-    caption: "Android SIM QR Pairing",
+    caption: "Android SIM QR Pair",
     app: "FlatSMS Gateway",
   },
   {
@@ -170,7 +170,7 @@ const wideScreens = [
     sm: "/projects/home/flatsms-messages-sm.webp",
     w: 400,
     h: 225,
-    alt: "Live OTP and transactional SMS queue logs.",
+    alt: "Live OTP and SMS send log view.",
     caption: "OTP & SMS Queue Log",
     app: "FlatSMS Gateway",
   },
@@ -179,7 +179,7 @@ const wideScreens = [
     sm: "/projects/home/flatsms-webhooks-sm.webp",
     w: 400,
     h: 225,
-    alt: "Webhook delivery report for real-time SMS logs.",
+    alt: "Webhook report for live SMS logs.",
     caption: "Real-Time Webhooks",
     app: "FlatSMS Gateway",
   },
@@ -188,8 +188,8 @@ const wideScreens = [
     sm: "/projects/home/flatsms-docs-sm.webp",
     w: 400,
     h: 225,
-    alt: "FlatSMS REST API docs in web browser console.",
-    caption: "REST API Documentation",
+    alt: "FlatSMS REST API docs in web browser view.",
+    caption: "REST API Guide",
     app: "FlatSMS Gateway",
   },
 ];
@@ -609,27 +609,30 @@ export default function Home() {
       <section className={styles.whySection} style={{ paddingTop: "1rem" }}>
         <div className={styles.whyCard}>
           <h2 className={styles.whyTitle}>Who I Am</h2>
-          <p style={{ color: "#d4d4d8", fontSize: "0.98rem", lineHeight: 1.65, maxWidth: "820px", marginBottom: "1.5rem" }}>
-            I am Sathish G, a full-stack developer and mobile engineer based in Tamil Nadu, India. You work right with me on every app, browser tool, and billing task—no sales middlemen, no hidden fees, and live test builds each week.
+          <p style={{ color: "#d4d4d8", fontSize: "0.98rem", lineHeight: 1.65, maxWidth: "820px", marginBottom: "1rem" }}>
+            I am Sathish G, a full-stack developer and mobile app builder based in Tamil Nadu, India. You work right with me from the first call to launch day. There are no sales middlemen, no monthly seat fees, and you see real working builds every week.
           </p>
-          <h3 style={{ color: "#a3e635", fontSize: "1.05rem", marginBottom: "0.75rem" }}>How We Build Your Software</h3>
+          <p style={{ color: "#d4d4d8", fontSize: "0.96rem", lineHeight: 1.65, maxWidth: "820px", marginBottom: "1.5rem" }}>
+            Every web site, phone app, browser tool, and offline store POS is built for speed and clean daily work. From GST billing and stock sync to client booking and smart bots, I build software tools that help real shops and teams save hours each day.
+          </p>
+          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>How We Build Your Software</p>
           <ol className={styles.processList}>
             {processSteps.map((step) => (
               <li key={step.num} className={styles.processStep}>
                 <span className={styles.processNum}>STEP {step.num}</span>
-                <h3 className={styles.processTitle}>{step.title}</h3>
+                <span className={styles.processTitle} style={{ display: "block" }}>{step.title}</span>
                 <p className={styles.processDesc}>{step.desc}</p>
               </li>
             ))}
           </ol>
-          <h3 style={{ color: "#a3e635", fontSize: "1.05rem", marginBottom: "0.75rem" }}>Every Project Includes</h3>
+          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>Every Project Includes</p>
           <ul className={styles.checkList} style={{ marginBottom: "1.75rem" }}>
             {projectIncludes.map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>
 
-          <h3 style={{ color: "#a3e635", fontSize: "1.05rem", marginBottom: "0.75rem" }}>Starting Budgets &amp; Timelines (India)</h3>
+          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>Starting Budgets &amp; Timelines (India)</p>
           <div style={{ overflowX: "auto", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", marginBottom: "1.75rem" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.92rem", color: "#e4e4e7" }}>
               <thead>
@@ -664,7 +667,7 @@ export default function Home() {
             </table>
           </div>
 
-          <h3 style={{ color: "#a3e635", fontSize: "1.05rem", marginBottom: "0.75rem" }}>Direct Engineer vs Software Agency</h3>
+          <p style={{ color: "#a3e635", fontSize: "1.05rem", fontWeight: 700, marginBottom: "0.75rem" }}>Direct Engineer vs Software Agency</p>
           <div style={{ overflowX: "auto", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: "0.92rem", color: "#e4e4e7" }}>
               <thead>

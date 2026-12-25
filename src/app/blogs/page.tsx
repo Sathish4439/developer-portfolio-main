@@ -20,6 +20,16 @@ interface Article {
 
 const staticArticles: Article[] = [
   {
+    id: "flutter-genui-agentic-hot-reload-2026",
+    title: "Flutter 3.44 & 3.50: GenUI & Agentic Hot Reload (Dec 2026)",
+    description: "Developer breakdown of late-2026 Flutter news: GenUI dynamic widgets, Agentic Hot Reload, Wasm speed gains, and what it means for your app.",
+    url: "/blogs/flutter-genui-agentic-hot-reload-2026",
+    published_at: "2026-12-25T00:00:00Z",
+    reading_time_minutes: 5,
+    tag_list: ["flutter", "genui", "ai"],
+    isInternal: true,
+  },
+  {
     id: "erpnext-vs-custom-erp-tally-alternative",
     title: "ERPNext vs Custom Flutter ERP & Tally Alternative for Textile Mills (2026)",
     description: "Honest comparison for Karur, Tiruppur & Coimbatore factories: Tally + Excel vs ERPNext customization vs custom Flutter + Node.js ERP.",

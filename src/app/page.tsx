@@ -237,6 +237,24 @@ const screenGallery = [
     caption: "Live Mock Test UI",
     type: "tall",
   },
+  {
+    src: "/projects/home/voicevertick-voices.webp",
+    sm: "/projects/home/voicevertick-voices-sm.webp",
+    w: 400,
+    h: 225,
+    alt: "VoiceVertick multilingual Indian voice bank UI.",
+    caption: "Voice AI Library",
+    type: "wide",
+  },
+  {
+    src: "/projects/home/flatsms-docs.webp",
+    sm: "/projects/home/flatsms-docs-sm.webp",
+    w: 400,
+    h: 225,
+    alt: "FlatSMS REST API docs in web browser console.",
+    caption: "SMS REST API Docs",
+    type: "wide",
+  },
 ];
 
 export default function Home() {
@@ -540,10 +558,11 @@ export default function Home() {
       {/* ─────────── MY PROCESS & DELIVERABLES ─────────── */}
       <section className={styles.whySection} style={{ paddingTop: "1rem" }}>
         <div className={styles.whyCard}>
-          <h2 className={styles.whyTitle}>Who I Am &amp; How We Build Your Software</h2>
+          <h2 className={styles.whyTitle}>Who I Am</h2>
           <p style={{ color: "#d4d4d8", fontSize: "0.98rem", lineHeight: 1.65, maxWidth: "820px", marginBottom: "1.5rem" }}>
-            I am Sathish G, a full-stack and mobile engineer based in Tamil Nadu, India. You work right with me from day one. Expect clear quotes, weekly test builds, and zero agency fees.
+            I am Sathish G, a full-stack developer and mobile engineer based in Tamil Nadu, India. You work right with me on every app, browser tool, and billing task—no sales middlemen, no hidden fees, and live test builds each week.
           </p>
+          <h3 style={{ color: "#a3e635", fontSize: "1.05rem", marginBottom: "0.75rem" }}>How We Build Your Software</h3>
           <ol className={styles.processList}>
             {processSteps.map((step) => (
               <li key={step.num} className={styles.processStep}>

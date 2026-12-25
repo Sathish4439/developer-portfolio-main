@@ -145,7 +145,7 @@
   font-size: 20px;
   text-decoration: none;
   font-weight: 400;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s, box-shadow 0.2s;
   border: none;
   cursor: pointer;
 }
@@ -165,7 +165,7 @@
   font-size: 20px;
   text-decoration: none;
   font-weight: 400;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s, box-shadow 0.2s;
   cursor: pointer;
 }
 
@@ -217,7 +217,7 @@
   padding: 1.5rem;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.01);
-  transition: all 0.25s ease;
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card:hover {

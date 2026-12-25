@@ -35,7 +35,7 @@
   align-items: center;
   justify-content: center;
   color: rgba(255, 255, 255, 0.6);
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s, box-shadow 0.2s;
 }
 
 .backLink:hover .backIcon {
@@ -107,7 +107,7 @@
   font-size: 20px;
   text-decoration: none;
   font-weight: 400;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s, box-shadow 0.2s;
   border: none;
   cursor: pointer;
 }
@@ -125,7 +125,7 @@
   font-family: 'Londrina Solid', Helvetica, sans-serif;
   font-size: 20px;
   text-decoration: none;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s, box-shadow 0.2s;
 }
 
 .secondaryBtn:hover {

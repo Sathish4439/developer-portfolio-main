@@ -244,8 +244,17 @@ export default function PremiumPartsCaseStudy() {
             Let&apos;s build an offline-resilient mobile ERP, CRM, or field management app tailored for your business.
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
-            <Link href="/contact" className={styles.primaryBtn}>
-              Discuss a Similar ERP Project &rarr;
+            <a
+              href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20saw%20the%20Premium%20Parts%20ERP%20case%20study%20and%20need%20a%20custom%20ERP%20app."
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.primaryBtn}
+              style={{ background: "#25D366", color: "#000" }}
+            >
+              Chat on WhatsApp &rarr;
+            </a>
+            <Link href="/contact" className={styles.secondaryBtn}>
+              Discuss a Similar ERP Project
             </Link>
             <Link href="/erp-software-developer-coimbatore" className={styles.secondaryBtn}>
               Explore Custom ERP Services

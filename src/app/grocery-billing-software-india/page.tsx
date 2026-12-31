@@ -227,6 +227,41 @@ export default function GroceryBillingSoftwareIndiaPage() {
               </tbody>
             </table>
           </div>
+          <div style={{ marginTop: "1.5rem", display: "flex", gap: "0.85rem", flexWrap: "wrap", alignItems: "center" }}>
+            <a
+              href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20want%20a%20quote%20for%20offline%20grocery%20billing%20software."
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.5rem",
+                background: "#25D366",
+                color: "#000",
+                fontWeight: 700,
+                padding: "0.8rem 1.35rem",
+                borderRadius: "8px",
+                textDecoration: "none",
+              }}
+            >
+              💬 Get Instant Quote on WhatsApp &rarr;
+            </a>
+            <Link
+              href="/contact"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                border: "1px solid rgba(163, 230, 53, 0.45)",
+                color: "#a3e635",
+                padding: "0.8rem 1.35rem",
+                borderRadius: "8px",
+                textDecoration: "none",
+                fontWeight: 600,
+              }}
+            >
+              Request Custom Demo
+            </Link>
+          </div>
         </section>
 
         <section className={styles.section}>

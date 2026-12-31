@@ -273,8 +273,17 @@ export default function JudahFoodDeliveryCaseStudy() {
             Whether you need a food delivery platform, ride-hailing app, or real-time tracking system built with Flutter and Node.js, let&apos;s collaborate.
           </p>
           <div className={styles.ctaGrid} style={{ marginTop: "1.5rem" }}>
-            <Link href="/contact" className={styles.primaryBtn}>
-              Discuss a Similar App Project &rarr;
+            <a
+              href="https://wa.me/917868031207?text=Hi%20Sathish,%20I%20saw%20the%20Judah%20Food%20Delivery%20case%20study%20and%20want%20to%20build%20a%20similar%20app."
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.primaryBtn}
+              style={{ background: "#25D366", color: "#000" }}
+            >
+              Chat on WhatsApp &rarr;
+            </a>
+            <Link href="/contact" className={styles.secondaryBtn}>
+              Discuss a Similar App Project
             </Link>
             <Link href="/freelance-flutter-developer" className={styles.secondaryBtn}>
               Hire Freelance Flutter Developer

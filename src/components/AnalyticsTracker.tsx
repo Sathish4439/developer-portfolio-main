@@ -63,26 +63,11 @@ function AnalyticsTrackerInner() {
       }
 
       if (/\.pdf(\?|#|$)/i.test(rawHref)) {
-        const fileName = rawHref.split("/").pop()?.split("?")[0] || rawHref;
-        trackConversion("resume_download", { file_name: fileName, page_path: pagePath });
+        // Tracked natively by GA4 Enhanced Measurement (`file_download`) — avoid duplicate custom event
         return;
       }
 
-      // Track outbound external links (Play Store, GitHub, LinkedIn, Hashnode, client sites)
-      if (href.startsWith("http")) {
-        try {
-          const url = new URL(href);
-          if (url.hostname !== window.location.hostname) {
-            trackConversion("outbound_click", {
-              destination: url.hostname,
-              link_url: href,
-              page_path: pagePath,
-            });
-          }
-        } catch {
-          // Ignore malformed URLs
-        }
-      }
+      // Outbound external links are tracked natively by GA4 Enhanced Measurement (`click`)
     };
 
     document.addEventListener("click", handleClick, { capture: true });

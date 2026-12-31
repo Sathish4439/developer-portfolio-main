@@ -77,12 +77,15 @@ export default function FlutterGenUIAgenticBlog() {
           FLUTTER 3.44 &amp; 3.50: GENUI &amp; AGENTIC HOT RELOAD (2026)
         </h1>
 
-        <div className={styles.metaRow}>
-          <span>Published: Dec 25, 2026</span>
-          <span>&bull;</span>
-          <span>5 min read</span>
-          <span>&bull;</span>
-          <span>By Sathish G</span>
+        <div
+          className={styles.metaRow}
+          style={{ flexWrap: "wrap", gap: "0.4rem 0.75rem" }}
+        >
+          <span style={{ whiteSpace: "nowrap" }}>Published: Dec 25, 2026</span>
+          <span aria-hidden="true">&bull;</span>
+          <span style={{ whiteSpace: "nowrap" }}>5 min read</span>
+          <span aria-hidden="true">&bull;</span>
+          <span style={{ whiteSpace: "nowrap" }}>By Sathish G</span>
         </div>
 
         <article className={styles.articleBody}>

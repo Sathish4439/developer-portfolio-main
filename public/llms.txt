@@ -1,35 +1,125 @@
-# Sathish G — Full-Stack & Flutter Mobile Engineer
+# Sathish G — Flutter, Full-Stack & Custom ERP Engineer (India)
 
-> Independent software engineer based in Coimbatore & Karur, Tamil Nadu, India (IST), with nearly 3 years of production experience building cross-platform Flutter apps, Node.js backends, and custom ERP/POS systems for startups and businesses worldwide.
+> Independent software engineer based in Coimbatore & Karur, Tamil Nadu, India (IST, GMT+05:30). Nearly 3 years of hands-on experience shipping 15+ production mobile apps, Next.js web portals, Node.js/PostgreSQL APIs, offline-first POS/ERP software, and Voice AI automation systems for Indian businesses and global startups.
 
+- Website: https://www.sathishdev.in
 - Full Machine-Readable Profile: [llms-full.txt](https://www.sathishdev.in/llms-full.txt)
 - Google Play Developer Profile: [Google Play Apps](https://play.google.com/store/apps/dev?id=6517030172709793171&hl=en_IN)
+- GitHub: https://github.com/Sathish4439
+- LinkedIn: https://www.linkedin.com/in/sathishgobi/
+- Hashnode Blog: https://hashnode.com/@sathish4439
+- Dev.to: https://dev.to/5119__sathishg_d4ba94816
+- Instagram: https://www.instagram.com/sathishdev_in/
 
-## Core Services
-- [App & Website Pricing India](https://www.sathishdev.in/pricing): Transparent INR/USD cost estimator for websites (`₹20,000+`), offline GST billing POS (`₹25,000+`), Flutter apps (`₹45,000+`), custom ERPs (`₹65,000+`), and AI workflows (`₹35,000+`).
-- [AI Automation & Voice AI India](https://www.sathishdev.in/services/ai-automation): Custom Voice AI calling agents (Twilio/Sarvam/Cartesia), RAG PDF chatbots (Qdrant), and WhatsApp Business API workflows.
-- [Website Maintenance & Local SEO India](https://www.sathishdev.in/services/maintenance-and-seo): Monthly Next.js/Flutter maintenance, website redesigns, speed optimization, and Karur/Coimbatore local & AI SEO from ₹8,000/mo.
-- [Grocery & Supermarket Billing Software India](https://www.sathishdev.in/grocery-billing-software-india): Offline-first retail POS with barcode scan, 58mm/80mm thermal receipts & WhatsApp Khata (`₹25,000+`, zero monthly seat fees).
-- [Textile ERP & Accounting Software India](https://www.sathishdev.in/textile-erp-software-india): Custom yarn, dyeing job-card, carton packing & GST ERP for Karur, Tiruppur, Erode & Surat textile units.
-- [Freelance Flutter Developer](https://www.sathishdev.in/freelance-flutter-developer): Cross-platform iOS & Android mobile apps across India and remote worldwide (`4–8 weeks`, 100% code ownership).
-- [Custom Software Development in Coimbatore](https://www.sathishdev.in/custom-software-development-coimbatore): Full-stack web platforms (Next.js/React), Node.js/PostgreSQL APIs, and AWS/Docker deployments.
-- [Custom ERP & Billing Software in Coimbatore](https://www.sathishdev.in/erp-software-developer-coimbatore): Offline-first retail POS, inventory, and manufacturing ERP systems with zero recurring per-user license fees.
-- [App & ERP Developer in Karur](https://www.sathishdev.in/app-developer-karur): Mobile apps, textile/order tracking workflows, and retail POS for Karur & Western Tamil Nadu businesses (`2–4 weeks` focused apps, `8–12 weeks` full ERPs).
-- [Web Developer in Karur](https://www.sathishdev.in/web-developer-karur): Next.js corporate websites (`₹20,000–₹40,000`), buyer portals (`₹45,000–₹90,000`), and billing dashboards.
+## Why Clients Work Directly With Sathish G
+- Direct senior engineer collaboration from scope discussion through deployment — zero agency middlemen or handoffs to juniors.
+- 100% source code and IP ownership transferred to the client's own GitHub, AWS/Vercel, and Google Play / Apple App Store accounts.
+- Zero recurring per-user SaaS license fees for custom ERP, inventory, and offline billing POS systems.
+- Transparent timelines: business websites and single-store billing POS in 2–3 weeks; Flutter + Node.js startup MVPs in 4–8 weeks; multi-department custom ERPs in phased 4–12 week milestones.
+- Proven production reliability: live apps on Google Play, sub-100ms API response targets using PostgreSQL + Prisma ORM + Redis, and offline-first Drift SQLite storage with background sync.
 
-## Featured Case Studies
-- [MyShop POS & Grocery Manager](https://www.sathishdev.in/work/myshop-pos): Offline-first Flutter + Drift SQLite retail POS, ESC/POS Bluetooth thermal printing, Node.js sync API, and Next.js portal (live on Google Play & https://myshop.sathishdev.in).
-- [Judah Food Delivery](https://www.sathishdev.in/work/judah-food-delivery): 4-part real-time food delivery ecosystem (Customer, Restaurant, Rider Flutter apps + Node.js/Socket.io backend, live on Google Play).
-- [Premium Parts ERP](https://www.sathishdev.in/work/premium-parts): Multi-role automotive parts ERP with geo-fenced attendance, QR verification, and automated payroll commissions.
-- [VoiceVertick AI](https://www.sathishdev.in/work/voice-vertick): Sub-800ms autonomous voice telephony platform (Node.js, WebSockets, Twilio, Indic LLMs).
-- [FlatSMS](https://www.sathishdev.in/work/flatsms-sms-gateway): Android cellular SMS gateway SaaS (Node.js, Express 5, BullMQ, WebSockets, Kotlin).
+## Core Services & Starting Pricing (INR / Remote Worldwide)
+- [App & Website Pricing India](https://www.sathishdev.in/pricing): Interactive cost estimator covering Next.js websites (`₹20,000+`), offline GST billing POS (`₹25,000+`), Flutter Android & iOS apps (`₹45,000+`), AI automation workflows (`₹35,000+`), and custom manufacturing/textile ERPs (`₹65,000+`).
+- [Freelance Flutter Developer India](https://www.sathishdev.in/freelance-flutter-developer): Cross-platform Android & iOS mobile apps and startup MVPs delivered in 4–8 weeks with clean BLoC/Provider architecture, REST APIs, and 100% code ownership.
+- [Flutter Development Services](https://www.sathishdev.in/services/flutter-development): End-to-end mobile engineering from Figma UI to Google Play and App Store publishing, offline SQLite sync, push notifications, maps, and payment gateways.
+- [AI Automation & Voice AI India](https://www.sathishdev.in/services/ai-automation): Sub-800ms Voice AI calling agents (Twilio Media Streams, Sarvam Indic STT, Cartesia Sonic TTS), RAG PDF chatbots, WhatsApp Business API workflows, and CRM lead scoring.
+- [Custom ERP & Billing Software in Coimbatore](https://www.sathishdev.in/erp-software-developer-coimbatore): Custom inventory, multi-warehouse stock tracking, offline POS billing, and manufacturing ERP software with zero monthly per-seat fees.
+- [Textile ERP & Accounting Software India](https://www.sathishdev.in/textile-erp-software-india): Custom yarn procurement, dyeing job-card registers, weaving/floor tracking, carton packing, and GST billing for Karur, Tiruppur, Erode, and Surat textile exporters.
+- [Garment ERP Software in Tiruppur](https://www.sathishdev.in/garment-erp-software-tirupur): Production tracking, dye-house job registers, piece-rate payroll, and export billing software for Tiruppur knitwear manufacturers.
+- [Grocery & Supermarket Billing Software India](https://www.sathishdev.in/grocery-billing-software-india): Offline-first retail POS with instant camera barcode scanning, 58mm/80mm Bluetooth thermal receipts, daily profit analytics, and WhatsApp Khata reminders (`₹25,000+`).
+- [Windows & Desktop App Developer](https://www.sathishdev.in/windows-desktop-app-developer): Offline-first Windows desktop applications with local SQLite sync, barcode printer integration, and thermal receipt printing.
+- [Node.js Backend Developer](https://www.sathishdev.in/nodejs-developer): Scalable REST APIs, Express microservices, WebSockets / Socket.io real-time systems, BullMQ background job queues, PostgreSQL, Prisma ORM, Redis caching, and AWS Docker deployments.
+- [Full-Stack Developer (Remote)](https://www.sathishdev.in/full-stack-developer): End-to-end Flutter mobile apps, Next.js web portals, Node.js APIs, and AWS cloud infrastructure for remote founders (US/UK/EU/UAE/Singapore overlap).
+- [React & Next.js Web Development](https://www.sathishdev.in/services/react-development): Fast, SEO-ready corporate websites, admin dashboards, and B2B buyer portals optimized for Core Web Vitals.
+- [SaaS Platform Development](https://www.sathishdev.in/services/saas-development): Multi-tenant SaaS products with authentication, role-based access control, Razorpay/Stripe subscription billing, and analytics dashboards.
+- [Website Maintenance & Local SEO India](https://www.sathishdev.in/services/maintenance-and-seo): Ongoing Next.js/Flutter maintenance, redesigns, Core Web Vitals tuning, and Karur/Coimbatore local & AI search optimization from `₹8,000/mo`.
 
-## Technical Guides
+## Geographic Coverage
+- **On-site / Local Consultation (Tamil Nadu):**
+  - [App & ERP Developer in Karur](https://www.sathishdev.in/app-developer-karur)
+  - [Web Developer in Karur](https://www.sathishdev.in/web-developer-karur)
+  - [Custom Software Development in Coimbatore](https://www.sathishdev.in/custom-software-development-coimbatore)
+  - [Flutter App Development in Coimbatore](https://www.sathishdev.in/flutter-app-development-coimbatore)
+  - [Web Developer in Coimbatore](https://www.sathishdev.in/web-developer-coimbatore)
+  - [Garment ERP Software in Tiruppur](https://www.sathishdev.in/garment-erp-software-tirupur)
+- **Remote Across India:** Bengaluru, Chennai, Hyderabad, Mumbai, Delhi NCR, Pune, Surat, and Ahmedabad.
+- **International Remote:** United States, United Kingdom, European Union, United Arab Emirates, Singapore, and Australia (IST timezone with flexible overlap).
+
+## Verified Production Case Studies (8 Shipped Systems)
+1. [VoiceVertick AI — Autonomous Voice Telephony & Lead CRM](https://www.sathishdev.in/work/voice-vertick)
+   - Sub-800ms bidirectional voice AI engine for regional & Indic business calls (Tamil, Tanglish, Hindi, English).
+   - Stack: Node.js, WebSockets, Twilio Media Streams, Sarvam AI STT, Cartesia Sonic TTS, GPT-4o-mini, Prisma, PostgreSQL, Razorpay double-entry usage ledger.
+2. [FlatSMS — Android Cellular SMS Gateway SaaS](https://www.sathishdev.in/work/flatsms-sms-gateway)
+   - Cloud control plane and real-time WebSocket gateway turning Android devices with domestic SIMs into programmable 2-way SMS API infrastructure.
+   - Stack: Node.js, Express 5, WebSocket, BullMQ, React 19, Kotlin daemon, Prisma, PostgreSQL.
+3. [MyShop POS — Offline Grocery Billing, Website & Growth Ecosystem](https://www.sathishdev.in/work/myshop-pos)
+   - Offline-first grocery POS and inventory ERP with instant barcode checkout, Bluetooth ESC/POS thermal receipt printing, automated WhatsApp Khata reminders, and a live Next.js website (https://myshop.sathishdev.in).
+   - Stack: Flutter, Drift SQLite (WAL), Node.js, TypeScript, Next.js 14, ESC/POS thermal printing.
+4. [Mayiliragu Academy LMS — Live EdTech App](https://www.sathishdev.in/work/mayiliragu-academy)
+   - 4-tier Learning Management System serving 1,000+ active learners preparing for TNPSC/government exams with DRM-protected videos and timed live exam engines.
+   - Live Website: https://mayiliragu.co.in/ | Google Play: https://play.google.com/store/apps/details?id=com.learning.mayiliragu.mayiliragu
+   - Stack: Flutter, React 19, Node.js, Prisma, PostgreSQL, AWS EC2, Firebase, Docker.
+5. [Judah Food Delivery — Live 4-App Flutter Ecosystem](https://www.sathishdev.in/work/judah-food-delivery)
+   - Complete Customer, Restaurant/Vendor, Rider, and Admin web suite live on Google Play with real-time Socket.io GPS tracking and automated order queues.
+   - Stack: Flutter, Node.js, Socket.io, Prisma, PostgreSQL, Google Maps API.
+6. [Premium Parts ERP — Automotive Supply Chain](https://www.sathishdev.in/work/premium-parts)
+   - Multi-role automotive parts ERP with geo-fenced staff attendance, QR verification workflows, and automated payroll commission logic.
+   - Stack: Flutter, GetX, Express, Prisma, PostgreSQL.
+7. [Virtual 2 Live — 5,000+ Downloads Retail & VR 360 App](https://www.sathishdev.in/work/virtual-2-live)
+   - Flutter shopping app featuring 360-degree virtual viewing and AI virtual trial room experience with 5,000+ downloads.
+   - Stack: Flutter, Node.js, REST APIs.
+8. [Akirva Rider — Logistics & GPS Tracking Partner App](https://www.sathishdev.in/work/akirva-rider)
+   - Delivery partner app using Flutter background isolates, adaptive GPS distance filtering, Google Maps API, and a Node.js dispatch backend.
+   - Stack: Flutter, Background Isolates, Google Maps API, Node.js.
+
+## Technical Engineering Blog (14 Original Articles)
+- [Flutter 3.44 & 3.50: GenUI & Agentic Hot Reload (Dec 2026)](https://www.sathishdev.in/blogs/flutter-genui-agentic-hot-reload-2026)
+- [ERPNext vs Custom Flutter ERP & Tally Alternative (2026)](https://www.sathishdev.in/blogs/erpnext-vs-custom-erp-tally-alternative)
+- [Sub-800ms Voice AI Telephony with Twilio Media Streams & Node.js](https://www.sathishdev.in/blogs/voice-ai-telephony-twilio-nodejs)
+- [Flutter + Node.js MVP Architecture for Seed Startups](https://www.sathishdev.in/blogs/flutter-mvp-architecture-for-startups)
+- [Offline-First Flutter POS with Drift SQLite & Thermal Printing](https://www.sathishdev.in/blogs/offline-first-flutter-pos-drift-sqlite)
+- [Custom Textile ERP vs SaaS: 3-Year Cost Breakdown (Coimbatore & Tiruppur)](https://www.sathishdev.in/blogs/custom-erp-vs-saas-cost-coimbatore)
+- [Real-Time GPS Delivery Tracking with Node.js, Socket.io & Redis](https://www.sathishdev.in/blogs/realtime-delivery-tracking-nodejs-socketio)
+- [Textile ERP Software in Karur: Complete Guide for Exporters (2026)](https://www.sathishdev.in/blogs/textile-erp-software-karur)
 - [Flutter Performance Optimization Guide](https://www.sathishdev.in/blogs/flutter-performance-optimization)
-- [Flutter State Management: BLoC vs Provider](https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider)
-- [Textile ERP Software in Karur](https://www.sathishdev.in/blogs/textile-erp-software-karur)
+- [Flutter State Management: BLoC vs Provider (2026)](https://www.sathishdev.in/blogs/flutter-state-management-bloc-provider)
+- [Flutter vs React Native (2026): Honest Dev Comparison](https://www.sathishdev.in/blogs/flutter-vs-react-native)
+- [How I Built a Food Delivery App (Flutter + Socket.io)](https://www.sathishdev.in/blogs/how-i-built-a-food-delivery-app)
+- [Node.js Microservices with Express & Prisma](https://www.sathishdev.in/blogs/nodejs-microservices-architecture)
+- [Deploying Node.js Apps on AWS EC2 with Docker & Nginx](https://www.sathishdev.in/blogs/devops-aws-docker-guide)
 
-## Contact
-- [Contact Form & Project Inquiry](https://www.sathishdev.in/contact)
+## Frequently Asked Questions
+- **What does custom software, app, or website development cost in India?**
+  Next.js business websites start at ₹20,000, offline GST billing POS systems start at ₹25,000, AI automation workflows start at ₹35,000, Flutter Android/iOS apps start at ₹45,000, and custom manufacturing/textile ERPs start at ₹65,000 with zero recurring per-user license fees.
+- **How fast do you deliver?**
+  Business websites and focused POS setups launch in 2–3 weeks. Full-stack Flutter + Node.js MVPs ship in 4–8 weeks with weekly staging demos. Multi-department ERPs roll out in phased 4–12 week milestones.
+- **Do clients get 100% source code ownership?**
+  Yes. Code repositories, database schemas, and cloud infrastructure stay in the client's own GitHub, AWS/Vercel, and app store accounts with zero vendor lock-in.
+- **Can billing POS and factory apps work offline?**
+  Yes. Local Drift SQLite (WAL) storage and 58mm/80mm Bluetooth thermal printing operate reliably without internet and sync safely when connectivity returns.
+- **How can I start a project?**
+  Use the [contact page](https://www.sathishdev.in/contact), email `sathishg.dev@gmail.com`, or message WhatsApp directly at `+91 78680 31207`.
+
+## Technology Stack
+- **Mobile & Desktop:** Flutter, Dart, BLoC, Provider, GetX, Drift SQLite, Offline Sync, ESC/POS Thermal Printing, Background Isolates, Kotlin (Android daemons).
+- **Web Frontend:** React 19, Next.js 16 (App Router), TypeScript, Tailwind CSS, CSS Modules, Core Web Vitals optimization.
+- **Backend & Real-Time:** Node.js, Express, WebSockets, Socket.io, BullMQ, Redis, PostgreSQL, Prisma ORM, MongoDB, Firebase, REST APIs.
+- **AI & Telephony:** Twilio Media Streams, Sarvam AI (Indic STT), Cartesia Sonic (TTS), OpenAI GPT-4o-mini, RAG workflows, WhatsApp Business API.
+- **Cloud & DevOps:** AWS EC2, Docker, Nginx, SSL/TLS, Vercel, Cloudflare, GitHub Actions CI/CD.
+
+## Partner & Client Links
+- DhiGrowth (Coimbatore): https://www.dhigrowth.com/
+- Befhue (Coimbatore): https://www.befhue.com/
+- Mayiliragu Academy: https://mayiliragu.co.in/
+- MyShop POS Portal: https://myshop.sathishdev.in
+
+## Contact & Policies
+- [About Sathish G](https://www.sathishdev.in/about)
+- [All Services](https://www.sathishdev.in/services)
+- [Portfolio & Case Studies](https://www.sathishdev.in/work)
+- [Contact Form & Inquiry](https://www.sathishdev.in/contact)
+- [Privacy Policy](https://www.sathishdev.in/privacy-policy)
+- [Terms of Service](https://www.sathishdev.in/terms)
 - Email: sathishg.dev@gmail.com
 - Phone / WhatsApp: +91 78680 31207
+- Location: Coimbatore & Karur, Tamil Nadu, India (IST)

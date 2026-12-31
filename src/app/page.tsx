@@ -37,39 +37,94 @@ const brands = ["Elanoxtech", "Befhue", "MyShop POS", "Mayiliragu Academy", "Pre
 
 const featuredProjects = [
   {
-    title: "VoiceVertick AI — Autonomous Voice Telephony Platform",
-    tagline: "Sub-800ms Latency • Twilio Media Streams • Sarvam AI • Indic LLMs",
-    desc: "An ultra-low latency voice-AI telephony platform built for regional & Indic business communication. Features live bidirectional WebSocket audio streaming, sub-second objection handling, and per-second ledger billing.",
+    title: "VoiceVertick AI — Voice Calling & Lead CRM",
+    tagline: "Fast voice calls • Twilio • Sarvam AI • Tamil & English",
+    desc: "An AI phone agent that answers calls in under a second. It speaks Tamil and English, handles questions, scores leads, and logs every call clearly.",
     href: "/work/voice-vertick",
-    badge: "Flagship AI Architecture",
-    tags: ["Node.js", "WebSocket", "Sarvam AI", "GPT-4o-mini", "Prisma"],
+    image: "/projects/home/voicevertick-analytics-sm.webp",
+    imageAlt: "VoiceVertick AI call analytics dashboard built with Node.js and WebSockets",
+    badge: "Voice AI Platform",
+    tags: ["Node.js", "WebSocket", "Sarvam AI", "Prisma"],
   },
   {
-    title: "FlatSMS — Android Cellular SMS Gateway SaaS",
-    tagline: "Durable BullMQ Queues • Real-Time WebSockets • Kotlin Daemon",
-    desc: "A high-throughput cloud SaaS and real-time WebSocket gateway transforming commodity Android devices with domestic SIM cards into programmable, API-addressable 2-way SMS telecommunication infrastructure.",
+    title: "FlatSMS — Android SMS Gateway SaaS",
+    tagline: "Job queues • Live WebSockets • Android SIM gateway",
+    desc: "A cloud tool that turns normal Android phones into a reliable SMS API. Teams send and track two-way text messages from one clean web dashboard.",
     href: "/work/flatsms-sms-gateway",
-    badge: "Cloud SaaS Platform",
-    tags: ["Node.js", "Express 5", "WebSocket", "BullMQ", "React 19", "Kotlin"],
+    image: "/projects/home/flatsms-gateway-sm.webp",
+    imageAlt: "FlatSMS Android SMS gateway SaaS dashboard built with React and BullMQ",
+    badge: "Cloud SaaS Tool",
+    tags: ["Node.js", "BullMQ", "React 19", "Kotlin"],
   },
   {
-    title: "MyShop — Grocery POS, Website & Growth Ecosystem",
-    tagline: "Offline Drift SQLite • Next.js Website • WhatsApp Khata • Instagram Growth",
-    desc: "An enterprise-grade offline-first retail POS & ERP ecosystem for supermarkets. Features 0ms offline SQLite billing, ESC/POS Bluetooth printing, production merchant website (myshop.sathishdev.in), in-browser simulator, and WhatsApp/Instagram merchant acquisition.",
+    title: "MyShop — Offline Grocery POS & Billing App",
+    tagline: "Offline SQLite • Thermal printing • WhatsApp reminders",
+    desc: "A fast billing app for grocery shops and supermarkets. It works even without internet, prints 58mm/80mm receipts, and sends WhatsApp credit reminders.",
     href: "/work/myshop-pos",
+    image: "/projects/home/myshop-portal-sm.webp",
+    imageAlt: "MyShop offline-first grocery POS billing portal built with Flutter and Next.js",
     liveUrl: "https://myshop.sathishdev.in",
     liveLabel: "Official POS Site 🌐",
-    badge: "Enterprise Flutter & Ecosystem",
-    tags: ["Flutter", "Drift SQLite", "Next.js 14", "WhatsApp API", "Instagram Growth"],
+    badge: "Offline POS & ERP",
+    tags: ["Flutter", "SQLite", "Next.js", "WhatsApp API"],
+  },
+  {
+    title: "Mayiliragu Academy — Flutter LMS & Exam App",
+    tagline: "Live on Google Play • Video lectures • Online tests",
+    desc: "A mobile learning app serving 1,000+ students preparing for TNPSC exams. Includes protected video lessons, live timed tests, and clear scorecards.",
+    href: "/work/mayiliragu-academy",
+    image: "/projects/home/mayiliragu-home-sm.webp",
+    imageAlt: "Mayiliragu Academy Flutter LMS home screen live on Google Play",
+    liveUrl: "https://mayiliragu.co.in/",
+    liveLabel: "Live Website 🌐",
+    badge: "EdTech App",
+    tags: ["Flutter", "React 19", "Node.js", "AWS"],
+  },
+  {
+    title: "MyShop Mobile Checkout & Barcode Scanner",
+    tagline: "Instant barcode scan • Cash & UPI • Stock sync",
+    desc: "Simple mobile checkout built for busy shop counters. Staff scan items fast, apply discounts, print bills, and track daily profit in real time.",
+    href: "/work/myshop-pos",
+    image: "/projects/home/myshop-mobile-pos-sm.webp",
+    imageAlt: "MyShop Android mobile POS barcode checkout screen",
+    badge: "Mobile Retail",
+    tags: ["Flutter", "Drift SQLite", "ESC/POS"],
+  },
+  {
+    title: "FlatSMS Device Pairing & API Keys",
+    tagline: "QR pairing • Webhook logs • Role-based access",
+    desc: "Pair Android devices in seconds using a QR code. Manage API keys, view live message logs, and trigger instant webhook alerts for every reply.",
+    href: "/work/flatsms-sms-gateway",
+    image: "/projects/home/flatsms-pairing-sm.webp",
+    imageAlt: "FlatSMS Android device pairing and API key screen",
+    badge: "Developer API",
+    tags: ["WebSocket", "Express", "PostgreSQL"],
   },
 ];
 
 export default function Home() {
   return (
     <main className={`${styles.main} fadeIn`}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: "https://www.sathishdev.in/",
+              },
+            ],
+          }),
+        }}
+      />
       {/* ─────────── HERO ─────────── */}
       <section className={styles.heroSection}>
-        <h1 className={styles.heroH1}>Sathish G — Full-Stack &amp; Mobile App Engineer — Scalable Digital Products</h1>
+        <h1 className={styles.heroH1}>Sathish G — Flutter, Web &amp; ERP Developer in India</h1>
 
         {/* ── DESKTOP HERO: PORT | image | FOLIO (hidden on mobile) ── */}
         <div className={`${styles.heroTitleRow} ${styles.heroDesktop}`}>
@@ -145,7 +200,7 @@ export default function Home() {
         </div>
 
         <p className={`${styles.heroOffer} ${styles.heroRiseAnim}`}>
-          Eliminate manual billing errors, slow websites &amp; recurring SaaS fees. Custom mobile apps, business portals, offline POS/ERP &amp; AI automation across India in 2–8 weeks with 100% code ownership.
+          I build fast mobile apps, clean business websites, offline billing POS, and custom ERP tools in 2–8 weeks. You talk directly with the engineer and own 100% of your code.
         </p>
 
         {/* Hero CTA & Availability */}
@@ -181,7 +236,7 @@ export default function Home() {
           <div className={styles.introCard}>
             {/* Left: Name + Description */}
             <aside className={styles.introLeft}>
-              <h2 className={styles.introName}>
+              <h2 id="who-i-am" className={styles.introName}>
                 Sathish <span className={styles.accent}>G</span>
               </h2>
               <p className={styles.introTagline}>
@@ -239,7 +294,7 @@ export default function Home() {
       <section className={styles.servicesSection}>
         <AnimeReveal direction="fade" duration={800}>
           <div className={styles.sectionTop}>
-            <h2 className={styles.sectionTitle}>Services</h2>
+            <h2 id="services" className={styles.sectionTitle}>Software Development Services</h2>
             <Link href="/services" className={styles.viewAllBtn}>View All Services &rarr;</Link>
           </div>
         </AnimeReveal>
@@ -259,7 +314,7 @@ export default function Home() {
       <section className={styles.featuredSection}>
         <AnimeReveal direction="fade" duration={800}>
           <div className={styles.sectionTop}>
-            <h2 className={styles.sectionTitle}>Featured Systems</h2>
+            <h2 id="featured-work" className={styles.sectionTitle}>Featured Systems</h2>
             <Link href="/work" className={styles.viewAllBtn}>Explore All Case Studies &rarr;</Link>
           </div>
         </AnimeReveal>
@@ -268,6 +323,33 @@ export default function Home() {
             {featuredProjects.map((p) => (
               <div key={p.title} className={styles.featuredCard}>
                 <div>
+                  {p.image && (
+                    <div
+                      style={{
+                        marginBottom: "1rem",
+                        borderRadius: "12px",
+                        overflow: "hidden",
+                        border: "1px solid rgba(255,255,255,0.1)",
+                        background: "#0b0b0b",
+                        aspectRatio: "16 / 10",
+                      }}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={p.image}
+                        alt={p.imageAlt}
+                        width={640}
+                        height={400}
+                        loading="lazy"
+                        style={{
+                          width: "100%",
+                          height: "100%",
+                          objectFit: "cover",
+                          display: "block",
+                        }}
+                      />
+                    </div>
+                  )}
                   <span className={styles.featuredBadge}>{p.badge}</span>
                   <h3 className={styles.featuredTitle}>
                     <Link href={p.href} prefetch={false} style={{ textDecoration: "none", color: "inherit" }}>
@@ -311,7 +393,7 @@ export default function Home() {
       <section className={styles.experienceSection}>
         <AnimeReveal direction="fade" duration={800}>
           <div className={styles.sectionTop}>
-            <h2 className={styles.sectionTitle}>Work Experience</h2>
+            <h2 id="experience" className={styles.sectionTitle}>Work Experience</h2>
             <Link href="/about" className={styles.viewAllBtn}>More About Me &rarr;</Link>
           </div>
         </AnimeReveal>
@@ -367,7 +449,7 @@ export default function Home() {
       <section className={styles.whySection}>
         <AnimeReveal direction="fade" duration={800}>
           <div className={styles.whyCard}>
-            <h2 className={styles.whyTitle}>Why Founders &amp; Recruiters Choose Sathish G</h2>
+            <h2 id="why-choose" className={styles.whyTitle}>Why Founders &amp; Recruiters Choose Sathish G</h2>
             <div className={styles.whyGrid}>
               <div className={styles.whyItem}>
                 <div className={styles.whyItemHeader}>
@@ -478,7 +560,7 @@ export default function Home() {
           }}
         />
         <div className={styles.whyCard}>
-          <h2 className={styles.whyTitle}>Frequently Asked Questions — Apps, Websites &amp; Custom ERP</h2>
+          <h2 id="faq" className={styles.whyTitle}>Frequently Asked Questions — Apps, Websites &amp; Custom ERP</h2>
           <div className={styles.whyGrid}>
             <div className={styles.whyItem}>
               <h3 className={styles.whyItemTitle}>What does custom software or app development cost?</h3>
@@ -523,7 +605,7 @@ export default function Home() {
       <section className={styles.brandsSection}>
         <AnimeReveal direction="fade" duration={800}>
           <div>
-            <h2 className={styles.brandsTitle}>Brands Worked With</h2>
+            <h2 id="brands" className={styles.brandsTitle}>Brands Worked With</h2>
             <div className={styles.brandsCard}>
               <AnimeReveal stagger={60} direction="fade" delay={200}>
                 <div className={styles.brandsRow}>
@@ -543,7 +625,7 @@ export default function Home() {
           <div className={styles.ctaCard}>
             <div className={styles.ctaGlow1} />
             <div className={styles.ctaGlow2} />
-            <h2 className={styles.ctaTitle}>DISCUSS YOUR PROJECT</h2>
+            <h2 id="contact-cta" className={styles.ctaTitle} style={{ textTransform: "uppercase" }}>Discuss Your Project</h2>
             <p className={styles.ctaText}>I build Flutter mobile apps, full-stack MVPs, and custom business software (inventory, billing, and order workflows) — working directly with you from discussion through delivery.</p>
 
             <div className={styles.contactDetailsRow}>
